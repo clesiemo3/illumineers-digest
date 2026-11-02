@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Illumineers Digest · Nov 2, 2026</title>
+  <meta name="description" content="Amber/Emerald Circle wins DLC Bangkok, the first big Hyperia City event, while Emerald/Steel is still the most-played deck">
+<style>
+  :root {
+    --bg: #faf8f4; --surface: #ffffff; --text: #1f1d1a; --muted: #6b665e;
+    --border: #e6e1d8; --accent: #6a3fa0; --accent-soft: #f1ebf8;
+    --amber: #f4b300; --amethyst: #80387b; --emerald: #298a34;
+    --ruby: #d3082f; --sapphire: #0189c4; --steel: #8e98a3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15131a; --surface: #1e1b24; --text: #ece8f1; --muted: #a29cab;
+      --border: #332e3b; --accent: #c3a3ec; --accent-soft: #2a2236;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15131a; --surface: #1e1b24; --text: #ece8f1; --muted: #a29cab;
+    --border: #332e3b; --accent: #c3a3ec; --accent-soft: #2a2236;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0.2em 0 0.3em; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 0.6em; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 1rem; margin: 0 0 4px; }
+  .kicker { color: var(--muted); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  ul.bullets { padding-left: 1.2em; }
+  ul.bullets li { margin: 0.45em 0; }
+  sup a { text-decoration: none; font-size: 0.75em; padding: 0 1px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin: 10px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: 0.85rem; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .inks { display: inline-flex; gap: 3px; vertical-align: middle; }
+  .ink { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+  .ink-Amber { background: var(--amber); } .ink-Amethyst { background: var(--amethyst); }
+  .ink-Emerald { background: var(--emerald); } .ink-Ruby { background: var(--ruby); }
+  .ink-Sapphire { background: var(--sapphire); } .ink-Steel { background: var(--steel); }
+  ol.podium { margin: 6px 0 0; padding-left: 1.4em; }
+  ol.sources { font-size: 0.9rem; padding-left: 1.8em; }
+  ol.sources li { margin: 3px 0; word-break: break-word; }
+  .tag { font-size: 0.75rem; background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 1px 6px; margin-right: 4px; }
+  .notice { background: var(--accent-soft); border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; }
+  .table-wrap { overflow-x: auto; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+
+  /* Citation popover and the source it jumps to */
+  a.cite[aria-expanded="true"] { background: var(--accent-soft); border-radius: 3px; }
+  .cite-pop {
+    position: absolute; z-index: 10; width: min(340px, calc(100vw - 16px));
+    background: var(--surface); color: var(--text); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 14px; font-size: 0.9rem; line-height: 1.45;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  }
+  .cite-pop[hidden] { display: none; }
+  .cite-pop-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; font-size: 0.8rem; }
+  .cite-pop-head .muted { font-size: 0.8rem; }
+  .cite-pop-title { display: block; font-weight: 600; text-decoration: none; }
+  .cite-pop-title:hover { text-decoration: underline; }
+  .cite-pop-ext { font-weight: 400; }
+  .cite-pop-preview { margin: 6px 0 0; color: var(--muted); }
+  .cite-pop-jump { display: inline-block; margin-top: 8px; font-size: 0.85rem; }
+  ol.sources li { scroll-margin-top: 30vh; border-radius: 6px; padding: 2px 6px; margin-left: -6px; }
+  ol.sources li:target { background: var(--accent-soft); outline: 2px solid var(--accent); animation: src-flash 1.6s ease-out; }
+  @keyframes src-flash { from { outline-offset: 6px; } to { outline-offset: 0; } }
+  @media (prefers-reduced-motion: reduce) { ol.sources li:target { animation: none; } }
+  ol.sources a.back { margin-left: 8px; font-size: 0.85rem; white-space: nowrap; }
+</style></head>
+<body>
+<main>
+  <div class="kicker">Illumineers Digest · Oct 26 – Nov 2, 2026</div>
+  <h1>Amber/Emerald Circle wins DLC Bangkok, the first big Hyperia City event, while Emerald/Steel is still the most-played deck</h1>
+
+  <h2>The short version</h2>
+  <ul class="bullets">
+    <li>BloodthirstyAvery (Avery from Quest For Two on YouTube) won DLC Bangkok on Oct 31, the first Disney Lorcana Challenge of the Hyperia City format, going 14-1-0 with Amber/Emerald Circle. InkDecks lists 778 players. nobita took 2nd and FL-rui 3rd.<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Disney Lorcana Challenge Bangkok 2026 - DLC Thailand @ Saka Saka">[1]</a></sup><sup><a class="cite" href="#src-2" data-n="2" aria-label="Source 2: Disney Lorcana Challenge Bangkok 2026 - DLC Thailand - Final Standings">[2]</a></sup><sup><a class="cite" href="#src-3" data-n="3" aria-label="Source 3: Congratz to Avery (Quest For Two on YT) for winning DLC Bangkok with Circle of Life!">[3]</a></sup></li>
+    <li>Emerald decks dominated Bangkok. 7 of the 8 top-8 decks ran Emerald, and the final was an Amber/Emerald Circle of Life mirror.<sup><a class="cite" href="#src-4" data-n="4" aria-label="Source 4: DLC Bangkok Decklists - 778 Players - Hyperia City Meta">[4]</a></sup><sup><a class="cite" href="#src-5" data-n="5" aria-label="Source 5: DLC Bangkok finals is a Circle of Life mirror match!">[5]</a></sup></li>
+    <li>InkDecks&#39; first Hyperia City meta report puts Emerald/Steel Evasives on top at about 23% of the field, followed by Amber/Emerald Circle and Amber/Sapphire Detectives.<sup><a class="cite" href="#src-6" data-n="6" aria-label="Source 6: Lorcana Meta Report: Core Constructed November 2026">[6]</a></sup></li>
+    <li>Ravensburger put up the official Play Hub Tiers page for stores, and Set Championship weekend dates have been shared.<sup><a class="cite" href="#src-7" data-n="7" aria-label="Source 7: IMPORTANT: Play Hub Tiers page is officially up on the Lorcana website (link below).">[7]</a></sup><sup><a class="cite" href="#src-8" data-n="8" aria-label="Source 8: Set Championship weekend dates have been shared">[8]</a></sup></li>
+  </ul>
+  <h2>Meta snapshot</h2>
+  <ul class="bullets">
+    <li>Bangkok top 16, per Lorcana Villain&#39;s breakdown: Amber/Emerald Songs took 1st, 2nd and three more slots. Emerald/Steel had five slots, including a top 4. Amber/Sapphire Detectives also made top 4. The rest were two Emerald/Amethyst Retro lists, one Amber/Sapphire Princess, one Ruby/Emerald and one Ruby/Amethyst.<sup><a class="cite" href="#src-9" data-n="9" aria-label="Source 9: DLC Bangkok! | Top 16 Decklists">[9]</a></sup></li>
+    <li>Amber/Emerald is the top deck in Europe too. It was about 34% of the field at the 91-player La Forge #03 in France on Oct 31, with Emerald/Steel second at about 20%. Emerald/Steel was the most-played deck at the smaller Quest Coast IV, about 30% of 27 decks.<sup><a class="cite" href="#src-10" data-n="10" aria-label="Source 10: TOURNOI LA FORGE #03 : HYPERIA CITY">[10]</a></sup><sup><a class="cite" href="#src-11" data-n="11" aria-label="Source 11: Quest Coast IV: Hyperia City">[11]</a></sup></li>
+    <li>Emerald/Steel kept winning before Bangkok. It took 1st at El Sombrero del Aprendiz in Spain (50 players, Amber/Emerald Songs 2nd) and at Quest Tour (Detectives 2nd). Amethyst/Steel won LorcaBreizh.<sup><a class="cite" href="#src-12" data-n="12" aria-label="Source 12: Detectives ON THE META! | El Sombrero del Aprendiz | Top 8 Decklists">[12]</a></sup><sup><a class="cite" href="#src-13" data-n="13" aria-label="Source 13: Last Meta Data Before DLC Bangkok | France &amp; Poland | Top 8 Decklists">[13]</a></sup></li>
+    <li>Amethyst/Steel, boosted by Shere Khan and Tinker Bell, is getting attention as a contender. Manifest TCG ran a deck tech with Dad Lore, who has been playing it on the duels.ink ladder.<sup><a class="cite" href="#src-14" data-n="14" aria-label="Source 14: Magical Maneuvers Ep. 10 | Set 14 Purple Steel Deck Tech | Dad Lore| Disney Lorcana">[14]</a></sup><sup><a class="cite" href="#src-15" data-n="15" aria-label="Source 15: Shere Khan has made Purple Steel A VERY Powerful deck in Disney Lorcana">[15]</a></sup><sup><a class="cite" href="#src-16" data-n="16" aria-label="Source 16: Purple Steel Is THE BEST Tinkerbell deck in Disney Lorcana">[16]</a></sup><sup><a class="cite" href="#src-17" data-n="17" aria-label="Source 17: Purple Seel Dominate Green Steel!">[17]</a></sup></li>
+    <li>In the QWIC invitational, set 14 lists range from Ed sticking with Emerald/Steel to Jacob Frank, Shane Downey and Pandemonium Heart on Amber/Emerald, vVonderland on Amber/Sapphire and Sky on Emerald/Ruby.<sup><a class="cite" href="#src-18" data-n="18" aria-label="Source 18: Disney Lorcana QWIC: Round 1 Ed (ES) vs Jacob Frank (AE) SET 14">[18]</a></sup><sup><a class="cite" href="#src-19" data-n="19" aria-label="Source 19: Disney Lorcana QWIC: Round 2 vVonderland (AS) vs Shane Downey (AE) SET 14">[19]</a></sup><sup><a class="cite" href="#src-20" data-n="20" aria-label="Source 20: Disney Lorcana QWIC: Round 2 Fungus (Retro) vs Pandemonium Heart (AE) SET 14">[20]</a></sup><sup><a class="cite" href="#src-21" data-n="21" aria-label="Source 21: Disney Lorcana QWIC: Round 1 Level 9001 Diego Saz (PS) vs SKY (ER) vs SET 14">[21]</a></sup></li>
+  </ul>
+  <h2>Standout players</h2>
+  <ul class="bullets">
+    <li>BloodthirstyAvery won the 778-player DLC Bangkok with Amber/Emerald Circle, going 14-1-0 and beating another Circle of Life deck in the final.<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Disney Lorcana Challenge Bangkok 2026 - DLC Thailand @ Saka Saka">[1]</a></sup><sup><a class="cite" href="#src-2" data-n="2" aria-label="Source 2: Disney Lorcana Challenge Bangkok 2026 - DLC Thailand - Final Standings">[2]</a></sup><sup><a class="cite" href="#src-3" data-n="3" aria-label="Source 3: Congratz to Avery (Quest For Two on YT) for winning DLC Bangkok with Circle of Life!">[3]</a></sup><sup><a class="cite" href="#src-5" data-n="5" aria-label="Source 5: DLC Bangkok finals is a Circle of Life mirror match!">[5]</a></sup></li>
+    <li>DEGENS_River won Inkbound Invitational Qualifier 1 at JackTradesCards in the UK on Oct 31 (138 players).<sup><a class="cite" href="#src-22" data-n="22" aria-label="Source 22: Inkbound Invitational Qualifier 1 @ JackTradesCards">[22]</a></sup></li>
+    <li>[IKL] Skenraw won La Forge #03 in France (91 players) with a deck called &#34;Shift Robot T2&#34;.<sup><a class="cite" href="#src-23" data-n="23" aria-label="Source 23: TOURNOI LA FORGE #03 : HYPERIA CITY @ La Forge / Boba">[23]</a></sup></li>
+    <li>Other weekend winners: MC_Cleopatrick won WebLore 4 in Germany (66 players), and EGO Dre won the Top Choice Gaming Triple Case (49 players). The Lorcana Cookout streamed the full Top Choice event. LoreLab Jurgenson won ICL Season 4 Round 6 (66 players, Infinity week).<sup><a class="cite" href="#src-24" data-n="24" aria-label="Source 24: WebLore 4 @ Mulligan TCG Shop">[24]</a></sup><sup><a class="cite" href="#src-25" data-n="25" aria-label="Source 25: Top Choice Gaming - Triple Case @ Top Choice Gaming">[25]</a></sup><sup><a class="cite" href="#src-26" data-n="26" aria-label="Source 26: Disney Lorcana Hyperia City - Triple Case Tournament @ Top Choice Gaming">[26]</a></sup><sup><a class="cite" href="#src-27" data-n="27" aria-label="Source 27: ICL Season 4 Round 6 @ ICL">[27]</a></sup><sup><a class="cite" href="#src-28" data-n="28" aria-label="Source 28: ICL Season 4 Round 6: Ink &amp; Lore vs Friendly Neighbourhood - INFINITY WEEK!">[28]</a></sup><sup><a class="cite" href="#src-29" data-n="29" aria-label="Source 29: ICL Season 4 Round 6: Inknights vs The Guardians of Light - INFINITY WEEK!">[29]</a></sup></li>
+    <li>JDZ Quest&#39;s QWIC top-16 invitational is giving Worlds qualifiers a warm-up. Matches include Ed vs Jacob Frank, Jacob Frank vs Carl Go Boom, vVonderland vs Shane Downey, Fungus vs Pandemonium Heart, and Sky vs Diego Saz, with a Hades – Looking for a Deal card as the prize.<sup><a class="cite" href="#src-18" data-n="18" aria-label="Source 18: Disney Lorcana QWIC: Round 1 Ed (ES) vs Jacob Frank (AE) SET 14">[18]</a></sup><sup><a class="cite" href="#src-30" data-n="30" aria-label="Source 30: Disney Lorcana QWIC: Round 2 Jacob Frank (AE) vs Carl Go Boom (ES) SET 14">[30]</a></sup><sup><a class="cite" href="#src-19" data-n="19" aria-label="Source 19: Disney Lorcana QWIC: Round 2 vVonderland (AS) vs Shane Downey (AE) SET 14">[19]</a></sup><sup><a class="cite" href="#src-20" data-n="20" aria-label="Source 20: Disney Lorcana QWIC: Round 2 Fungus (Retro) vs Pandemonium Heart (AE) SET 14">[20]</a></sup><sup><a class="cite" href="#src-21" data-n="21" aria-label="Source 21: Disney Lorcana QWIC: Round 1 Level 9001 Diego Saz (PS) vs SKY (ER) vs SET 14">[21]</a></sup></li>
+  </ul>
+  <h2>News</h2>
+  <ul class="bullets">
+    <li>The official Play Hub Tiers page is now live on disneylorcana.com. Players are asking what attendance numbers stores need to hit during the launch period that ran through Nov 1.<sup><a class="cite" href="#src-7" data-n="7" aria-label="Source 7: IMPORTANT: Play Hub Tiers page is officially up on the Lorcana website (link below).">[7]</a></sup><sup><a class="cite" href="#src-31" data-n="31" aria-label="Source 31: New tier system">[31]</a></sup><sup><a class="cite" href="#src-32" data-n="32" aria-label="Source 32: 120th Rule of Villainy - Nick Wild’n Out with Detectives">[32]</a></sup></li>
+    <li>Set Championship weekend dates have been shared.<sup><a class="cite" href="#src-8" data-n="8" aria-label="Source 8: Set Championship weekend dates have been shared">[8]</a></sup></li>
+    <li>A new card was revealed at Lucca Comics in Italy.<sup><a class="cite" href="#src-33" data-n="33" aria-label="Source 33: New card reveal at Lucca Comics (Italy)">[33]</a></sup></li>
+    <li>Hyperia City supply and quality complaints: stores across western Illinois and Iowa didn&#39;t get Troves on release day, and another player opened a Trove with scratched foils and color-saturation problems.<sup><a class="cite" href="#src-34" data-n="34" aria-label="Source 34: Where are the troves??">[34]</a></sup><sup><a class="cite" href="#src-35" data-n="35" aria-label="Source 35: Quality needs improvement">[35]</a></sup></li>
+    <li>A community PSA based on pull data from lorcanapullrates.ink says premium rarities got more common starting with Wilds Unknown. Enchanteds are now roughly 1 in 60–70 packs instead of 1 in 96, and Epics are about 1 in 10–12.<sup><a class="cite" href="#src-36" data-n="36" aria-label="Source 36: PSA: Enchanted rate is NOT 1:96 packs*">[36]</a></sup></li>
+  </ul>
+  <h2>Community pulse</h2>
+  <ul class="bullets">
+    <li>On JBaum&#39;s Alter Academy, Justice (Rare Hunters) explained how to mulligan with Amber/Emerald Circle Songs, the deck that just won Bangkok.<sup><a class="cite" href="#src-37" data-n="37" aria-label="Source 37: Alter Academy 73 (Featuring Justice on Hyperia City Amber/Emerald Circle Songs!)">[37]</a></sup></li>
+    <li>DLC caster Brent Mukai hosted a Bangkok Day 2 watch party, and Lorcana Villain covered the top 16 decklists.<sup><a class="cite" href="#src-38" data-n="38" aria-label="Source 38: DLC Bangkok Day 2 WATCH PARTY! | Official Lorcana Caster Reacts! (Portrait)">[38]</a></sup><sup><a class="cite" href="#src-9" data-n="9" aria-label="Source 9: DLC Bangkok! | Top 16 Decklists">[9]</a></sup></li>
+    <li>Hyperia City product is down to MSRP, and AoTV prices are dropping too. Lorcana Goons and Reddit are debating whether that reflects the set or the broader TCG market, with hype for Inkdark also drawing attention away. Separately, players lamented the crash in price of the Woody store champ promo.<sup><a class="cite" href="#src-39" data-n="39" aria-label="Source 39: Hyperia City is not a bad set just because it&#39;s at MSRP">[39]</a></sup><sup><a class="cite" href="#src-40" data-n="40" aria-label="Source 40: Prices Fall But Is It Time To Buy? (Lorcana MARKET WATCH &amp; NEWS) - Ep. 252 10/30">[40]</a></sup><sup><a class="cite" href="#src-41" data-n="41" aria-label="Source 41: A moment of silence please for people who paid $250 for the woody store champ promo a couple months ago. Also I really wish they&#39;d give out playable cards for these events">[41]</a></sup></li>
+    <li>A Reddit post rounds up Lorcana apps and sites, including duels.ink, Dreamborn, InkDecks, the official companion app and card scanners.<sup><a class="cite" href="#src-42" data-n="42" aria-label="Source 42: The big list of Lorcana based apps and websites">[42]</a></sup></li>
+  </ul>
+
+  <h2>Events this week</h2>
+  <p class="muted">8 events from the <a href="https://inkdecks.com/lorcana-tournaments">inkdecks</a> tournament feed. Follow a link for standings and decklists.</p>
+  <ul class="bullets">
+    <li><a href="https://inkdecks.com/lorcana-tournaments/top-choice-gaming-triple-case-tournament-decks-364391">Top Choice Gaming - Triple Case @ Top Choice Gaming</a> <span class="muted">· Event on November 1, 2026 in US, 49 players. Winner: EGO Dre with a deck titled “nnn is bait”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/weblore-4-tournament-decks-364384">WebLore 4 @ Mulligan TCG Shop</a> <span class="muted">· Event on November 1, 2026 in DE, 66 players. Winner: MC_Cleopatrick with a deck titled “Missing a Mickey”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/tournoi-la-forge-03-hyperia-city-tournament-decks-364389">TOURNOI LA FORGE #03 : HYPERIA CITY @ La Forge / Boba</a> <span class="muted">· Event on October 31, 2026 in FR, 91 players. Winner: [IKL] Skenraw with a deck titled “Shift Robot T2 ”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/disney-lorcana-challenge-bangkok-2026-dlc-thailand-tournament-decks-364382">Disney Lorcana Challenge Bangkok 2026 - DLC Thailand @ Saka Saka</a> <span class="muted">· Event on October 31, 2026 in TH, 778 players. Winner: BloodthirstyAvery with a deck titled “Doing His Part”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/inkbound-invitational-qualifier-1-tournament-decks-364327">Inkbound Invitational Qualifier 1 @ JackTradesCards</a> <span class="muted">· Event on October 31, 2026 in GB, 138 players. Winner: DEGENS_River with a deck titled “Snow Fort MVP”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/road-to-lorcana-2-saison-14-tournament-decks-364385">Road To Lorcana 2 - Saison 14 @ Disney Lorcana TCG France</a> <span class="muted">· Event on October 30, 2026 in FR, 10 players. Winner: Corentyn555 with a deck titled “Set 14 - Ambre/Émeraude (Copie)”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/icl-season-4-round-6-tournament-decks-364380">ICL Season 4 Round 6 @ ICL</a> <span class="muted">· Event on October 28, 2026 in US, 66 players. Winner: ​LoreLab Jurgenson with a deck titled “LoreLab - LoreLab Jurgenson”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/monday-night-lorcana-at-public-assembly-tournament-decks-364377">Monday Night Lorcana at Public Assembly @ Public Assembly</a> <span class="muted">· Event on October 26, 2026 in US, 12 players. Winner: Rick G with a deck titled “Frustration Station v6”.</span></li>
+  </ul>
+
+
+  <h2>More links</h2>
+  <ul class="bullets">
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xgz42p/new_to_lorcana_and_pulled_enchantednow_what/">New to Lorcana and pulled Enchanted-now what??</a> <span class="muted">· CrypticLiesandTruths</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xg4f51/custom_lorcana_frame_completed/">Custom Lorcana Frame Completed</a> <span class="muted">· Soft-Ad240</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xh9qag/playing_duelink_on_the_iphone_fold_is_amazing/">Playing duel.ink on the iPhone Fold is amazing! Everything is so clear.</a> <span class="muted">· Squirtle_Shades_</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xljb29/first_lorcana_cards_ive_seen_at_walmart_in_months/">First lorcana cards I&#39;ve seen at Walmart in months</a> <span class="muted">· TrussandFuss</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xhuqzp/displaying_our_stuff/">Displaying our stuff</a> <span class="muted">· Important_Cards</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xhxcsx/fun_baymax_misprint/">Fun Baymax Misprint!</a> <span class="muted">· RedSkullingtonJack</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xk8o0e/metashare_dlc_bangkok_701_players/">Metashare DLC Bangkok (701 players)</a> <span class="muted">· Waiting_for_Dentice</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xkd1br/d23_box_and_playmat/">D23 box and playmat</a> <span class="muted">· WoodenAd4816</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xj0piq/improving_my_amberamethyst_win_rate_on_the_draw/">Improving my Amber/Amethyst Win Rate on the Draw</a> <span class="muted">· skycat88</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xjlce4/making_a_halloween_themed_deck/">Making a Halloween themed deck</a> <span class="muted">· awsome855</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xiht0d/guitar_clarification/">Guitar clarification</a> <span class="muted">· Lucina-Exalt</span></li>
+    <li><span class="tag">reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xj0brm/i_need_suggestions_for_a_good_intro_deck_for_my/">I need suggestions for a good intro deck for my mom.</a> <span class="muted">· OrnerySnoflake</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=ZHyBOLMHXoU">Deck Test Tuesday - Hyperia City [Week 2] - Take Me Down To Hyperia City</a> <span class="muted">· Rules of Villainy Podcast</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/Ap2hLP2VPxw">Merlin Profoundly Curious I an Insanely Powerful Amethyst Card in Disney Lorcana</a> <span class="muted">· Manifest TCG</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/8H-3v7B9hEM">ONE Topdeck Changed EVERYTHING! 😱 | Disney Lorcana</a> <span class="muted">· The Lorcana Cookout</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=Y5EWkF-fk0w">Surprise Announcement! | Episode 113 | Club Lorcana Podcast</a> <span class="muted">· Zan Syed</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/4tEf1phh5aA">Missed DLC Bangkok?! Watch It With a Lorcana Caster!</a> <span class="muted">· Brent Mukai</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=6zeePFbwb6E">Voice Actor Plays FNAF 2 | 20 Viewers = Lights Out 🎃</a> <span class="muted">· Brent Mukai</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/R8mqtC9Pn80">20 Viewers and I Play FNAF 2 in the Dark 😭</a> <span class="muted">· Brent Mukai</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/c4dwvVXtyLw">I Tried Not to Swear Playing FNAF… 🐬 #shorts</a> <span class="muted">· Brent Mukai</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=uPnzbkfgNYY">I Played All 5 Nights at Freddy&#39;s in ONE STREAM (I Regret Every Minute)</a> <span class="muted">· Brent Mukai</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/JVvMIIg8ZBs">I&#39;M STILL #1 IN TOP HOST?!</a> <span class="muted">· Brent Mukai</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=izKCbGgv2UU">We Opened a FULL CASE of Disney Lorcana&#39;s Hyperia City... Was it Worth It?</a> <span class="muted">· Brent Mukai</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=WgStfe02kaM">Amber Emerald Songs Elinor Aggro?!? New Hot Deck in Hyperia City Disney Lorcana</a> <span class="muted">· The Lore College</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/PGgb1DjK5z8">which deck should I play????</a> <span class="muted">· Rebekah Quests</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/pYkbOC5xKrU">on the play and on the draw it’s just a different way of saying who is going first or second! the</a> <span class="muted">· Rebekah Quests</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/7YMkSqu3y6U">it’s the sleeves, not me, I promise 😅</a> <span class="muted">· Rebekah Quests</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/D6iXIPiSYOk">what does ALTER mean in Disney Lorcana? At the start of every game each player had the opportunity</a> <span class="muted">· Rebekah Quests</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=A6XiBKu34zA">LIVE Lorcana Testing: Duelsink Ladder</a> <span class="muted">· Lorcana Goons</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=1S1xY1PvI0I">Let&#39;s Rank The Best Decks For Hyperia Format! - Meta Watch Monday / Disney Lorcana</a> <span class="muted">· Lorcana Goons</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=UsFmo7ui0y8">Why Hyperia City Will Age Well!</a> <span class="muted">· The Illumiteers</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=Jm8rUkS5Jug">The New Meta, Same as the Old Meta? | Let&#39;s Talk Lorcana #157</a> <span class="muted">· The Illumiteers</span></li>
+  </ul>
+
+  <h2>Sources</h2>
+  <ol class="sources">
+    <li id="src-1"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/disney-lorcana-challenge-bangkok-2026-dlc-thailand-tournament-decks-364382" target="_blank" rel="noopener">Disney Lorcana Challenge Bangkok 2026 - DLC Thailand @ Saka Saka</a> <span class="muted">· inkdecks · Oct 31 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-2"><span class="tag">Web</span><a href="https://inkdecks.com/lorcana-tournaments/disney-lorcana-challenge-bangkok-2026-dlc-thailand-final-standings-tournament-decks-364382" target="_blank" rel="noopener">Disney Lorcana Challenge Bangkok 2026 - DLC Thailand - Final Standings</a> <span class="muted">· inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-3"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xl2du5/congratz_to_avery_quest_for_two_on_yt_for_winning/" target="_blank" rel="noopener">Congratz to Avery (Quest For Two on YT) for winning DLC Bangkok with Circle of Life!</a> <span class="muted">· Waiting_for_Dentice · Nov 1 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-4"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xkymob/dlc_bangkok_decklists_778_players_hyperia_city/" target="_blank" rel="noopener">DLC Bangkok Decklists - 778 Players - Hyperia City Meta</a> <span class="muted">· i92segoa · Nov 1 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-5"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xl0x6t/dlc_bangkok_finals_is_a_circle_of_life_mirror/" target="_blank" rel="noopener">DLC Bangkok finals is a Circle of Life mirror match!</a> <span class="muted">· Waiting_for_Dentice · Nov 1 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-6"><span class="tag">Web</span><a href="https://inkdecks.com/lorcana-metagame" target="_blank" rel="noopener">Lorcana Meta Report: Core Constructed November 2026</a> <span class="muted">· inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-7"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xgdqh2/important_play_hub_tiers_page_is_officially_up_on/" target="_blank" rel="noopener">IMPORTANT: Play Hub Tiers page is officially up on the Lorcana website (link below).</a> <span class="muted">· Waiting_for_Dentice · Oct 27 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-8"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xhuey2/set_championship_weekend_dates_have_been_shared/" target="_blank" rel="noopener">Set Championship weekend dates have been shared</a> <span class="muted">· Waiting_for_Dentice · Oct 28 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-9"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=a0MNEF13zXk" target="_blank" rel="noopener">DLC Bangkok! | Top 16 Decklists</a> <span class="muted">· Lorcana Villain · Nov 1 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-10"><span class="tag">Web</span><a href="https://inkdecks.com/lorcana-tournaments/tournoi-la-forge-03-hyperia-city-tournament-decks-364389" target="_blank" rel="noopener">TOURNOI LA FORGE #03 : HYPERIA CITY</a> <span class="muted">· inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-11"><span class="tag">Web</span><a href="https://inkdecks.com/lorcana-tournaments/quest-coast-iv-hyperia-city-tournament-decks-364364" target="_blank" rel="noopener">Quest Coast IV: Hyperia City</a> <span class="muted">· inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-12"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=Vo2x9N_pL8U" target="_blank" rel="noopener">Detectives ON THE META! | El Sombrero del Aprendiz | Top 8 Decklists</a> <span class="muted">· Lorcana Villain · Oct 26 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-13"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=sgJKv89OhmM" target="_blank" rel="noopener">Last Meta Data Before DLC Bangkok | France &amp; Poland | Top 8 Decklists</a> <span class="muted">· Lorcana Villain · Oct 30 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-14"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=R-IlyuA3FqM" target="_blank" rel="noopener">Magical Maneuvers Ep. 10 | Set 14 Purple Steel Deck Tech | Dad Lore| Disney Lorcana</a> <span class="muted">· Manifest TCG · Oct 28 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-15"><span class="tag">YouTube</span><a href="https://www.youtube.com/shorts/G1-1dldHONU" target="_blank" rel="noopener">Shere Khan has made Purple Steel A VERY Powerful deck in Disney Lorcana</a> <span class="muted">· Manifest TCG · Oct 29 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-16"><span class="tag">YouTube</span><a href="https://www.youtube.com/shorts/E_FnrfKMn7Q" target="_blank" rel="noopener">Purple Steel Is THE BEST Tinkerbell deck in Disney Lorcana</a> <span class="muted">· Manifest TCG · Oct 28 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-17"><span class="tag">YouTube</span><a href="https://www.youtube.com/shorts/rvxiA1FrNDg" target="_blank" rel="noopener">Purple Seel Dominate Green Steel!</a> <span class="muted">· Manifest TCG · Oct 30 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-18"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=5kCtUXvExIw" target="_blank" rel="noopener">Disney Lorcana QWIC: Round 1 Ed (ES) vs Jacob Frank (AE) SET 14</a> <span class="muted">· JDZ Quest · Oct 26 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-19"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=WqHeahxGkJs" target="_blank" rel="noopener">Disney Lorcana QWIC: Round 2 vVonderland (AS) vs Shane Downey (AE) SET 14</a> <span class="muted">· JDZ Quest · Oct 27 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-20"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=5Ma1hZYc5CU" target="_blank" rel="noopener">Disney Lorcana QWIC: Round 2 Fungus (Retro) vs Pandemonium Heart (AE) SET 14</a> <span class="muted">· JDZ Quest · Oct 29 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-21"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=PG_QwZb1_RE" target="_blank" rel="noopener">Disney Lorcana QWIC: Round 1 Level 9001 Diego Saz (PS) vs SKY (ER) vs SET 14</a> <span class="muted">· JDZ Quest · Oct 30 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-22"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/inkbound-invitational-qualifier-1-tournament-decks-364327" target="_blank" rel="noopener">Inkbound Invitational Qualifier 1 @ JackTradesCards</a> <span class="muted">· inkdecks · Oct 31 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-23"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/tournoi-la-forge-03-hyperia-city-tournament-decks-364389" target="_blank" rel="noopener">TOURNOI LA FORGE #03 : HYPERIA CITY @ La Forge / Boba</a> <span class="muted">· inkdecks · Oct 31 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-24"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/weblore-4-tournament-decks-364384" target="_blank" rel="noopener">WebLore 4 @ Mulligan TCG Shop</a> <span class="muted">· inkdecks · Nov 1 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-25"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/top-choice-gaming-triple-case-tournament-decks-364391" target="_blank" rel="noopener">Top Choice Gaming - Triple Case @ Top Choice Gaming</a> <span class="muted">· inkdecks · Nov 1 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-26"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=02rS82YXL7Q" target="_blank" rel="noopener">Disney Lorcana Hyperia City - Triple Case Tournament @ Top Choice Gaming</a> <span class="muted">· The Lorcana Cookout · Nov 2 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-27"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/icl-season-4-round-6-tournament-decks-364380" target="_blank" rel="noopener">ICL Season 4 Round 6 @ ICL</a> <span class="muted">· inkdecks · Oct 28 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-28"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=DhWXVKOBtgs" target="_blank" rel="noopener">ICL Season 4 Round 6: Ink &amp; Lore vs Friendly Neighbourhood - INFINITY WEEK!</a> <span class="muted">· Illumineer Champions League · Oct 29 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-29"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=bN85CMjRQps" target="_blank" rel="noopener">ICL Season 4 Round 6: Inknights vs The Guardians of Light - INFINITY WEEK!</a> <span class="muted">· Illumineer Champions League · Oct 28 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-30"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=nvMHFfMXBiA" target="_blank" rel="noopener">Disney Lorcana QWIC: Round 2 Jacob Frank (AE) vs Carl Go Boom (ES) SET 14</a> <span class="muted">· JDZ Quest · Oct 28 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-31"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xgfwn9/new_tier_system/" target="_blank" rel="noopener">New tier system</a> <span class="muted">· TyrBloodhand · Oct 27 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-32"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=F0EItRamUQo" target="_blank" rel="noopener">120th Rule of Villainy - Nick Wild’n Out with Detectives</a> <span class="muted">· Rules of Villainy Podcast · Oct 30 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-33"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xjg3zx/new_card_reveal_at_lucca_comics_italy/" target="_blank" rel="noopener">New card reveal at Lucca Comics (Italy)</a> <span class="muted">· Waiting_for_Dentice · Oct 30 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-34"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xgfsdp/where_are_the_troves/" target="_blank" rel="noopener">Where are the troves??</a> <span class="muted">· Zlone01 · Oct 27 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-35"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xjxxn5/quality_needs_improvement/" target="_blank" rel="noopener">Quality needs improvement</a> <span class="muted">· Electronic_Truth_350 · Oct 31 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-36"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xkfz1o/psa_enchanted_rate_is_not_196_packs/" target="_blank" rel="noopener">PSA: Enchanted rate is NOT 1:96 packs*</a> <span class="muted">· Narzghal · Oct 31 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-37"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=RfZhepX8Vkc" target="_blank" rel="noopener">Alter Academy 73 (Featuring Justice on Hyperia City Amber/Emerald Circle Songs!)</a> <span class="muted">· JBaum · Oct 29 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-38"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=fHShFOw8zis" target="_blank" rel="noopener">DLC Bangkok Day 2 WATCH PARTY! | Official Lorcana Caster Reacts! (Portrait)</a> <span class="muted">· Brent Mukai · Nov 1 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-39"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xg5xuh/hyperia_city_is_not_a_bad_set_just_because_its_at/" target="_blank" rel="noopener">Hyperia City is not a bad set just because it&#39;s at MSRP</a> <span class="muted">· AdditionalRuin5275 · Oct 26 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-40"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=fY78xxywG7o" target="_blank" rel="noopener">Prices Fall But Is It Time To Buy? (Lorcana MARKET WATCH &amp; NEWS) - Ep. 252 10/30</a> <span class="muted">· Lorcana Goons · Oct 30 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-41"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xgkg3o/a_moment_of_silence_please_for_people_who_paid/" target="_blank" rel="noopener">A moment of silence please for people who paid $250 for the woody store champ promo a couple months ago. Also I really wish they&#39;d give out playable cards for these events</a> <span class="muted">· mootxico · Oct 27 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-42"><span class="tag">Reddit</span><a href="https://www.reddit.com/r/Lorcana/comments/1xhami8/the_big_list_of_lorcana_based_apps_and_websites/" target="_blank" rel="noopener">The big list of Lorcana based apps and websites</a> <span class="muted">· DorkyDisneyDad · Oct 28 · reddit.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+  </ol>
+
+  <footer>
+    Summaries written by Claude from the linked sources. Follow the links before relying on a detail.
+    Generated 2026-11-02 15:02 UTC. <a href="../index.html">All digests</a>
+  </footer>
+</main>
+<script type="application/json" id="cite-data">[{"kind": "inkdecks", "meta": "inkdecks \u00b7 Oct 31 \u00b7 inkdecks.com", "n": 1, "preview": "Event on October 31, 2026 in TH, 778 players. Winner: BloodthirstyAvery with a deck titled \u201cDoing His Part\u201d.", "title": "Disney Lorcana Challenge Bangkok 2026 - DLC Thailand @ Saka Saka", "url": "https://inkdecks.com/lorcana-tournaments/disney-lorcana-challenge-bangkok-2026-dlc-thailand-tournament-decks-364382"}, {"kind": "Web", "meta": "inkdecks.com", "n": 2, "preview": "About 775 players entered the DLC Bangkok on Oct 31, and InkDecks\u0027 final standings show BloodthirstyAvery winning at 14-1-0 with Amber/Emerald Circle, ahead of nobita in 2nd and FL-rui in 3rd (Ravensburger hasn\u0027t posted official results\u2026", "title": "Disney Lorcana Challenge Bangkok 2026 - DLC Thailand - Final Standings", "url": "https://inkdecks.com/lorcana-tournaments/disney-lorcana-challenge-bangkok-2026-dlc-thailand-final-standings-tournament-decks-364382"}, {"kind": "Reddit", "meta": "Waiting_for_Dentice \u00b7 Nov 1 \u00b7 reddit.com", "n": 3, "preview": "", "title": "Congratz to Avery (Quest For Two on YT) for winning DLC Bangkok with Circle of Life!", "url": "https://www.reddit.com/r/Lorcana/comments/1xl2du5/congratz_to_avery_quest_for_two_on_yt_for_winning/"}, {"kind": "Reddit", "meta": "i92segoa \u00b7 Nov 1 \u00b7 reddit.com", "n": 4, "preview": "We\u2019ve just finished adding all the decklists from the first Lorcana Challenge of the Hyperia City era to Inkdecks! Top 8 is about to start, and only 1 of the 8 decks isn\u2019t Emerald. Will it be able to take the trophy? All decklists:\u2026", "title": "DLC Bangkok Decklists - 778 Players - Hyperia City Meta", "url": "https://www.reddit.com/r/Lorcana/comments/1xkymob/dlc_bangkok_decklists_778_players_hyperia_city/"}, {"kind": "Reddit", "meta": "Waiting_for_Dentice \u00b7 Nov 1 \u00b7 reddit.com", "n": 5, "preview": "", "title": "DLC Bangkok finals is a Circle of Life mirror match!", "url": "https://www.reddit.com/r/Lorcana/comments/1xl0x6t/dlc_bangkok_finals_is_a_circle_of_life_mirror/"}, {"kind": "Web", "meta": "inkdecks.com", "n": 6, "preview": "InkDecks\u0027 first Hyperia City meta report has Emerald/Steel Evasives on top with about 23% of the field, followed by Amber/Emerald Circle and Amber/Sapphire Detectives.", "title": "Lorcana Meta Report: Core Constructed November 2026", "url": "https://inkdecks.com/lorcana-metagame"}, {"kind": "Reddit", "meta": "Waiting_for_Dentice \u00b7 Oct 27 \u00b7 reddit.com", "n": 7, "preview": "https://www.disneylorcana.com/en-US/resources/rph-tiers", "title": "IMPORTANT: Play Hub Tiers page is officially up on the Lorcana website (link below).", "url": "https://www.reddit.com/r/Lorcana/comments/1xgdqh2/important_play_hub_tiers_page_is_officially_up_on/"}, {"kind": "Reddit", "meta": "Waiting_for_Dentice \u00b7 Oct 28 \u00b7 reddit.com", "n": 8, "preview": "", "title": "Set Championship weekend dates have been shared", "url": "https://www.reddit.com/r/Lorcana/comments/1xhuey2/set_championship_weekend_dates_have_been_shared/"}, {"kind": "YouTube", "meta": "Lorcana Villain \u00b7 Nov 1 \u00b7 youtube.com", "n": 9, "preview": "Welcome to Lorcana Villain! A channel dedicated to the Disney Lorcana TCG! Today we are taking a look at the top 16 decklists from Disney Lorcana Challenge Bangkok! ----------------------------------- Follow me on X!\u2026", "title": "DLC Bangkok! | Top 16 Decklists", "url": "https://www.youtube.com/watch?v=a0MNEF13zXk"}, {"kind": "Web", "meta": "inkdecks.com", "n": 10, "preview": "At this 91-player French event, about 34% of decks were Amber/Emerald and about 20% were Emerald/Steel, which supports the two-deck split at the top of the new format.", "title": "TOURNOI LA FORGE #03 : HYPERIA CITY", "url": "https://inkdecks.com/lorcana-tournaments/tournoi-la-forge-03-hyperia-city-tournament-decks-364389"}, {"kind": "Web", "meta": "inkdecks.com", "n": 11, "preview": "Emerald/Steel was the most-played deck at this smaller Hyperia City event (about 30% of 27 decks), with Amber/Amethyst and Amber/Sapphire each around 19%.", "title": "Quest Coast IV: Hyperia City", "url": "https://inkdecks.com/lorcana-tournaments/quest-coast-iv-hyperia-city-tournament-decks-364364"}, {"kind": "YouTube", "meta": "Lorcana Villain \u00b7 Oct 26 \u00b7 youtube.com", "n": 12, "preview": "Welcome to Lorcana Villain! A channel dedicated to the Disney Lorcana TCG! Today we are taking a look at the 8 decklists from a 50 player event in Spain hosted by El Sombrero del Aprendiz! ----------------------------------- Follow me on\u2026", "title": "Detectives ON THE META! | El Sombrero del Aprendiz | Top 8 Decklists", "url": "https://www.youtube.com/watch?v=Vo2x9N_pL8U"}, {"kind": "YouTube", "meta": "Lorcana Villain \u00b7 Oct 30 \u00b7 youtube.com", "n": 13, "preview": "Welcome to Lorcana Villain! A channel dedicated to the Disney Lorcana TCG! Today we are taking a look at the 8 decklists from two events that took place in Poland and France! ----------------------------------- Follow me on X!\u2026", "title": "Last Meta Data Before DLC Bangkok | France \u0026 Poland | Top 8 Decklists", "url": "https://www.youtube.com/watch?v=sgJKv89OhmM"}, {"kind": "YouTube", "meta": "Manifest TCG \u00b7 Oct 28 \u00b7 youtube.com", "n": 14, "preview": "On our tenth episode of Magical Maneuvers were joined by Dad Lore! Dad Lore walks us through his Amethyst Steel deck hes been grinding with on the ladder. Amethyst Steel is looking to be one of the strongest decks in the Set 14 Hyperia\u2026", "title": "Magical Maneuvers Ep. 10 | Set 14 Purple Steel Deck Tech | Dad Lore| Disney Lorcana", "url": "https://www.youtube.com/watch?v=R-IlyuA3FqM"}, {"kind": "YouTube", "meta": "Manifest TCG \u00b7 Oct 29 \u00b7 youtube.com", "n": 15, "preview": "On our tenth episode of Magical Maneuvers were joined by Dad Lore! Dad Lore walks us through his Amethyst Steel deck hes been grinding with on the ladder. Amethyst Steel is looking to be one of the strongest decks in the Set 14 Hyperia\u2026", "title": "Shere Khan has made Purple Steel A VERY Powerful deck in Disney Lorcana", "url": "https://www.youtube.com/shorts/G1-1dldHONU"}, {"kind": "YouTube", "meta": "Manifest TCG \u00b7 Oct 28 \u00b7 youtube.com", "n": 16, "preview": "On our tenth episode of Magical Maneuvers were joined by Dad Lore! Dad Lore walks us through his Amethyst Steel deck hes been grinding with on the ladder. Amethyst Steel is looking to be one of the strongest decks in the Set 14 Hyperia\u2026", "title": "Purple Steel Is THE BEST Tinkerbell deck in Disney Lorcana", "url": "https://www.youtube.com/shorts/E_FnrfKMn7Q"}, {"kind": "YouTube", "meta": "Manifest TCG \u00b7 Oct 30 \u00b7 youtube.com", "n": 17, "preview": "On our tenth episode of Magical Maneuvers were joined by Dad Lore! Dad Lore walks us through his Amethyst Steel deck hes been grinding with on the ladder. Amethyst Steel is looking to be one of the strongest decks in the Set 14 Hyperia\u2026", "title": "Purple Seel Dominate Green Steel!", "url": "https://www.youtube.com/shorts/rvxiA1FrNDg"}, {"kind": "YouTube", "meta": "JDZ Quest \u00b7 Oct 26 \u00b7 youtube.com", "n": 18, "preview": "Quest World Iconic Clash | Just Ed vs. Jacob Frank | Disney Lorcana Top 16 Welcome to another round of the Quest World Iconic Clash, a Top 16 single-elimination Disney Lorcana Trading Card Game tournament featuring elite players from\u2026", "title": "Disney Lorcana QWIC: Round 1 Ed (ES) vs Jacob Frank (AE) SET 14", "url": "https://www.youtube.com/watch?v=5kCtUXvExIw"}, {"kind": "YouTube", "meta": "JDZ Quest \u00b7 Oct 27 \u00b7 youtube.com", "n": 19, "preview": "Quest World Iconic Clash | vVonderland vs. Shane Downey | Disney Lorcana Top 8 Welcome to Round 2: Top 8 of the Quest World Iconic Clash, a competitive Disney Lorcana Trading Card Game tournament featuring some of the best players in the\u2026", "title": "Disney Lorcana QWIC: Round 2 vVonderland (AS) vs Shane Downey (AE) SET 14", "url": "https://www.youtube.com/watch?v=WqHeahxGkJs"}, {"kind": "YouTube", "meta": "JDZ Quest \u00b7 Oct 29 \u00b7 youtube.com", "n": 20, "preview": "Welcome back to the Quest World Iconic Clash, a Top 16 single-elimination Disney Lorcana Trading Card Game tournament featuring some of the best players in the world! In this exciting matchup, Fungus faces off against Pandemonium Heart in\u2026", "title": "Disney Lorcana QWIC: Round 2 Fungus (Retro) vs Pandemonium Heart (AE) SET 14", "url": "https://www.youtube.com/watch?v=5Ma1hZYc5CU"}, {"kind": "YouTube", "meta": "JDZ Quest \u00b7 Oct 30 \u00b7 youtube.com", "n": 21, "preview": "Welcome to the Quest World Iconic Clash, a Top 16 single-elimination Disney Lorcana Trading Card Game tournament featuring some of the best players in the world! Sky, the North American Championship runner-up with multiple Golden Mickeys\u2026", "title": "Disney Lorcana QWIC: Round 1 Level 9001 Diego Saz (PS) vs SKY (ER) vs SET 14", "url": "https://www.youtube.com/watch?v=PG_QwZb1_RE"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Oct 31 \u00b7 inkdecks.com", "n": 22, "preview": "Event on October 31, 2026 in GB, 138 players. Winner: DEGENS_River with a deck titled \u201cSnow Fort MVP\u201d.", "title": "Inkbound Invitational Qualifier 1 @ JackTradesCards", "url": "https://inkdecks.com/lorcana-tournaments/inkbound-invitational-qualifier-1-tournament-decks-364327"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Oct 31 \u00b7 inkdecks.com", "n": 23, "preview": "Event on October 31, 2026 in FR, 91 players. Winner: [IKL] Skenraw with a deck titled \u201cShift Robot T2 \u201d.", "title": "TOURNOI LA FORGE #03 : HYPERIA CITY @ La Forge / Boba", "url": "https://inkdecks.com/lorcana-tournaments/tournoi-la-forge-03-hyperia-city-tournament-decks-364389"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Nov 1 \u00b7 inkdecks.com", "n": 24, "preview": "Event on November 1, 2026 in DE, 66 players. Winner: MC_Cleopatrick with a deck titled \u201cMissing a Mickey\u201d.", "title": "WebLore 4 @ Mulligan TCG Shop", "url": "https://inkdecks.com/lorcana-tournaments/weblore-4-tournament-decks-364384"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Nov 1 \u00b7 inkdecks.com", "n": 25, "preview": "Event on November 1, 2026 in US, 49 players. Winner: EGO Dre with a deck titled \u201cnnn is bait\u201d.", "title": "Top Choice Gaming - Triple Case @ Top Choice Gaming", "url": "https://inkdecks.com/lorcana-tournaments/top-choice-gaming-triple-case-tournament-decks-364391"}, {"kind": "YouTube", "meta": "The Lorcana Cookout \u00b7 Nov 2 \u00b7 youtube.com", "n": 26, "preview": "Disney Lorcana Hyperia City - Triple Case Tournament @ Top Choice Gaming 00:00 Round 1 54:09 Round 2 1:56:53 Round 3 3:07:28 Round 4 4:10:38 Round 5 5:16:28 Round 6 6:26:00 Top 8 7:38:35 Top 4 8:55:30 Finals", "title": "Disney Lorcana Hyperia City - Triple Case Tournament @ Top Choice Gaming", "url": "https://www.youtube.com/watch?v=02rS82YXL7Q"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Oct 28 \u00b7 inkdecks.com", "n": 27, "preview": "Event on October 28, 2026 in US, 66 players. Winner: \u200bLoreLab Jurgenson with a deck titled \u201cLoreLab - LoreLab Jurgenson\u201d.", "title": "ICL Season 4 Round 6 @ ICL", "url": "https://inkdecks.com/lorcana-tournaments/icl-season-4-round-6-tournament-decks-364380"}, {"kind": "YouTube", "meta": "Illumineer Champions League \u00b7 Oct 29 \u00b7 youtube.com", "n": 28, "preview": "LIVE Disney Lorcana! ICL Season 4 Round 6: Ink \u0026 Lore vs Friendly Neighbourhood - INFINITY WEEK! ICL Decklists : https://inkdecks.com/organizations/organization-illumineer-champions-league-icl-584 Want to try and get your team in? or\u2026", "title": "ICL Season 4 Round 6: Ink \u0026 Lore vs Friendly Neighbourhood - INFINITY WEEK!", "url": "https://www.youtube.com/watch?v=DhWXVKOBtgs"}, {"kind": "YouTube", "meta": "Illumineer Champions League \u00b7 Oct 28 \u00b7 youtube.com", "n": 29, "preview": "LIVE Disney Lorcana! ICL Season 4 Round 6: Inknights vs The Guardians of Light - INFINITY WEEK! ICL Decklists : https://inkdecks.com/organizations/organization-illumineer-champions-league-icl-584 Want to try and get your team in? or trying\u2026", "title": "ICL Season 4 Round 6: Inknights vs The Guardians of Light - INFINITY WEEK!", "url": "https://www.youtube.com/watch?v=bN85CMjRQps"}, {"kind": "YouTube", "meta": "JDZ Quest \u00b7 Oct 28 \u00b7 youtube.com", "n": 30, "preview": "The Quest World Iconic Clash continues with another exciting Round 2 matchup! This time, we\u0027re bringing you a showdown between two incredible Disney Lorcana competitors: Carl Go Boom vs Jacob Frank! With the World Championship just a few\u2026", "title": "Disney Lorcana QWIC: Round 2 Jacob Frank (AE) vs Carl Go Boom (ES) SET 14", "url": "https://www.youtube.com/watch?v=nvMHFfMXBiA"}, {"kind": "Reddit", "meta": "TyrBloodhand \u00b7 Oct 27 \u00b7 reddit.com", "n": 31, "preview": "Does anyone have the numbers stores need to hit for each tier in this starting period that runs through Nov 1? On the website I only saw the numbers to hit through 4 sets.", "title": "New tier system", "url": "https://www.reddit.com/r/Lorcana/comments/1xgfwn9/new_tier_system/"}, {"kind": "YouTube", "meta": "Rules of Villainy Podcast \u00b7 Oct 30 \u00b7 youtube.com", "n": 32, "preview": "Happy Halloween, villains! This week the villainous trio discuss the store tier program, break down their favorite decks so far in the Hyperia City meta game and answer the most important question of all\u2026what\u2019s the meta on Halloween candy?\u2026", "title": "120th Rule of Villainy - Nick Wild\u2019n Out with Detectives", "url": "https://www.youtube.com/watch?v=F0EItRamUQo"}, {"kind": "Reddit", "meta": "Waiting_for_Dentice \u00b7 Oct 30 \u00b7 reddit.com", "n": 33, "preview": "", "title": "New card reveal at Lucca Comics (Italy)", "url": "https://www.reddit.com/r/Lorcana/comments/1xjg3zx/new_card_reveal_at_lucca_comics_italy/"}, {"kind": "Reddit", "meta": "Zlone01 \u00b7 Oct 27 \u00b7 reddit.com", "n": 34, "preview": "Pic for attention\u2014 I have 4 active LGS in my area, plus two targets, a Best Buy, and a Barnes and Nobel. None of the shops got in troves. I pre-ordered my trove and case from my normal shop. They normally don\u2019t have issue getting release\u2026", "title": "Where are the troves??", "url": "https://www.reddit.com/r/Lorcana/comments/1xgfsdp/where_are_the_troves/"}, {"kind": "Reddit", "meta": "Electronic_Truth_350 \u00b7 Oct 31 \u00b7 reddit.com", "n": 35, "preview": "This is just an example this is the first time I\u0027ve opened a trove thats this messed up inside. Almost every foil card has scratches, multiple cards with color saturation issues. If they are serious about the upcoming collector boxes this\u2026", "title": "Quality needs improvement", "url": "https://www.reddit.com/r/Lorcana/comments/1xjxxn5/quality_needs_improvement/"}, {"kind": "Reddit", "meta": "Narzghal \u00b7 Oct 31 \u00b7 reddit.com", "n": 36, "preview": "https://preview.redd.it/2l0icx7e4uyh1.png?width=1204\u0026format=png\u0026auto=webp\u0026s=0cadb768461cc2bf7b01f1a5c9348f171e868a03 https://preview.redd.it/182jmchz6uyh1.png?width=1170\u0026format=png\u0026auto=webp\u0026s=73958e2bf9ac6850a9be4be15980057dd1cd2126\u2026", "title": "PSA: Enchanted rate is NOT 1:96 packs*", "url": "https://www.reddit.com/r/Lorcana/comments/1xkfz1o/psa_enchanted_rate_is_not_196_packs/"}, {"kind": "YouTube", "meta": "JBaum \u00b7 Oct 29 \u00b7 youtube.com", "n": 37, "preview": "Welcome to Alter Academy, where we bring in a Special Guest each week to go over how to properly Alter vs the most popular decks in the Disney Lorcana Trading Card Game! This week\u0027s Special Guest is Justice on Amber/Emerald Circle Songs.\u2026", "title": "Alter Academy 73 (Featuring Justice on Hyperia City Amber/Emerald Circle Songs!)", "url": "https://www.youtube.com/watch?v=RfZhepX8Vkc"}, {"kind": "YouTube", "meta": "Brent Mukai \u00b7 Nov 1 \u00b7 youtube.com", "n": 38, "preview": "The Disney Lorcana Challenge Bangkok 2026 has wrapped up, and I\u0027m watching back day 2! I\u0027ll be reacting to the matches, chilling, chatting and seeing what we can learn from some of the best Lorcana players in the world. Plus, we might have\u2026", "title": "DLC Bangkok Day 2 WATCH PARTY! | Official Lorcana Caster Reacts! (Portrait)", "url": "https://www.youtube.com/watch?v=fHShFOw8zis"}, {"kind": "Reddit", "meta": "AdditionalRuin5275 \u00b7 Oct 26 \u00b7 reddit.com", "n": 39, "preview": "I think the set is great and has a ton of really good playable legendries and super Rares that carry value. CoCo is one of my favorite Disney movies it\u0027s definitely a sleeper IMO. Just because the price of product is at MSRP people are\u2026", "title": "Hyperia City is not a bad set just because it\u0027s at MSRP", "url": "https://www.reddit.com/r/Lorcana/comments/1xg5xuh/hyperia_city_is_not_a_bad_set_just_because_its_at/"}, {"kind": "YouTube", "meta": "Lorcana Goons \u00b7 Oct 30 \u00b7 youtube.com", "n": 40, "preview": "GOONScord: https://discord.gg/Y6ye3JcJtV Patreon: https://www.patreon.com/LorcanaGoons902 Merch: https://lorcana-goons-shop.fourthwall.com/ Twitter: https://twitter.com/LorcanaGoons Facebook: https://www.facebook.com/profile.php?...\u2026", "title": "Prices Fall But Is It Time To Buy? (Lorcana MARKET WATCH \u0026 NEWS) - Ep. 252 10/30", "url": "https://www.youtube.com/watch?v=fY78xxywG7o"}, {"kind": "Reddit", "meta": "mootxico \u00b7 Oct 27 \u00b7 reddit.com", "n": 41, "preview": "", "title": "A moment of silence please for people who paid $250 for the woody store champ promo a couple months ago. Also I really wish they\u0027d give out playable cards for these events", "url": "https://www.reddit.com/r/Lorcana/comments/1xgkg3o/a_moment_of_silence_please_for_people_who_paid/"}, {"kind": "Reddit", "meta": "DorkyDisneyDad \u00b7 Oct 28 \u00b7 reddit.com", "n": 42, "preview": "App / Site Function Brief Summary [Duels.ink]( https://duels.ink/ ) Online Play, Practice, Deck Building Browser-based Lorcana gameplay with bots, online multiplayer, deck builder and puzzles. [Dreamborn.ink]( https://dreamborn.ink/ )\u2026", "title": "The big list of Lorcana based apps and websites", "url": "https://www.reddit.com/r/Lorcana/comments/1xhami8/the_big_list_of_lorcana_based_apps_and_websites/"}]</script>
+<script>
+// Citation popovers: hover or focus a [n] to preview its source. The title opens
+// the source in a new tab; "Jump to source" scrolls to it in the Sources list,
+// which is highlighted with a link back to where you were reading.
+(function () {
+  var data = {};
+  JSON.parse(document.getElementById("cite-data").textContent).forEach(function (s) { data[s.n] = s; });
+  var pop = document.createElement("div");
+  pop.className = "cite-pop";
+  pop.id = "cite-pop";
+  pop.setAttribute("role", "dialog");
+  pop.hidden = true;
+  document.body.appendChild(pop);
+
+  var current = null, hideTimer = null, showTimer = null, lastCite = null;
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+
+  function show(cite) {
+    clearTimeout(hideTimer);
+    var s = data[cite.dataset.n];
+    if (!s) return;
+    current = cite;
+    pop.replaceChildren();
+    var head = el("div", "cite-pop-head");
+    head.append(el("span", "tag", s.kind));
+    if (s.meta) head.append(el("span", "muted", s.meta));
+    var title = el("a", "cite-pop-title", s.title);
+    title.href = s.url; title.target = "_blank"; title.rel = "noopener";
+    title.append(el("span", "cite-pop-ext", " ↗"));
+    pop.append(head, title);
+    if (s.preview) pop.append(el("p", "cite-pop-preview", s.preview));
+    var jump = el("a", "cite-pop-jump", "Jump to source [" + s.n + "] ↓");
+    jump.href = "#src-" + s.n;
+    jump.addEventListener("click", function () { lastCite = cite; hide(true); });
+    pop.append(jump);
+    // Sit right after the citation so Tab moves from [n] into the popover's links.
+    cite.parentNode.after(pop);
+    pop.hidden = false;
+    cite.setAttribute("aria-expanded", "true");
+    cite.setAttribute("aria-controls", "cite-pop");
+    place(cite);
+  }
+
+  function place(cite) {
+    var r = cite.getBoundingClientRect(), m = 8;
+    pop.style.left = "0px"; pop.style.top = "0px";
+    var w = pop.offsetWidth, h = pop.offsetHeight;
+    var left = Math.min(Math.max(m, r.left + r.width / 2 - w / 2), window.innerWidth - w - m);
+    var top = r.bottom + 6;
+    if (top + h > window.innerHeight - m && r.top - h - 6 > m) top = r.top - h - 6;
+    pop.style.left = left + window.scrollX + "px";
+    pop.style.top = top + window.scrollY + "px";
+  }
+
+  function hide(now) {
+    clearTimeout(showTimer);
+    clearTimeout(hideTimer);
+    var go = function () {
+      pop.hidden = true;
+      if (current) current.setAttribute("aria-expanded", "false");
+      current = null;
+    };
+    now ? go() : (hideTimer = setTimeout(go, 200));
+  }
+
+  var lastPointer = "mouse";
+  document.addEventListener("pointerdown", function (e) { lastPointer = e.pointerType; }, true);
+
+  document.querySelectorAll("a.cite").forEach(function (cite) {
+    cite.setAttribute("aria-expanded", "false");
+    cite.addEventListener("mouseenter", function () {
+      if (lastPointer !== "mouse") return;
+      clearTimeout(hideTimer);
+      showTimer = setTimeout(function () { show(cite); }, 120);
+    });
+    cite.addEventListener("mouseleave", function () { clearTimeout(showTimer); hide(); });
+    cite.addEventListener("focus", function () { if (lastPointer === "mouse" || !current) show(cite); });
+    cite.addEventListener("click", function (e) {
+      // On touch screens the first tap previews; tapping the same [n] again jumps.
+      if (lastPointer !== "mouse" && current !== cite) { e.preventDefault(); show(cite); return; }
+      lastCite = cite;
+      hide(true);
+    });
+  });
+
+  pop.addEventListener("mouseenter", function () { clearTimeout(hideTimer); });
+  pop.addEventListener("mouseleave", function () { if (lastPointer === "mouse") hide(); });
+  pop.addEventListener("focusout", function (e) {
+    if (!pop.contains(e.relatedTarget) && e.relatedTarget !== current) hide();
+  });
+  document.addEventListener("focusout", function (e) {
+    if (e.target === current && !pop.contains(e.relatedTarget)) hide();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && current) { var c = current; hide(true); c.focus(); }
+  });
+  document.addEventListener("click", function (e) {
+    if (current && !pop.contains(e.target) && e.target !== current) hide(true);
+  });
+  window.addEventListener("resize", function () { if (current) place(current); });
+
+  // After a jump, offer a way back to the citation that was clicked.
+  function markTarget() {
+    document.querySelectorAll("ol.sources a.back").forEach(function (b) { b.hidden = true; });
+    var li = location.hash.indexOf("#src-") === 0 && document.getElementById(location.hash.slice(1));
+    if (li && lastCite) li.querySelector("a.back").hidden = false;
+  }
+  window.addEventListener("hashchange", markTarget);
+  document.querySelectorAll("ol.sources a.back").forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (!lastCite) return;
+      b.hidden = true;
+      lastCite.scrollIntoView({ block: "center" });
+      lastCite.focus({ preventScroll: true });
+    });
+  });
+})();
+</script>
+</body>
+</html>
