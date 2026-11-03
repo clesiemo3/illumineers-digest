@@ -2,6 +2,8 @@
 name = "illumineers-digest"
 version = "0.1.0"
 description = "Weekly and on-demand Disney Lorcana news digest, summarized by Claude."
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.12"
 dependencies = [
     "anthropic>=0.116",

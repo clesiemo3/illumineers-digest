@@ -1,4 +1,5 @@
 import argparse
+import json
 import shutil
 import sys
 from datetime import date, datetime, timezone
@@ -47,7 +48,7 @@ def main(argv=None) -> int:
         return 0
     if args.cmd == "render":
         data, summary = _load(args.slug)
-        print(f"Wrote {_write(cfg, data, summary)}")
+        print(f"Wrote {_write(cfg, data, summary, keep_published=True)}")
         return 0
 
     data = _collect(cfg, args.end)
@@ -106,16 +107,23 @@ def _load(slug: str) -> tuple[Collected, DigestSummary | None]:
     return data, DigestSummary.model_validate_json(s.read_text()) if s.exists() else None
 
 
-def _write(cfg, data: Collected, summary: DigestSummary | None) -> Path:
+def _write(cfg, data: Collected, summary: DigestSummary | None, *, keep_published: bool = False) -> Path:
     html = render.render_digest(cfg, data, summary)
+    slug = data.end.isoformat()
+    published = format_datetime(datetime.now(timezone.utc))
+    # A re-render only changes the page's look, so keep the original publish date;
+    # otherwise RSS readers would show old digests as new.
+    existing = SITE / "digests" / f"{slug}.json"
+    if keep_published and existing.exists():
+        published = json.loads(existing.read_text()).get("published", published)
     meta = {
         "title": summary.headline if summary else f"This week in Lorcana ({data.end:%b %-d})",
         "start": data.start.isoformat(),
         "end": data.end.isoformat(),
-        "published": format_datetime(datetime.now(timezone.utc)),
+        "published": published,
         "summary": [b.text for b in summary.tldr] if summary else [],
     }
-    return render.write_site(cfg, SITE, data.end.isoformat(), html, meta)
+    return render.write_site(cfg, SITE, slug, html, meta)
 
 
 if __name__ == "__main__":
