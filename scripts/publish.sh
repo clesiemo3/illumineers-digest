@@ -10,6 +10,18 @@ cd "$(dirname "$0")/.."
 echo "=== $(date '+%Y-%m-%d %H:%M:%S') digest run ==="
 
 git pull --rebase --autostash --quiet
+
+# Refresh the saved inkdecks feed. Only replace the old copy when the download
+# succeeds and is actually RSS, so a Cloudflare block page never overwrites it.
+if curl -fsS -o inkdecks.rss.new https://inkdecks.com/lorcana-tournaments/feed.rss \
+    && grep -q "<rss" inkdecks.rss.new; then
+  mv inkdecks.rss.new inkdecks.rss
+  echo "Downloaded a fresh inkdecks feed."
+else
+  rm -f inkdecks.rss.new
+  echo "inkdecks feed download failed; using the saved copy." >&2
+fi
+
 uv run digest build "$@"
 
 git add data site
