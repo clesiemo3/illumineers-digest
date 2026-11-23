@@ -1,7 +1,7 @@
 # Inbox
 
-Paste links worth including in the next digest: Facebook group posts, Discord
-messages, articles, anything the collectors don't reach. Put them under a
+Paste links worth including in the next digest: Facebook group posts, Reddit
+threads, Discord messages, articles, anything the collectors don't reach. Put them under a
 date heading, one per line, with an optional note after a dash. Entries older
 than the digest window are ignored, so there's no need to clear this file.
 

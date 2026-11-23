@@ -27,7 +27,7 @@ Python, not by Claude.
 |---|---|---|
 | Tournaments | [Lorcanahunter](https://lorcanahunter.com/en/past-events) event pages | Events with decklists, used for the ink-pair and player tables. Usually a week or two behind. |
 | Events this week | [inkdecks](https://inkdecks.com/lorcana-tournaments) RSS feed | Used with the site owner's permission: titles, descriptions and links only, never decklists. Cloudflare blocks scripts from the feed, so see "Saving the inkdecks feed" below. |
-| Reddit | Public RSS of r/Lorcana top posts for the week | No API key. |
+| Reddit | Off: `inbox.md` | Reddit shut down public RSS feeds in November 2026 and no longer grants new API access. Paste notable r/Lorcana threads into the inbox; big stories also come through web search. The collector stays in the code behind `reddit.enabled`. |
 | YouTube | Channel RSS feeds | Add channel IDs in `config/accounts.yaml`. |
 | Bluesky | Public author feeds; optional keyword search | Search needs `BLUESKY_HANDLE` + `BLUESKY_APP_PASSWORD`. |
 | X / Twitter | Claude web search | No X API (it's paid per read). X handles in `accounts.yaml` help Claude recognize notable posts. |

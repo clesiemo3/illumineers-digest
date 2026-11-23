@@ -15,7 +15,8 @@ def collect_all(cfg: Config, end: date) -> Collected:
     if cfg["tournaments"].get("lorcanahunter", True):
         _run(out, "lorcanahunter", lambda: out.tournaments.extend(lorcanahunter.collect(cfg, t_start, end)))
     _run(out, "inkdecks", lambda: out.items.extend(inkdecks.collect(cfg, since)))
-    _run(out, "reddit", lambda: out.items.extend(reddit.collect(cfg, since)))
+    if cfg["reddit"].get("enabled", True):
+        _run(out, "reddit", lambda: out.items.extend(reddit.collect(cfg, since)))
     _run(out, "youtube", lambda: out.items.extend(youtube.collect(cfg, since)))
     _run(out, "bluesky", lambda: out.items.extend(bluesky.collect(cfg, since)))
     _run(out, "inbox", lambda: out.items.extend(inbox.collect(start, end)))

@@ -29,6 +29,9 @@ tournaments:
     saved_file: inkdecks.rss
 
 reddit:
+  # Off: Reddit shut down public RSS feeds in November 2026 and no longer
+  # grants new API access. Put notable threads in inbox.md instead.
+  enabled: false
   subreddits: [Lorcana]
   limit: 25
 

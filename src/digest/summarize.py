@@ -179,7 +179,7 @@ def _summary_prompt(data: Collected) -> str:
 </collected_data>
 
 How to write it:
-- Every bullet must cite the IDs it is based on ("t-3", "reddit-2", "web-5"...). Use only IDs \
+- Every bullet must cite the IDs it is based on ("inkdecks-3", "youtube-2", "web-5"...). Use only IDs \
 that appear above. If you can't cite it, leave it out.
 - Be specific: name decks by ink pair, name players and events, give player counts and \
 placements. Use the provided ink_pair_podiums numbers rather than counting yourself.
@@ -190,7 +190,7 @@ player count and winner. The deck name is whatever the winner titled their list,
 ink colors, so don't infer inks from it. Use them for this week's results; Lorcanahunter \
 tournaments ("t-" IDs), when present, carry the ink and podium data. Without them, take \
 ink colors only from other sources that state them, such as video titles.
-- Source "inbox" items were hand-picked by the editor (often from the Facebook group): \
+- Source "inbox" items were hand-picked by the editor (often from the Facebook group or Reddit): \
 include them unless they are trivial. Items with tracked_account_priority come from \
 competitive players, pros or official accounts.
 - Skip sales posts, pull showcases, and low-substance chatter unless they were a big \
