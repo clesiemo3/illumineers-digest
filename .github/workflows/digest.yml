@@ -7,7 +7,7 @@ name: Deploy site
 on:
   push:
     branches: [main]
-    paths: ["site/**"]
+    paths: ["site/**", ".github/workflows/digest.yml"]
   workflow_dispatch:
 
 permissions:
@@ -20,15 +20,23 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Upload and deploy run as separate jobs, as in GitHub's Pages starter
+  # workflow: the deploy job only starts once the upload has fully finished.
+  # In one job, the deploy step sometimes couldn't find the artifact yet.
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
   deploy:
+    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
