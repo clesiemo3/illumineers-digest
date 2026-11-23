@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Illumineers Digest · Nov 23, 2026</title>
+  <meta name="description" content="Kurt Spice&#39;s Detectives win at DLC London is still the big story, China holds its first DLC, and the Worlds casting team is announced">
+<style>
+  :root {
+    --bg: #faf8f4; --surface: #ffffff; --text: #1f1d1a; --muted: #6b665e;
+    --border: #e6e1d8; --accent: #6a3fa0; --accent-soft: #f1ebf8;
+    --amber: #f4b300; --amethyst: #80387b; --emerald: #298a34;
+    --ruby: #d3082f; --sapphire: #0189c4; --steel: #8e98a3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15131a; --surface: #1e1b24; --text: #ece8f1; --muted: #a29cab;
+      --border: #332e3b; --accent: #c3a3ec; --accent-soft: #2a2236;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15131a; --surface: #1e1b24; --text: #ece8f1; --muted: #a29cab;
+    --border: #332e3b; --accent: #c3a3ec; --accent-soft: #2a2236;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0.2em 0 0.3em; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 0.6em; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 1rem; margin: 0 0 4px; }
+  .kicker { color: var(--muted); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  ul.bullets { padding-left: 1.2em; }
+  ul.bullets li { margin: 0.45em 0; }
+  sup a { text-decoration: none; font-size: 0.75em; padding: 0 1px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin: 10px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: 0.85rem; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .inks { display: inline-flex; gap: 3px; vertical-align: middle; }
+  .ink { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+  .ink-Amber { background: var(--amber); } .ink-Amethyst { background: var(--amethyst); }
+  .ink-Emerald { background: var(--emerald); } .ink-Ruby { background: var(--ruby); }
+  .ink-Sapphire { background: var(--sapphire); } .ink-Steel { background: var(--steel); }
+  ol.podium { margin: 6px 0 0; padding-left: 1.4em; }
+  ol.sources { font-size: 0.9rem; padding-left: 1.8em; }
+  ol.sources li { margin: 3px 0; word-break: break-word; }
+  .tag { font-size: 0.75rem; background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 1px 6px; margin-right: 4px; }
+  .notice { background: var(--accent-soft); border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; }
+  .table-wrap { overflow-x: auto; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+
+  /* Citation popover and the source it jumps to */
+  a.cite[aria-expanded="true"] { background: var(--accent-soft); border-radius: 3px; }
+  .cite-pop {
+    position: absolute; z-index: 10; width: min(340px, calc(100vw - 16px));
+    background: var(--surface); color: var(--text); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 14px; font-size: 0.9rem; line-height: 1.45;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  }
+  .cite-pop[hidden] { display: none; }
+  .cite-pop-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; font-size: 0.8rem; }
+  .cite-pop-head .muted { font-size: 0.8rem; }
+  .cite-pop-title { display: block; font-weight: 600; text-decoration: none; }
+  .cite-pop-title:hover { text-decoration: underline; }
+  .cite-pop-ext { font-weight: 400; }
+  .cite-pop-preview { margin: 6px 0 0; color: var(--muted); }
+  .cite-pop-jump { display: inline-block; margin-top: 8px; font-size: 0.85rem; }
+  ol.sources li { scroll-margin-top: 30vh; border-radius: 6px; padding: 2px 6px; margin-left: -6px; }
+  ol.sources li:target { background: var(--accent-soft); outline: 2px solid var(--accent); animation: src-flash 1.6s ease-out; }
+  @keyframes src-flash { from { outline-offset: 6px; } to { outline-offset: 0; } }
+  @media (prefers-reduced-motion: reduce) { ol.sources li:target { animation: none; } }
+  ol.sources a.back { margin-left: 8px; font-size: 0.85rem; white-space: nowrap; }
+</style></head>
+<body>
+<main>
+  <div class="kicker">Illumineers Digest · Nov 16 – Nov 23, 2026</div>
+  <h1>Kurt Spice&#39;s Detectives win at DLC London is still the big story, China holds its first DLC, and the Worlds casting team is announced</h1>
+
+  <h2>The short version</h2>
+  <ul class="bullets">
+    <li>Kurt Spiess, known as Kurt Spice, from Baltimore won DLC London with Amber/Sapphire Detectives. The field was 1,633 players. Most of this week&#39;s content looked back at that result.<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Disney Lorcana Challenge London 2026 Results">[1]</a></sup><sup><a class="cite" href="#src-2" data-n="2" aria-label="Source 2: Detectives Wins DLC London! THE BUG Has an Insane Performance | Podcana 164 | Disney Lorcana">[2]</a></sup><sup><a class="cite" href="#src-3" data-n="3" aria-label="Source 3: Inside the Mind of a DLC Champion | Podcana LIVE with Kurt Spice">[3]</a></sup></li>
+    <li>Mainland China held its first Disney Lorcana Challenge, DLC Nanjing, from November 21 to 22 with 269 players. QUEST·Douham won it. A fan decklist site lists a Ruby/Sapphire Items deck in 1st at 12-2-0, but that isn&#39;t confirmed yet.<sup><a class="cite" href="#src-4" data-n="4" aria-label="Source 4: DLC Nanjing 2026 - Disney Lorcana Challenge China @">[4]</a></sup><sup><a class="cite" href="#src-5" data-n="5" aria-label="Source 5: DLC Nanjing 2026 - Disney Lorcana Challenge China @ Saka Saka Lorcana Top Decks">[5]</a></sup></li>
+    <li>The broadcast team for the World Championship was announced on the Lorecast. Worlds runs December 4 to 6 at Aulani, A Disney Resort &amp; Spa, in Hawaii. Brent Mukai and Rebekah Quests are both on the casting team.<sup><a class="cite" href="#src-6" data-n="6" aria-label="Source 6: I&#39;m Going to Disney Lorcana WORLDS! (My Reaction)">[6]</a></sup><sup><a class="cite" href="#src-7" data-n="7" aria-label="Source 7: I’m Casting Disney Lorcana Worlds… IN MY HOMETOWN?! 🌺">[7]</a></sup><sup><a class="cite" href="#src-8" data-n="8" aria-label="Source 8: This Disney Lorcana World Championship Broadcast Team is 🔥🔥🔥 I can’t wait to work with this">[8]</a></sup></li>
+    <li>The November Core Constructed meta report puts Emerald/Steel Evasive on top at 17.3% metashare, with Amber/Emerald Circle second.<sup><a class="cite" href="#src-9" data-n="9" aria-label="Source 9: Lorcana Meta Report: Core Constructed November 2026">[9]</a></sup></li>
+    <li>On November 20, Ravensburger posted its first developer blog for the official Lorcana digital game. The game is coming to desktop and mobile.<sup><a class="cite" href="#src-10" data-n="10" aria-label="Source 10: Disney Lorcana Digital Game Dev Blog #1">[10]</a></sup></li>
+  </ul>
+  <h2>Meta snapshot</h2>
+  <ul class="bullets">
+    <li>Emerald/Steel Evasive is the most-played deck in Core Constructed at 17.3% metashare, according to the November meta report. Amber/Emerald Circle is second.<sup><a class="cite" href="#src-9" data-n="9" aria-label="Source 9: Lorcana Meta Report: Core Constructed November 2026">[9]</a></sup></li>
+    <li>Detectives (Amber/Sapphire) won DLC London. Rules of Villainy&#39;s Deck Test Tuesday this week was titled &#39;The Meta Got Kurt Spice&#39;d&#39;.<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Disney Lorcana Challenge London 2026 Results">[1]</a></sup><sup><a class="cite" href="#src-2" data-n="2" aria-label="Source 2: Detectives Wins DLC London! THE BUG Has an Insane Performance | Podcana 164 | Disney Lorcana">[2]</a></sup><sup><a class="cite" href="#src-11" data-n="11" aria-label="Source 11: Deck Test Tuesday - Hyperia City [Week 5] - The Meta Got Kurt Spice&#39;d">[11]</a></sup></li>
+    <li>Songs decks look strong in Hyperia City. Emerald/Amber Songs won DLC Bangkok and got a deck tech with Dre Ativo. Emerald/Amethyst Songs took Top 4 at the Chattanooga CCQ with Alexis &#39;TurkeyMaster&#39;.<sup><a class="cite" href="#src-12" data-n="12" aria-label="Source 12: Green Yellow Songs needs to be Flexible to win in Disney Lorcana!">[12]</a></sup><sup><a class="cite" href="#src-13" data-n="13" aria-label="Source 13: Magical Maneuvers | Set 14 Green Purple Songs Deck Tech | TurkeyMaster CCQ Top 4| Disney Lorcana">[13]</a></sup></li>
+    <li>Cavo walked through his Emerald/Amethyst list in an interview after his Top 4 finish at DLC London.<sup><a class="cite" href="#src-14" data-n="14" aria-label="Source 14: Alessandro &#34;Cavo&#34; Cavalli | Lorcana Player Interview">[14]</a></sup></li>
+    <li>Amethyst/Steel Gargoyles also topped at Chattanooga with Jourdon Serio piloting. His deck profile calls Goliath a strong draw engine in the deck.<sup><a class="cite" href="#src-15" data-n="15" aria-label="Source 15: Goliath Is a Crazy Good Draw Engine in Purple Steel!">[15]</a></sup></li>
+    <li>If Nanjing&#39;s 1st-place result is confirmed, Ruby/Sapphire Items would be the winning deck at China&#39;s first DLC.<sup><a class="cite" href="#src-5" data-n="5" aria-label="Source 5: DLC Nanjing 2026 - Disney Lorcana Challenge China @ Saka Saka Lorcana Top Decks">[5]</a></sup></li>
+  </ul>
+  <h2>Standout players</h2>
+  <ul class="bullets">
+    <li>Kurt Spiess (Kurt Spice) won DLC London over 1,633 players. Podcana recorded a live, in-person interview with him as the new champion.<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Disney Lorcana Challenge London 2026 Results">[1]</a></sup><sup><a class="cite" href="#src-3" data-n="3" aria-label="Source 3: Inside the Mind of a DLC Champion | Podcana LIVE with Kurt Spice">[3]</a></sup></li>
+    <li>The rest of the DLC London top five were Gabriele Foglia, Steven Beighton, Alessandro Cavalli and Jack Healy.<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Disney Lorcana Challenge London 2026 Results">[1]</a></sup></li>
+    <li>Alessandro &#39;Cavo&#39; Cavalli has followed his Top 8 at the Europe Championship, which earned his Worlds invite, with a Top 4 at DLC London. He goes into Worlds in good form.<sup><a class="cite" href="#src-14" data-n="14" aria-label="Source 14: Alessandro &#34;Cavo&#34; Cavalli | Lorcana Player Interview">[14]</a></sup><sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Disney Lorcana Challenge London 2026 Results">[1]</a></sup></li>
+    <li>QUEST·Douham won DLC Nanjing, which had 269 players.<sup><a class="cite" href="#src-4" data-n="4" aria-label="Source 4: DLC Nanjing 2026 - Disney Lorcana Challenge China @">[4]</a></sup></li>
+    <li>[Hi] Jestar won the GoodGames CCQ in Bern, Switzerland (93 players) on November 22 with a list titled &#39;Amber Emerald&#39;.<sup><a class="cite" href="#src-16" data-n="16" aria-label="Source 16: GoodGames CCQ Championship Switzerland Bern @ GoodGames AG">[16]</a></sup></li>
+    <li>Recent qualifier winners from the season tracker: Terencelkl won in Brisbane (166 players) and Luca Rinaldi won the London Infinity CCQ (170 players).<sup><a class="cite" href="#src-17" data-n="17" aria-label="Source 17: Disney Lorcana Challenge 26/27 Season Tracker » Lorcana Player">[17]</a></sup></li>
+  </ul>
+  <h2>News</h2>
+  <ul class="bullets">
+    <li>Worlds 2026 runs December 4 to 6 at Aulani in Hawaii and will stream on twitch.tv/disneylorcana. The broadcast team was revealed this week.<sup><a class="cite" href="#src-6" data-n="6" aria-label="Source 6: I&#39;m Going to Disney Lorcana WORLDS! (My Reaction)">[6]</a></sup><sup><a class="cite" href="#src-8" data-n="8" aria-label="Source 8: This Disney Lorcana World Championship Broadcast Team is 🔥🔥🔥 I can’t wait to work with this">[8]</a></sup></li>
+    <li>The official Lorcana digital game for desktop and mobile has its first dev blog out. Sign-ups are open at DisneyLorcana.com/digital.<sup><a class="cite" href="#src-10" data-n="10" aria-label="Source 10: Disney Lorcana Digital Game Dev Blog #1">[10]</a></sup></li>
+    <li>Lorcana returns to EPCOT&#39;s Festival of the Arts, which runs January 15 to March 1, 2027. It will have a free Collection Quest, a six-card Festival Collection that includes a Figment glimmer, and the Ink &amp; Find Scavenger Hunt.<sup><a class="cite" href="#src-18" data-n="18" aria-label="Source 18: Disney Lorcana Collection Revealed for 2027 Festival of the Arts at EPCOT">[18]</a></sup></li>
+    <li>D23 Gold Essential memberships and higher tiers in 2027 will come with a new Oswald glimmer promo.<sup><a class="cite" href="#src-19" data-n="19" aria-label="Source 19: did you see the new D23 Disney Lorcana promo card that will come with Gold Essential Member Plans">[19]</a></sup></li>
+    <li>The DLC season tracker has been updated with the London result. CCQs ran in Yakima, Ravensburg and Bern this weekend.<sup><a class="cite" href="#src-17" data-n="17" aria-label="Source 17: Disney Lorcana Challenge 26/27 Season Tracker » Lorcana Player">[17]</a></sup></li>
+  </ul>
+  <h2>Community pulse</h2>
+  <ul class="bullets">
+    <li>JBaum posted raw interviews from the DLC London floor with Kurt Spice, Fungus, Rob De Haan, Dave Solberg, CarlGoBoom, KatieCasts and many others.<sup><a class="cite" href="#src-20" data-n="20" aria-label="Source 20: JBaum&#39;s DLC London Interviews with Illumineers!">[20]</a></sup></li>
+    <li>Podcana episode 164 covers the best decks from DLC London. Rules of Villainy also recapped London as it continues hunting for the best deck in the meta.<sup><a class="cite" href="#src-2" data-n="2" aria-label="Source 2: Detectives Wins DLC London! THE BUG Has an Insane Performance | Podcana 164 | Disney Lorcana">[2]</a></sup><sup><a class="cite" href="#src-21" data-n="21" aria-label="Source 21: 123rd Rule of Villainy - It&#39;s Called A Hustle, Sweetheart">[21]</a></sup></li>
+    <li>JDZ Quest streamed both days of the Last Stand Collectables CCQ in Yakima, Washington, plus Day 2 of the Ink Inc Open in Baltimore.<sup><a class="cite" href="#src-22" data-n="22" aria-label="Source 22: Last Stand Collectables CCQ | Disney Lorcana Tournament DAY 2">[22]</a></sup><sup><a class="cite" href="#src-23" data-n="23" aria-label="Source 23: Last Stand Collectables CCQ | Disney Lorcana Tournament">[23]</a></sup><sup><a class="cite" href="#src-24" data-n="24" aria-label="Source 24: Ink Inc Open DAY 2 |Disney Lorcana TCG">[24]</a></sup></li>
+    <li>Lorcana Goons went through the craziest decklists from DLC London. The Lore College broke down a DLC match of Mouse House against Amber/Amethyst Control.<sup><a class="cite" href="#src-25" data-n="25" aria-label="Source 25: Craziest Decks From DLC LONDON (&amp; Best Of’s!) - Meta Watch Monday / Disney Lorcana">[25]</a></sup><sup><a class="cite" href="#src-26" data-n="26" aria-label="Source 26: Dissecting Disney Lorcana DLC Gameplay to Learn Mouse House VS Amber Amethyst Control">[26]</a></sup></li>
+  </ul>
+
+  <h2>Events this week</h2>
+  <p class="muted">8 events from the <a href="https://inkdecks.com/lorcana-tournaments">inkdecks</a> tournament feed. Follow a link for standings and decklists.</p>
+  <ul class="bullets">
+    <li><a href="https://inkdecks.com/lorcana-tournaments/feast-of-champions-core-swiss-tournament-decks-364453">Feast of Champions Core Swiss @ Shiny cardboard Tcg</a> <span class="muted">· Event on November 22, 2026 in US, 16 players. Winner: Boyo with a deck titled “Princess Aggro”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/goodgames-ccq-championship-switzerland-bern-tournament-decks-364450">GoodGames CCQ Championship Switzerland Bern @ GoodGames AG</a> <span class="muted">· Event on November 22, 2026 in CH, 93 players. Winner: [Hi] Jestar with a deck titled “Amber Emerald”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/dlc-nanjing-2026-disney-lorcana-challenge-china-tournament-decks-364451">DLC Nanjing 2026 - Disney Lorcana Challenge China @</a> <span class="muted">· Event on November 21, 2026 in CN, 269 players. Winner: QUEST·Douhаm with a deck titled “inf红蓝”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/road-to-lorcana-5-saison-14-tournament-decks-364446">Road To Lorcana 5 - Saison 14 @ Disney Lorcana TCG France</a> <span class="muted">· Event on November 21, 2026 in FR, 14 players. Winner: SPRK_Noahabi0711 with a deck titled “Set 14 - Émeraude/Saphir”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/torneo-semanal-lorcana-ninpo-store-tournament-decks-364425">Torneo Semanal Lorcana - Ninpo Store @ Ninpo Store</a> <span class="muted">· Torneo Semanal Lorcana - Ninpo Store @ Ninpo Store (ES) took place on November 13, 2026 featuring  players. Winner of the event: LM_Novenaso with Ruby Emerald.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/bubble-planet-lorcana-set-championship-attack-of-the-vine-tournament-decks-364441">Bubble Planet Lorcana Set Championship - Attack of the Vine @ Bubble Planet</a> <span class="muted">· Event on November 20, 2026 in BR, 15 players. Winner: [INKRJ] TB with a deck titled “Done Hidin”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/new-statation-semanal-tournament-decks-364449">New Statation semanal @ New Station</a> <span class="muted">· Event on November 18, 2026 in BR, 10 players. Winner: Carioca with a deck titled “Quem canta seus males espanta”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/hyperia-city-weekly-play-tournament-decks-364439">Hyperia City Weekly Play @ Gemini Games</a> <span class="muted">· Event on November 18, 2026 in GB, 7 players. Winner: Liam Dolecki with a deck titled “S14 ROUND 1! FIGHT!”.</span></li>
+  </ul>
+
+
+  <h2>More links</h2>
+  <ul class="bullets">
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=uVYQVbzdz8c">Ink Inc Open DAY 2 |Disney Lorcana TCG</a> <span class="muted">· JDZ Quest</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=A8XVpzvRZsg">New Champion Promo&#39;s &amp; Slab Updates (Lorcana MARKET WATCH &amp; NEWS) - Ep. 25 11/20</a> <span class="muted">· Lorcana Goons</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=Xux9boxqQkE">Lorcana Testing: Duelsink Ladder Live</a> <span class="muted">· Lorcana Goons</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=TH9tzYTCSPY">I&#39;m Going to Worlds! Let&#39;s Chat About It! | Moonlight Ink</a> <span class="muted">· The Illumiteers</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=TynvMCxs2Yo">London Crowns a new King! | Let&#39;s Talk Lorcana #159</a> <span class="muted">· The Illumiteers</span></li>
+  </ul>
+
+  <h2>Sources</h2>
+  <ol class="sources">
+    <li id="src-1"><span class="tag">Web</span><a href="https://polkastarter.com/blog/disney-lorcana-challenge-london-2026-results" target="_blank" rel="noopener">Disney Lorcana Challenge London 2026 Results</a> <span class="muted">· polkastarter.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-2"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=7YyipS3LUNQ" target="_blank" rel="noopener">Detectives Wins DLC London! THE BUG Has an Insane Performance | Podcana 164 | Disney Lorcana</a> <span class="muted">· Podcana Podcast · Nov 18 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-3"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=Cj0X1mSj0bc" target="_blank" rel="noopener">Inside the Mind of a DLC Champion | Podcana LIVE with Kurt Spice</a> <span class="muted">· Podcana Podcast · Nov 20 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-4"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/dlc-nanjing-2026-disney-lorcana-challenge-china-tournament-decks-364451" target="_blank" rel="noopener">DLC Nanjing 2026 - Disney Lorcana Challenge China @</a> <span class="muted">· inkdecks · Nov 21 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-5"><span class="tag">Web</span><a href="https://inkdecks.com/lorcana-tournaments/dlc-nanjing-2026-disney-lorcana-challenge-china-tournament-decks-364451" target="_blank" rel="noopener">DLC Nanjing 2026 - Disney Lorcana Challenge China @ Saka Saka Lorcana Top Decks</a> <span class="muted">· inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-6"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=40UTHZE2Z-U" target="_blank" rel="noopener">I&#39;m Going to Disney Lorcana WORLDS! (My Reaction)</a> <span class="muted">· Brent Mukai · Nov 20 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-7"><span class="tag">YouTube</span><a href="https://www.youtube.com/shorts/OZ7XaIXqKL4" target="_blank" rel="noopener">I’m Casting Disney Lorcana Worlds… IN MY HOMETOWN?! 🌺</a> <span class="muted">· Brent Mukai · Nov 20 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-8"><span class="tag">YouTube</span><a href="https://www.youtube.com/shorts/kc3nc0kQ4mE" target="_blank" rel="noopener">This Disney Lorcana World Championship Broadcast Team is 🔥🔥🔥 I can’t wait to work with this</a> <span class="muted">· Rebekah Quests · Nov 19 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-9"><span class="tag">Web</span><a href="https://inkdecks.com/lorcana-metagame" target="_blank" rel="noopener">Lorcana Meta Report: Core Constructed November 2026</a> <span class="muted">· inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-10"><span class="tag">Web</span><a href="https://lorcana.gg/disney-lorcana-digital-game-dev-blog-1" target="_blank" rel="noopener">Disney Lorcana Digital Game Dev Blog #1</a> <span class="muted">· lorcana.gg</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-11"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=WfEsxAK7vo0" target="_blank" rel="noopener">Deck Test Tuesday - Hyperia City [Week 5] - The Meta Got Kurt Spice&#39;d</a> <span class="muted">· Rules of Villainy Podcast · Nov 18 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-12"><span class="tag">YouTube</span><a href="https://www.youtube.com/shorts/o9jsD_YljX0" target="_blank" rel="noopener">Green Yellow Songs needs to be Flexible to win in Disney Lorcana!</a> <span class="muted">· Manifest TCG · Nov 19 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-13"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=LkJRVQpZ1Tg" target="_blank" rel="noopener">Magical Maneuvers | Set 14 Green Purple Songs Deck Tech | TurkeyMaster CCQ Top 4| Disney Lorcana</a> <span class="muted">· Manifest TCG · Nov 18 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-14"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=petY8Ljc5pE" target="_blank" rel="noopener">Alessandro &#34;Cavo&#34; Cavalli | Lorcana Player Interview</a> <span class="muted">· Lorcana Villain · Nov 21 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-15"><span class="tag">YouTube</span><a href="https://www.youtube.com/shorts/CFGCe1aQ8C4" target="_blank" rel="noopener">Goliath Is a Crazy Good Draw Engine in Purple Steel!</a> <span class="muted">· Manifest TCG · Nov 18 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-16"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/goodgames-ccq-championship-switzerland-bern-tournament-decks-364450" target="_blank" rel="noopener">GoodGames CCQ Championship Switzerland Bern @ GoodGames AG</a> <span class="muted">· inkdecks · Nov 22 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-17"><span class="tag">Web</span><a href="https://lorcanaplayer.com/disney-lorcana-challenge-26-27-tracker/" target="_blank" rel="noopener">Disney Lorcana Challenge 26/27 Season Tracker » Lorcana Player</a> <span class="muted">· lorcanaplayer.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-18"><span class="tag">Web</span><a href="https://blogmickey.com/2026/11/disney-lorcana-collection-revealed-for-2027-festival-of-the-arts-at-epcot/" target="_blank" rel="noopener">Disney Lorcana Collection Revealed for 2027 Festival of the Arts at EPCOT</a> <span class="muted">· blogmickey.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-19"><span class="tag">YouTube</span><a href="https://www.youtube.com/shorts/a1kD4ZxC6Rg" target="_blank" rel="noopener">did you see the new D23 Disney Lorcana promo card that will come with Gold Essential Member Plans</a> <span class="muted">· Rebekah Quests · Nov 17 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-20"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=syamGLWPODE" target="_blank" rel="noopener">JBaum&#39;s DLC London Interviews with Illumineers!</a> <span class="muted">· JBaum · Nov 20 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-21"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=G2Xtum6B1ng" target="_blank" rel="noopener">123rd Rule of Villainy - It&#39;s Called A Hustle, Sweetheart</a> <span class="muted">· Rules of Villainy Podcast · Nov 20 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-22"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=koXyCD5Y--U" target="_blank" rel="noopener">Last Stand Collectables CCQ | Disney Lorcana Tournament DAY 2</a> <span class="muted">· JDZ Quest · Nov 22 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-23"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=wFRugBBPNyg" target="_blank" rel="noopener">Last Stand Collectables CCQ | Disney Lorcana Tournament</a> <span class="muted">· JDZ Quest · Nov 22 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-24"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=Rylo5694I68" target="_blank" rel="noopener">Ink Inc Open DAY 2 |Disney Lorcana TCG</a> <span class="muted">· JDZ Quest · Nov 16 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-25"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=bMLaJkoaRCc" target="_blank" rel="noopener">Craziest Decks From DLC LONDON (&amp; Best Of’s!) - Meta Watch Monday / Disney Lorcana</a> <span class="muted">· Lorcana Goons · Nov 16 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-26"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=4-cFpyP5B5o" target="_blank" rel="noopener">Dissecting Disney Lorcana DLC Gameplay to Learn Mouse House VS Amber Amethyst Control</a> <span class="muted">· The Lore College · Nov 17 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+  </ol>
+
+  <footer>
+    Summaries written by Claude from the linked sources. Follow the links before relying on a detail.
+    Generated 2026-11-23 15:19 UTC. <a href="../index.html">All digests</a>
+    <p>Linked titles and excerpts belong to their authors.
+    Not affiliated with or endorsed by Disney or Ravensburger. Disney Lorcana is a trademark of Disney.
+    <a href="https://github.com/clesiemo3/illumineers-digest">Source code</a> (Apache 2.0).</p>
+    <details><summary>1 source(s) failed this run</summary>
+      <ul><li>reddit: HTTPStatusError: Client error &#39;404 Not Found&#39; for url &#39;https://www.reddit.com/r/Lorcana/top/.rss?t=week&amp;limit=25&#39;
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404</li></ul>
+    </details>
+  </footer>
+</main>
+<script type="application/json" id="cite-data">[{"kind": "Web", "meta": "polkastarter.com", "n": 1, "preview": "Kurt Spiess of Baltimore won DLC London over 1,633 players with Amber/Sapphire Detectives, and Gabriele Foglia, Steven Beighton, Alessandro Cavalli and Jack Healy also made the top five (per a secondary source citing the official November\u2026", "title": "Disney Lorcana Challenge London 2026 Results", "url": "https://polkastarter.com/blog/disney-lorcana-challenge-london-2026-results"}, {"kind": "YouTube", "meta": "Podcana Podcast \u00b7 Nov 18 \u00b7 youtube.com", "n": 2, "preview": "This week on Podcana, Garrick and Sky discuss the best decks from DLC London! Any questions for next week? \ud83d\udc40 Let us know down below \ud83d\udc47 \u25baGarrick\u0027s Guide https://metafy.gg/guides/view/amber-emerald-aggro-set-14-guide-IwzhVJeMb1S\u2026", "title": "Detectives Wins DLC London! THE BUG Has an Insane Performance | Podcana 164 | Disney Lorcana", "url": "https://www.youtube.com/watch?v=7YyipS3LUNQ"}, {"kind": "YouTube", "meta": "Podcana Podcast \u00b7 Nov 20 \u00b7 youtube.com", "n": 3, "preview": "A special episode of Podcana! A live, in-person interview with the DLC London Champion, Kurt Spice! \u25baGarrick\u0027s Guide https://metafy.gg/guides/view/amber-emerald-aggro-set-14-guide-IwzhVJeMb1S \u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac Save $40 on Disney\u2026", "title": "Inside the Mind of a DLC Champion | Podcana LIVE with Kurt Spice", "url": "https://www.youtube.com/watch?v=Cj0X1mSj0bc"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Nov 21 \u00b7 inkdecks.com", "n": 4, "preview": "Event on November 21, 2026 in CN, 269 players. Winner: QUEST\u00b7Douh\u0430m with a deck titled \u201cinf\u7ea2\u84dd\u201d.", "title": "DLC Nanjing 2026 - Disney Lorcana Challenge China @", "url": "https://inkdecks.com/lorcana-tournaments/dlc-nanjing-2026-disney-lorcana-challenge-china-tournament-decks-364451"}, {"kind": "Web", "meta": "inkdecks.com", "n": 5, "preview": "The first Disney Lorcana Challenge in mainland China ran November 21\u201322 with 269 players, and a fan decklist site lists a Ruby/Sapphire Items deck in 1st at 12-2-0 (not officially confirmed yet).", "title": "DLC Nanjing 2026 - Disney Lorcana Challenge China @ Saka Saka Lorcana Top Decks", "url": "https://inkdecks.com/lorcana-tournaments/dlc-nanjing-2026-disney-lorcana-challenge-china-tournament-decks-364451"}, {"kind": "YouTube", "meta": "Brent Mukai \u00b7 Nov 20 \u00b7 youtube.com", "n": 6, "preview": "I GOT ANNOUNCED FOR DISNEY LORCANA WORLDS!!! In this video, I react to the Disney Lorcana Lorecast announcing that I\u2019ll be part of the World Championship commentary team! This is one of the coolest opportunities I\u2019ve ever had \u2014 and the\u2026", "title": "I\u0027m Going to Disney Lorcana WORLDS! (My Reaction)", "url": "https://www.youtube.com/watch?v=40UTHZE2Z-U"}, {"kind": "YouTube", "meta": "Brent Mukai \u00b7 Nov 20 \u00b7 youtube.com", "n": 7, "preview": "I\u2019M GOING TO DISNEY LORCANA WORLDS!!! I got to watch the official announcement that I\u2019ll be part of the broadcast team for Disney Lorcana Worlds, and the location makes this one incredibly special. It\u2019s happening at Disney\u2019s Aulani Resort\u2026", "title": "I\u2019m Casting Disney Lorcana Worlds\u2026 IN MY HOMETOWN?! \ud83c\udf3a", "url": "https://www.youtube.com/shorts/OZ7XaIXqKL4"}, {"kind": "YouTube", "meta": "Rebekah Quests \u00b7 Nov 19 \u00b7 youtube.com", "n": 8, "preview": "This Disney Lorcana World Championship Broadcast Team is \ud83d\udd25\ud83d\udd25\ud83d\udd25 I can\u2019t wait to work with this dream team to bring you all the coverage live from Aulani in just a couple weeks!!", "title": "This Disney Lorcana World Championship Broadcast Team is \ud83d\udd25\ud83d\udd25\ud83d\udd25 I can\u2019t wait to work with this", "url": "https://www.youtube.com/shorts/kc3nc0kQ4mE"}, {"kind": "Web", "meta": "inkdecks.com", "n": 9, "preview": "The latest Core Constructed meta report puts Emerald/Steel Evasive on top at a 17.3% metashare, with Amber/Emerald Circle second.", "title": "Lorcana Meta Report: Core Constructed November 2026", "url": "https://inkdecks.com/lorcana-metagame"}, {"kind": "Web", "meta": "lorcana.gg", "n": 10, "preview": "On November 20, Ravensburger posted its first developer blog for the official Lorcana digital game, which is coming to desktop and mobile, with sign-ups open at DisneyLorcana.com/digital.", "title": "Disney Lorcana Digital Game Dev Blog #1", "url": "https://lorcana.gg/disney-lorcana-digital-game-dev-blog-1"}, {"kind": "YouTube", "meta": "Rules of Villainy Podcast \u00b7 Nov 18 \u00b7 youtube.com", "n": 11, "preview": "NEW DECK TEST TUESDAY INTERACTIVE WEBSITE LIVE NOW! ddt.villainy.ink \ud83e\udd1d Support Us! ROV TCGPlayer Affiliate Link: https://partner.tcgplayer.com/rov Ravensburger Affiliate Link: https://ravensburger.pxf.io/rov Save 10% on DinoSkin Sleeves\u2026", "title": "Deck Test Tuesday - Hyperia City [Week 5] - The Meta Got Kurt Spice\u0027d", "url": "https://www.youtube.com/watch?v=WfEsxAK7vo0"}, {"kind": "YouTube", "meta": "Manifest TCG \u00b7 Nov 19 \u00b7 youtube.com", "n": 12, "preview": "On our eleventh episode of Magical Maneuvers were joined by Dre Ativo! Dre is looks to help us understand the very powerful Emerald Amber Songs deck in the Hyperia City metagame! This deck just won DLC Bangkok and is one of the most\u2026", "title": "Green Yellow Songs needs to be Flexible to win in Disney Lorcana!", "url": "https://www.youtube.com/shorts/o9jsD_YljX0"}, {"kind": "YouTube", "meta": "Manifest TCG \u00b7 Nov 18 \u00b7 youtube.com", "n": 13, "preview": "On this episode of Magical Maneuvers were joined by Alexis THE TurkeyMaster! Alexis breaks down his Chattanooga CCQ Top 4 Emerald Amethyst Songs deck. This deck is a blast to play! and Alexis breakdown exactly how you can have success with\u2026", "title": "Magical Maneuvers | Set 14 Green Purple Songs Deck Tech | TurkeyMaster CCQ Top 4| Disney Lorcana", "url": "https://www.youtube.com/watch?v=LkJRVQpZ1Tg"}, {"kind": "YouTube", "meta": "Lorcana Villain \u00b7 Nov 21 \u00b7 youtube.com", "n": 14, "preview": "Welcome to Lorcana Villain! A channel dedicated to the Disney Lorcana TCG! Today I am chatting with Cavo, who will be attending the world championship this december, an invite he won by making top 8 at the Europe Championship! He also\u2026", "title": "Alessandro \"Cavo\" Cavalli | Lorcana Player Interview", "url": "https://www.youtube.com/watch?v=petY8Ljc5pE"}, {"kind": "YouTube", "meta": "Manifest TCG \u00b7 Nov 18 \u00b7 youtube.com", "n": 15, "preview": "Check out this deck profile from Manifest\u0027s own Jourdon Serio. Watch as he breaks down his experience at the Chattanooga CCQ! This episode will go over Purple Steel in Set 14 Hyperia City and his CCQ topping list from this weekend. Purple\u2026", "title": "Goliath Is a Crazy Good Draw Engine in Purple Steel!", "url": "https://www.youtube.com/shorts/CFGCe1aQ8C4"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Nov 22 \u00b7 inkdecks.com", "n": 16, "preview": "Event on November 22, 2026 in CH, 93 players. Winner: [Hi] Jestar with a deck titled \u201cAmber Emerald\u201d.", "title": "GoodGames CCQ Championship Switzerland Bern @ GoodGames AG", "url": "https://inkdecks.com/lorcana-tournaments/goodgames-ccq-championship-switzerland-bern-tournament-decks-364450"}, {"kind": "Web", "meta": "lorcanaplayer.com", "n": 17, "preview": "The tracker now has the London result plus recent qualifier winners: Terencelkl (Brisbane, 166 players) and Luca Rinaldi (London Infinity CCQ, 170 players), with CCQs in Yakima, Ravensburg and Bern this weekend.", "title": "Disney Lorcana Challenge 26/27 Season Tracker \u00bb Lorcana Player", "url": "https://lorcanaplayer.com/disney-lorcana-challenge-26-27-tracker/"}, {"kind": "Web", "meta": "blogmickey.com", "n": 18, "preview": "Disney announced Lorcana\u0027s return to the EPCOT International Festival of the Arts (January 15 to March 1, 2027), with a free Collection Quest, a six-card Festival Collection that includes a Figment glimmer, and the Ink \u0026 Find Scavenger\u2026", "title": "Disney Lorcana Collection Revealed for 2027 Festival of the Arts at EPCOT", "url": "https://blogmickey.com/2026/11/disney-lorcana-collection-revealed-for-2027-festival-of-the-arts-at-epcot/"}, {"kind": "YouTube", "meta": "Rebekah Quests \u00b7 Nov 17 \u00b7 youtube.com", "n": 19, "preview": "did you see the new D23 Disney Lorcana promo card that will come with Gold Essential Member Plans and higher in 2027??? A new Oswald glimmer!", "title": "did you see the new D23 Disney Lorcana promo card that will come with Gold Essential Member Plans", "url": "https://www.youtube.com/shorts/a1kD4ZxC6Rg"}, {"kind": "YouTube", "meta": "JBaum \u00b7 Nov 20 \u00b7 youtube.com", "n": 20, "preview": "Hello, I am JBaum, come join me as I interview many Illumineers throughout DLC London as well as showcase the venue! This is raw unedited footage of my time there and I hope you enjoy it! Interviews with: Fungus Fumbles Earlmeister Diego\u2026", "title": "JBaum\u0027s DLC London Interviews with Illumineers!", "url": "https://www.youtube.com/watch?v=syamGLWPODE"}, {"kind": "YouTube", "meta": "Rules of Villainy Podcast \u00b7 Nov 20 \u00b7 youtube.com", "n": 21, "preview": "The Mayor is off this week, but have no fear, Villain Vince and Andy are back to continue detecting out what the best deck in the meta is, recapping DLC London, and the usual shenanigans! Enjoy! \ud83d\udccc Show Links NEW DECK TEST TUESDAY WEBSITE :\u2026", "title": "123rd Rule of Villainy - It\u0027s Called A Hustle, Sweetheart", "url": "https://www.youtube.com/watch?v=G2Xtum6B1ng"}, {"kind": "YouTube", "meta": "JDZ Quest \u00b7 Nov 22 \u00b7 youtube.com", "n": 22, "preview": "Disney Lorcana Trading Card Game Tournament Taking place in Yakima Washington in in on the Fun and See some high level competition", "title": "Last Stand Collectables CCQ | Disney Lorcana Tournament DAY 2", "url": "https://www.youtube.com/watch?v=koXyCD5Y--U"}, {"kind": "YouTube", "meta": "JDZ Quest \u00b7 Nov 22 \u00b7 youtube.com", "n": 23, "preview": "Disney Lorcana Trading Card Game Tournament Taking place in Yakima Washington in in on the Fun and See some high level competition", "title": "Last Stand Collectables CCQ | Disney Lorcana Tournament", "url": "https://www.youtube.com/watch?v=wFRugBBPNyg"}, {"kind": "YouTube", "meta": "JDZ Quest \u00b7 Nov 16 \u00b7 youtube.com", "n": 24, "preview": "Disney Lorcana Trading Card Game Tournament Taking place in Baltimore Maryland Join in on the Fun and See some high level competition", "title": "Ink Inc Open DAY 2 |Disney Lorcana TCG", "url": "https://www.youtube.com/watch?v=Rylo5694I68"}, {"kind": "YouTube", "meta": "Lorcana Goons \u00b7 Nov 16 \u00b7 youtube.com", "n": 25, "preview": "GOONScord: https://discord.gg/Y6ye3JcJtV Patreon: https://www.patreon.com/LorcanaGoons902 Merch: https://lorcana-goons-shop.fourthwall.com/ Twitter: https://twitter.com/LorcanaGoons Facebook: https://www.facebook.com/profile.php?...\u2026", "title": "Craziest Decks From DLC LONDON (\u0026 Best Of\u2019s!) - Meta Watch Monday / Disney Lorcana", "url": "https://www.youtube.com/watch?v=bMLaJkoaRCc"}, {"kind": "YouTube", "meta": "The Lore College \u00b7 Nov 17 \u00b7 youtube.com", "n": 26, "preview": "Use Promo Code MRBURNS at Checkout on Dinoskin.games to Save 10% off. www.patreon.com/c/thelorecollege Contact Rubin for your post production needs on Instagram @THG_Reckless_Ruby The Lore College uses trademarks and/or copyrights\u2026", "title": "Dissecting Disney Lorcana DLC Gameplay to Learn Mouse House VS Amber Amethyst Control", "url": "https://www.youtube.com/watch?v=4-cFpyP5B5o"}]</script>
+<script>
+// Citation popovers: hover or focus a [n] to preview its source. The title opens
+// the source in a new tab; "Jump to source" scrolls to it in the Sources list,
+// which is highlighted with a link back to where you were reading.
+(function () {
+  var data = {};
+  JSON.parse(document.getElementById("cite-data").textContent).forEach(function (s) { data[s.n] = s; });
+  var pop = document.createElement("div");
+  pop.className = "cite-pop";
+  pop.id = "cite-pop";
+  pop.setAttribute("role", "dialog");
+  pop.hidden = true;
+  document.body.appendChild(pop);
+
+  var current = null, hideTimer = null, showTimer = null, lastCite = null;
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+
+  function show(cite) {
+    clearTimeout(hideTimer);
+    var s = data[cite.dataset.n];
+    if (!s) return;
+    current = cite;
+    pop.replaceChildren();
+    var head = el("div", "cite-pop-head");
+    head.append(el("span", "tag", s.kind));
+    if (s.meta) head.append(el("span", "muted", s.meta));
+    var title = el("a", "cite-pop-title", s.title);
+    title.href = s.url; title.target = "_blank"; title.rel = "noopener";
+    title.append(el("span", "cite-pop-ext", " ↗"));
+    pop.append(head, title);
+    if (s.preview) pop.append(el("p", "cite-pop-preview", s.preview));
+    var jump = el("a", "cite-pop-jump", "Jump to source [" + s.n + "] ↓");
+    jump.href = "#src-" + s.n;
+    jump.addEventListener("click", function () { lastCite = cite; hide(true); });
+    pop.append(jump);
+    // Sit right after the citation so Tab moves from [n] into the popover's links.
+    cite.parentNode.after(pop);
+    pop.hidden = false;
+    cite.setAttribute("aria-expanded", "true");
+    cite.setAttribute("aria-controls", "cite-pop");
+    place(cite);
+  }
+
+  function place(cite) {
+    var r = cite.getBoundingClientRect(), m = 8;
+    pop.style.left = "0px"; pop.style.top = "0px";
+    var w = pop.offsetWidth, h = pop.offsetHeight;
+    var left = Math.min(Math.max(m, r.left + r.width / 2 - w / 2), window.innerWidth - w - m);
+    var top = r.bottom + 6;
+    if (top + h > window.innerHeight - m && r.top - h - 6 > m) top = r.top - h - 6;
+    pop.style.left = left + window.scrollX + "px";
+    pop.style.top = top + window.scrollY + "px";
+  }
+
+  function hide(now) {
+    clearTimeout(showTimer);
+    clearTimeout(hideTimer);
+    var go = function () {
+      pop.hidden = true;
+      if (current) current.setAttribute("aria-expanded", "false");
+      current = null;
+    };
+    now ? go() : (hideTimer = setTimeout(go, 200));
+  }
+
+  var lastPointer = "mouse";
+  document.addEventListener("pointerdown", function (e) { lastPointer = e.pointerType; }, true);
+
+  document.querySelectorAll("a.cite").forEach(function (cite) {
+    cite.setAttribute("aria-expanded", "false");
+    cite.addEventListener("mouseenter", function () {
+      if (lastPointer !== "mouse") return;
+      clearTimeout(hideTimer);
+      showTimer = setTimeout(function () { show(cite); }, 120);
+    });
+    cite.addEventListener("mouseleave", function () { clearTimeout(showTimer); hide(); });
+    cite.addEventListener("focus", function () { if (lastPointer === "mouse" || !current) show(cite); });
+    cite.addEventListener("click", function (e) {
+      // On touch screens the first tap previews; tapping the same [n] again jumps.
+      if (lastPointer !== "mouse" && current !== cite) { e.preventDefault(); show(cite); return; }
+      lastCite = cite;
+      hide(true);
+    });
+  });
+
+  pop.addEventListener("mouseenter", function () { clearTimeout(hideTimer); });
+  pop.addEventListener("mouseleave", function () { if (lastPointer === "mouse") hide(); });
+  pop.addEventListener("focusout", function (e) {
+    if (!pop.contains(e.relatedTarget) && e.relatedTarget !== current) hide();
+  });
+  document.addEventListener("focusout", function (e) {
+    if (e.target === current && !pop.contains(e.relatedTarget)) hide();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && current) { var c = current; hide(true); c.focus(); }
+  });
+  document.addEventListener("click", function (e) {
+    if (current && !pop.contains(e.target) && e.target !== current) hide(true);
+  });
+  window.addEventListener("resize", function () { if (current) place(current); });
+
+  // After a jump, offer a way back to the citation that was clicked.
+  function markTarget() {
+    document.querySelectorAll("ol.sources a.back").forEach(function (b) { b.hidden = true; });
+    var li = location.hash.indexOf("#src-") === 0 && document.getElementById(location.hash.slice(1));
+    if (li && lastCite) li.querySelector("a.back").hidden = false;
+  }
+  window.addEventListener("hashchange", markTarget);
+  document.querySelectorAll("ol.sources a.back").forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (!lastCite) return;
+      b.hidden = true;
+      lastCite.scrollIntoView({ block: "center" });
+      lastCite.focus({ preventScroll: true });
+    });
+  });
+})();
+</script>
+</body>
+</html>
