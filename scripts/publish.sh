@@ -9,20 +9,48 @@ export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 cd "$(dirname "$0")/.."
 echo "=== $(date '+%Y-%m-%d %H:%M:%S') digest run ==="
 
+# macOS notification, so a failed Monday run doesn't go unnoticed.
+# Set NO_NOTIFY=1 to turn them off.
+notify() {
+  [ "${NO_NOTIFY:-}" = "1" ] && return 0
+  osascript -e "display notification \"$2\" with title \"Illumineers Digest\" subtitle \"$1\"" >/dev/null 2>&1 || true
+}
+build_log="$(mktemp)"
+on_exit() {
+  local status=$?
+  rm -f "$build_log" inkdecks.rss.new
+  if [ "$status" -ne 0 ]; then
+    notify "Digest run failed" "Nothing was published. See ~/Library/Logs/illumineers-digest.log"
+  fi
+}
+trap on_exit EXIT
+
+# Prefer a long-lived token from `claude setup-token`, kept in the login keychain,
+# over the regular Claude Code login, which can expire between Monday runs.
+if token="$(security find-generic-password -s illumineers-digest-claude-token -w 2>/dev/null)"; then
+  export CLAUDE_CODE_OAUTH_TOKEN="$token"
+  echo "Using the Claude token from the keychain."
+fi
+
 git pull --rebase --autostash --quiet
 
 # Refresh the saved inkdecks feed. Only replace the old copy when the download
 # succeeds and is actually RSS, so a Cloudflare block page never overwrites it.
+feed_ok=1
 if curl -fsS -o inkdecks.rss.new https://inkdecks.com/lorcana-tournaments/feed.rss \
     && grep -q "<rss" inkdecks.rss.new; then
   mv inkdecks.rss.new inkdecks.rss
   echo "Downloaded a fresh inkdecks feed."
 else
-  rm -f inkdecks.rss.new
+  feed_ok=0
   echo "inkdecks feed download failed; using the saved copy." >&2
 fi
 
-uv run digest build "$@"
+uv run digest build "$@" 2>&1 | tee "$build_log"
+
+# Sources that failed but didn't stop the build ("  ! reddit: ...", "web search failed").
+problems=$(grep -cE '^  ! |web search failed' "$build_log" || true)
+[ "$feed_ok" = 1 ] || problems=$((problems + 1))
 
 git add data site
 if git diff --cached --quiet; then
@@ -32,7 +60,13 @@ fi
 git commit --quiet -m "Digest for $(date +%F)"
 if [ "${NO_PUSH:-}" = "1" ]; then
   echo "Committed locally; NO_PUSH=1 so not pushing."
+  exit 0
+fi
+git push --quiet
+echo "Pushed. GitHub Pages will deploy the new digest."
+
+if [ "$problems" -gt 0 ]; then
+  notify "Published with $problems source problem(s)" "Some sources failed. See ~/Library/Logs/illumineers-digest.log"
 else
-  git push --quiet
-  echo "Pushed. GitHub Pages will deploy the new digest."
+  notify "Digest published" "This week's digest is on its way to the site."
 fi
