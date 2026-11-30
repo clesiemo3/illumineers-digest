@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Illumineers Digest · Nov 30, 2026</title>
+  <meta name="description" content="Worlds is next week: Emerald/Steel leads Core, and a 121-player CCQ in Michigan closes out the season">
+<style>
+  :root {
+    --bg: #faf8f4; --surface: #ffffff; --text: #1f1d1a; --muted: #6b665e;
+    --border: #e6e1d8; --accent: #6a3fa0; --accent-soft: #f1ebf8;
+    --amber: #f4b300; --amethyst: #80387b; --emerald: #298a34;
+    --ruby: #d3082f; --sapphire: #0189c4; --steel: #8e98a3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15131a; --surface: #1e1b24; --text: #ece8f1; --muted: #a29cab;
+      --border: #332e3b; --accent: #c3a3ec; --accent-soft: #2a2236;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15131a; --surface: #1e1b24; --text: #ece8f1; --muted: #a29cab;
+    --border: #332e3b; --accent: #c3a3ec; --accent-soft: #2a2236;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0.2em 0 0.3em; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 0.6em; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 1rem; margin: 0 0 4px; }
+  .kicker { color: var(--muted); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  ul.bullets { padding-left: 1.2em; }
+  ul.bullets li { margin: 0.45em 0; }
+  sup a { text-decoration: none; font-size: 0.75em; padding: 0 1px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin: 10px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: 0.85rem; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .inks { display: inline-flex; gap: 3px; vertical-align: middle; }
+  .ink { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+  .ink-Amber { background: var(--amber); } .ink-Amethyst { background: var(--amethyst); }
+  .ink-Emerald { background: var(--emerald); } .ink-Ruby { background: var(--ruby); }
+  .ink-Sapphire { background: var(--sapphire); } .ink-Steel { background: var(--steel); }
+  ol.podium { margin: 6px 0 0; padding-left: 1.4em; }
+  ol.sources { font-size: 0.9rem; padding-left: 1.8em; }
+  ol.sources li { margin: 3px 0; word-break: break-word; }
+  .tag { font-size: 0.75rem; background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 1px 6px; margin-right: 4px; }
+  .notice { background: var(--accent-soft); border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; }
+  .table-wrap { overflow-x: auto; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+
+  /* Citation popover and the source it jumps to */
+  a.cite[aria-expanded="true"] { background: var(--accent-soft); border-radius: 3px; }
+  .cite-pop {
+    position: absolute; z-index: 10; width: min(340px, calc(100vw - 16px));
+    background: var(--surface); color: var(--text); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 14px; font-size: 0.9rem; line-height: 1.45;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  }
+  .cite-pop[hidden] { display: none; }
+  .cite-pop-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; font-size: 0.8rem; }
+  .cite-pop-head .muted { font-size: 0.8rem; }
+  .cite-pop-title { display: block; font-weight: 600; text-decoration: none; }
+  .cite-pop-title:hover { text-decoration: underline; }
+  .cite-pop-ext { font-weight: 400; }
+  .cite-pop-preview { margin: 6px 0 0; color: var(--muted); }
+  .cite-pop-jump { display: inline-block; margin-top: 8px; font-size: 0.85rem; }
+  ol.sources li { scroll-margin-top: 30vh; border-radius: 6px; padding: 2px 6px; margin-left: -6px; }
+  ol.sources li:target { background: var(--accent-soft); outline: 2px solid var(--accent); animation: src-flash 1.6s ease-out; }
+  @keyframes src-flash { from { outline-offset: 6px; } to { outline-offset: 0; } }
+  @media (prefers-reduced-motion: reduce) { ol.sources li:target { animation: none; } }
+  ol.sources a.back { margin-left: 8px; font-size: 0.85rem; white-space: nowrap; }
+</style></head>
+<body>
+<main>
+  <div class="kicker">Illumineers Digest · Nov 23 – Nov 30, 2026</div>
+  <h1>Worlds is next week: Emerald/Steel leads Core, and a 121-player CCQ in Michigan closes out the season</h1>
+
+  <h2>The short version</h2>
+  <ul class="bullets">
+    <li>The World Championship is next week. Creators spent the week on prep: final Core Constructed CCQ coverage, top 16 Infinity lists from DLC Nanjing, and practice in the Worlds sealed format.<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Is Mid-Range Taking Over the Meta? | Once Upon a CCQ/GoodGames | Top 16 Decklists">[1]</a></sup><sup><a class="cite" href="#src-2" data-n="2" aria-label="Source 2: Be Prepared for the World Championship | Top Core/Infinity Decklists | Sealed Breakdown">[2]</a></sup><sup><a class="cite" href="#src-3" data-n="3" aria-label="Source 3: Baker VS JDZ | Worlds Format Sealed!">[3]</a></sup><sup><a class="cite" href="#src-4" data-n="4" aria-label="Source 4: What Will It Take to Win Worlds? | Let&#39;s Talk Lorcana #160">[4]</a></sup></li>
+    <li>InkDecks&#39; November Core Constructed report has Emerald/Steel Evasive on top with about 18% of the field. Amber/Emerald Circle and Amber/Sapphire Detectives are close behind.<sup><a class="cite" href="#src-5" data-n="5" aria-label="Source 5: Lorcana Meta Report: Core Constructed November 2026">[5]</a></sup></li>
+    <li>The biggest event of the week was a 121-player CCQ at Tri County Collectibles in Fenton, MI on November 28. Level9001 won it with a list titled &#34;Ember Songs&#34;.<sup><a class="cite" href="#src-6" data-n="6" aria-label="Source 6: CCQ at Tri County Collectibles- Fenton, MI @ Tri County Collectibles">[6]</a></sup></li>
+    <li>Ravensburger posted its first developer blog for the Lorcana digital game. It had no title, release window or public test date.<sup><a class="cite" href="#src-7" data-n="7" aria-label="Source 7: Disney Lorcana Offers Update on Digital Version of the TCG">[7]</a></sup></li>
+  </ul>
+  <h2>Meta snapshot</h2>
+  <ul class="bullets">
+    <li>Core Constructed shares: Emerald/Steel Evasive is about 18% of the field, with Amber/Emerald Circle and Amber/Sapphire Detectives close behind.<sup><a class="cite" href="#src-5" data-n="5" aria-label="Source 5: Lorcana Meta Report: Core Constructed November 2026">[5]</a></sup></li>
+    <li>At last weekend&#39;s Once Upon a CCQ, Amethyst/Steel won and Emerald/Steel took 2nd. Mouse House and Detectives made top 4, and Detectives was the most common deck in the top 16. Lorcana Villain asked whether midrange is taking over.<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Is Mid-Range Taking Over the Meta? | Once Upon a CCQ/GoodGames | Top 16 Decklists">[1]</a></sup></li>
+    <li>At the Ravensburger Museum CCQ, GY Aggro took 1st and Detectives 2nd, with GP Retro and YP Mid in top 4. The same video breaks down the top 16 Infinity lists from DLC Nanjing.<sup><a class="cite" href="#src-2" data-n="2" aria-label="Source 2: Be Prepared for the World Championship | Top Core/Infinity Decklists | Sealed Breakdown">[2]</a></sup></li>
+    <li>Aggro is getting attention. Rules of Villainy titled this week&#39;s meta episode &#34;Painting The Meta With Aggro&#34;.<sup><a class="cite" href="#src-8" data-n="8" aria-label="Source 8: 124th Rule of Villainy - Painting The Meta With Aggro">[8]</a></sup></li>
+    <li>JDRR walked through his Amethyst/Sapphire (Blurple) list, the deck that won the best-of event at DLC London, and how to play against the popular decks.<sup><a class="cite" href="#src-9" data-n="9" aria-label="Source 9: Alter Academy 75 (Featuring JDRR on Blurple!!)">[9]</a></sup></li>
+  </ul>
+  <h2>Standout players</h2>
+  <ul class="bullets">
+    <li>Level9001 won the 121-player CCQ at Tri County Collectibles in Fenton, MI (Nov 28) with &#34;Ember Songs&#34;.<sup><a class="cite" href="#src-6" data-n="6" aria-label="Source 6: CCQ at Tri County Collectibles- Fenton, MI @ Tri County Collectibles">[6]</a></sup></li>
+    <li>IHT_Pivox won Ink Hearts Constructed Saga V.2 in Italy (79 players, Nov 28). TCB | CrashTheWolf won the 39-player Trading Card Genie event in the Netherlands the same day.<sup><a class="cite" href="#src-10" data-n="10" aria-label="Source 10: INK HEARTS - CONSTRUCTED SAGA V.2 @ Wildfire Store">[10]</a></sup><sup><a class="cite" href="#src-11" data-n="11" aria-label="Source 11: Trading Card Genie’s Lorcana Tournament @ Trading Card Genie">[11]</a></sup></li>
+    <li>TGGR_Eckroth won the 34-player Hearthside 1K (Attack of the Vine prizing) on Nov 28 with a list titled &#34;Clue Guu&#34;.<sup><a class="cite" href="#src-12" data-n="12" aria-label="Source 12: 1K (Attack of the Vine Prizing) @ Hearthside">[12]</a></sup></li>
+    <li>Jacob Frank of Austria earned his Worlds invite by winning DLC Singapore, and he also made top 32 at DLC Bangkok and DLC London. In an interview he talked about Amber/Emerald Songs.<sup><a class="cite" href="#src-13" data-n="13" aria-label="Source 13: The Austrian All-Star! | Jacob Frank | Lorcana Player Interview">[13]</a></sup></li>
+  </ul>
+  <h2>News</h2>
+  <ul class="bullets">
+    <li>Worlds sealed format: 6 packs each of Wilds Unknown, Attack of the Vine and Hyperia City, a 3-ink limit, sideboarding allowed between games, and open decklists.<sup><a class="cite" href="#src-3" data-n="3" aria-label="Source 3: Baker VS JDZ | Worlds Format Sealed!">[3]</a></sup></li>
+    <li>Ravensburger&#39;s first developer blog for the digital Lorcana game shared some updates but no title, release window or test date.<sup><a class="cite" href="#src-7" data-n="7" aria-label="Source 7: Disney Lorcana Offers Update on Digital Version of the TCG">[7]</a></sup></li>
+    <li>DLC Tampa, the next Season 3 DLC, is on the horizon, and SoCal creators are already preparing for it alongside Worlds.<sup><a class="cite" href="#src-14" data-n="14" aria-label="Source 14: Hyperia City Meta Report! | Top Core Decks! | Top Infinity Decks! Preparing For DLC Tampa! #lorcana">[14]</a></sup></li>
+  </ul>
+  <h2>Community pulse</h2>
+  <ul class="bullets">
+    <li>Round 7 of ICL Season 4 streamed this week: Guardians of Light vs Lorcana Lazyboys, and Family Pro Gaming vs Friendly Neighbourhood. Decklists are on InkDecks.<sup><a class="cite" href="#src-15" data-n="15" aria-label="Source 15: ICL Season 4 Round 7: Guardians of Light vs Lorcana Lazyboys">[15]</a></sup><sup><a class="cite" href="#src-16" data-n="16" aria-label="Source 16: ICL Season 4 Round 7: Family Pro Gaming vs Friendly Neighbourhood">[16]</a></sup></li>
+    <li>Rules of Villainy episode 124 covered the current meta and the DLC changes the hosts would like to see. Their &#34;25 Days of Villainy&#34; advent series returns December 1.<sup><a class="cite" href="#src-8" data-n="8" aria-label="Source 8: 124th Rule of Villainy - Painting The Meta With Aggro">[8]</a></sup><sup><a class="cite" href="#src-17" data-n="17" aria-label="Source 17: 25 Days of Villainy is back December 1st! #disneylorcana #packopening #adventcalendar">[17]</a></sup></li>
+    <li>Lorcana Villain (Baker) played JDZ Quest in a best-of-5 match under the Worlds sealed format, a useful watch for anyone practicing limited.<sup><a class="cite" href="#src-3" data-n="3" aria-label="Source 3: Baker VS JDZ | Worlds Format Sealed!">[3]</a></sup></li>
+    <li>The Illumiteers asked &#34;What Will It Take to Win Worlds?&#34;, and The Lorcana Cookout posted a Hyperia City meta report on top Core and Infinity decks.<sup><a class="cite" href="#src-4" data-n="4" aria-label="Source 4: What Will It Take to Win Worlds? | Let&#39;s Talk Lorcana #160">[4]</a></sup><sup><a class="cite" href="#src-14" data-n="14" aria-label="Source 14: Hyperia City Meta Report! | Top Core Decks! | Top Infinity Decks! Preparing For DLC Tampa! #lorcana">[14]</a></sup></li>
+  </ul>
+
+  <h2>Events this week</h2>
+  <p class="muted">9 events from the <a href="https://inkdecks.com/lorcana-tournaments">inkdecks</a> tournament feed. Follow a link for standings and decklists.</p>
+  <ul class="bullets">
+    <li><a href="https://inkdecks.com/lorcana-tournaments/set-championship-attack-of-the-vine-tournament-decks-364475">Set Championship Attack of the Vine! @ Bardos Game Store</a> <span class="muted">· Event on November 29, 2026 in BR, 12 players. Winner: Wendel Adriano with a deck titled “Detetives”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/swiss-unity-league-championship-2026-tournament-decks-364474">Swiss Unity League - Championship 2026 @ Pokecard Store</a> <span class="muted">· Event on November 29, 2026 in CH, 20 players. Winner: IMO_Filipe Costa with a deck titled “Test deck 123”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/ccq-at-tri-county-collectibles-fenton-mi-tournament-decks-364472">CCQ at Tri County Collectibles- Fenton, MI @ Tri County Collectibles</a> <span class="muted">· Event on November 28, 2026 in US, 121 players. Winner: Level9001🦈 with a deck titled “Ember Songs”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/lorcana-win-a-box-tournament-decks-364469">Lorcana Win-A-Box @ 1st Capital Gaming</a> <span class="muted">· Event on November 28, 2026 in US, 20 players. Winner: Steven S with a deck titled “Jiggly Puff Aggro”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/1k-attack-of-the-vine-prizing-tournament-decks-364468">1K (Attack of the Vine Prizing) @ Hearthside</a> <span class="muted">· Event on November 28, 2026 in US, 34 players. Winner: TGGR_Eckroth with a deck titled “Clue Guu”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/trading-card-genie-s-lorcana-tournament-tournament-decks-364467">Trading Card Genie’s Lorcana Tournament @ Trading Card Genie</a> <span class="muted">· Event on November 28, 2026 in NL, 39 players. Winner: TCB | CrashTheWolf with a deck titled “Power(Line) Overhelming”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/ink-hearts-constructed-saga-v-2-tournament-decks-364466">INK HEARTS - CONSTRUCTED SAGA V.2 @ Wildfire Store</a> <span class="muted">· Event on November 28, 2026 in IT, 79 players. Winner: IHT_Pivox with a deck titled “Amethyst Emerald”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/road-to-lorcana-6-saison-14-tournament-decks-364465">Road To Lorcana 6 - Saison 14 @ Disney Lorcana TCG France</a> <span class="muted">· Event on November 27, 2026 in FR, 10 players. Winner: [MMC] Camalo with a deck titled “Test retro ”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/hyperia-city-weekly-play-tournament-decks-364463">Hyperia City Weekly Play @ Gemini Games</a> <span class="muted">· Event on November 25, 2026 in GB, 6 players. Winner: Liam Dolecki with a deck titled “S14 Sußmaus”.</span></li>
+  </ul>
+
+
+  <h2>More links</h2>
+  <ul class="bullets">
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=nsytqq-P3zo">Deck Test Tuesday - Hyperia City [Week 6] - Try Everything (In the Meta)</a> <span class="muted">· Rules of Villainy Podcast</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=40-8NlbzxKM">Hyperia City Case Opening | Disney Lorcana</a> <span class="muted">· Lorcana Villain</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=LedRGXiiZTU">THANK YOU TO MY VIEWERS IN THE DISNEY LORCANA COMMUNITY</a> <span class="muted">· The Lore College</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/9j0hVJ4l_Og">ah the ups and downs of playing Disney Lorcana 😅</a> <span class="muted">· Rebekah Quests</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/shorts/zNU--_SGvec">for all the Disney Lorcana girlies 💁‍♀️😉 channeling my inner taryndelaniesmith</a> <span class="muted">· Rebekah Quests</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=owbIqdEJtNE">Collector Booster Chaos?!  (Lorcana MARKET WATCH &amp; NEWS) - Ep. 260 11/27</a> <span class="muted">· Lorcana Goons</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=-AAKEC6Dyig">New CCQ Winners &amp; Infinity Madness - Meta Watch Monday / Disney Lorcana</a> <span class="muted">· Lorcana Goons</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=CCF7dUxQ2Vg">Worlds HYPE! | Moonlight Ink</a> <span class="muted">· The Illumiteers</span></li>
+    <li><span class="tag">youtube</span><a href="https://www.youtube.com/watch?v=H7ZvXn0xve4">I Came for Lorcana. I’m Thankful for the People.</a> <span class="muted">· The Illumiteers</span></li>
+    <li><span class="tag">web</span><a href="https://inkdecks.com/lorcana-tournaments">Lorcana Tournament Results: 4647 Published</a></li>
+  </ul>
+
+  <h2>Sources</h2>
+  <ol class="sources">
+    <li id="src-1"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=NXfK0dEIL6w" target="_blank" rel="noopener">Is Mid-Range Taking Over the Meta? | Once Upon a CCQ/GoodGames | Top 16 Decklists</a> <span class="muted">· Lorcana Villain · Nov 26 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-2"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=VfeK-3SX58U" target="_blank" rel="noopener">Be Prepared for the World Championship | Top Core/Infinity Decklists | Sealed Breakdown</a> <span class="muted">· Lorcana Villain · Nov 29 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-3"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=rFckpCahTew" target="_blank" rel="noopener">Baker VS JDZ | Worlds Format Sealed!</a> <span class="muted">· Lorcana Villain · Nov 27 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-4"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=icpKJ_T2pr8" target="_blank" rel="noopener">What Will It Take to Win Worlds? | Let&#39;s Talk Lorcana #160</a> <span class="muted">· The Illumiteers · Nov 24 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-5"><span class="tag">Web</span><a href="https://inkdecks.com/lorcana-metagame" target="_blank" rel="noopener">Lorcana Meta Report: Core Constructed November 2026</a> <span class="muted">· inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-6"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/ccq-at-tri-county-collectibles-fenton-mi-tournament-decks-364472" target="_blank" rel="noopener">CCQ at Tri County Collectibles- Fenton, MI @ Tri County Collectibles</a> <span class="muted">· inkdecks · Nov 28 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-7"><span class="tag">Web</span><a href="https://www.vice.com/en/article/disney-lorcana-offers-update-on-digital-version-of-the-tcg/" target="_blank" rel="noopener">Disney Lorcana Offers Update on Digital Version of the TCG</a> <span class="muted">· vice.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-8"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=A9W_ero0fJ4" target="_blank" rel="noopener">124th Rule of Villainy - Painting The Meta With Aggro</a> <span class="muted">· Rules of Villainy Podcast · Nov 28 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-9"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=2UXlOfsPqBs" target="_blank" rel="noopener">Alter Academy 75 (Featuring JDRR on Blurple!!)</a> <span class="muted">· JBaum · Nov 24 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-10"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/ink-hearts-constructed-saga-v-2-tournament-decks-364466" target="_blank" rel="noopener">INK HEARTS - CONSTRUCTED SAGA V.2 @ Wildfire Store</a> <span class="muted">· inkdecks · Nov 28 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-11"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/trading-card-genie-s-lorcana-tournament-tournament-decks-364467" target="_blank" rel="noopener">Trading Card Genie’s Lorcana Tournament @ Trading Card Genie</a> <span class="muted">· inkdecks · Nov 28 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-12"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/1k-attack-of-the-vine-prizing-tournament-decks-364468" target="_blank" rel="noopener">1K (Attack of the Vine Prizing) @ Hearthside</a> <span class="muted">· inkdecks · Nov 28 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-13"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=xCledJy7AMc" target="_blank" rel="noopener">The Austrian All-Star! | Jacob Frank | Lorcana Player Interview</a> <span class="muted">· Lorcana Villain · Nov 30 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-14"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=bcZdICxkqq8" target="_blank" rel="noopener">Hyperia City Meta Report! | Top Core Decks! | Top Infinity Decks! Preparing For DLC Tampa! #lorcana</a> <span class="muted">· The Lorcana Cookout · Nov 26 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-15"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=nKh6ANuiMOA" target="_blank" rel="noopener">ICL Season 4 Round 7: Guardians of Light vs Lorcana Lazyboys</a> <span class="muted">· Illumineer Champions League · Nov 25 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-16"><span class="tag">YouTube</span><a href="https://www.youtube.com/watch?v=l5vIt7WttVw" target="_blank" rel="noopener">ICL Season 4 Round 7: Family Pro Gaming vs Friendly Neighbourhood</a> <span class="muted">· Illumineer Champions League · Nov 26 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-17"><span class="tag">YouTube</span><a href="https://www.youtube.com/shorts/1DYUwHdEkhM" target="_blank" rel="noopener">25 Days of Villainy is back December 1st! #disneylorcana #packopening #adventcalendar</a> <span class="muted">· Rules of Villainy Podcast · Nov 25 · youtube.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+  </ol>
+
+  <footer>
+    Summaries written by Claude from the linked sources. Follow the links before relying on a detail.
+    Generated 2026-11-30 15:02 UTC. <a href="../index.html">All digests</a>
+    <p>Linked titles and excerpts belong to their authors.
+    Not affiliated with or endorsed by Disney or Ravensburger. Disney Lorcana is a trademark of Disney.
+    <a href="https://github.com/clesiemo3/illumineers-digest">Source code</a> (Apache 2.0).</p>
+  </footer>
+</main>
+<script type="application/json" id="cite-data">[{"kind": "YouTube", "meta": "Lorcana Villain \u00b7 Nov 26 \u00b7 youtube.com", "n": 1, "preview": "Welcome to Lorcana Villain! A channel dedicated to the Disney Lorcana TCG! Today we are taking a look at two large CCQ\u0027s that took place last weekend! This will be our last coverage of Core constructed format before the Worlds Championship\u2026", "title": "Is Mid-Range Taking Over the Meta? | Once Upon a CCQ/GoodGames | Top 16 Decklists", "url": "https://www.youtube.com/watch?v=NXfK0dEIL6w"}, {"kind": "YouTube", "meta": "Lorcana Villain \u00b7 Nov 29 \u00b7 youtube.com", "n": 2, "preview": "Welcome to Lorcana Villain! A channel dedicated to the Disney Lorcana TCG! Today we are taking a look at the Top 8 decklists from a Core Constructed CCQ. Then we will break down the top 16 lists from DLC Nanjing under Infinity Format.\u2026", "title": "Be Prepared for the World Championship | Top Core/Infinity Decklists | Sealed Breakdown", "url": "https://www.youtube.com/watch?v=VfeK-3SX58U"}, {"kind": "YouTube", "meta": "Lorcana Villain \u00b7 Nov 27 \u00b7 youtube.com", "n": 3, "preview": "Welcome to Lorcana Villain! A channel dedicated to the Disney Lorcana TCG! Today me and JDZ Quest are going one on one in a best of 5 Sealed match under the 2026 Worlds Format! 6x Wilds Unknown 6x Attack of the Vine 6x Hyperia City 3 Inks\u2026", "title": "Baker VS JDZ | Worlds Format Sealed!", "url": "https://www.youtube.com/watch?v=rFckpCahTew"}, {"kind": "YouTube", "meta": "The Illumiteers \u00b7 Nov 24 \u00b7 youtube.com", "n": 4, "preview": "Subscribe for more videos about the Disney Lorcana community, gameplay, and news! Hit that \ud83d\udd34 SUBSCRIBE button! www.youtube.com/@Illumiteers?sub_confirmation=1 Links: Join our Discord! https://discord.gg/uXmmPBapK5 Follow us here: \u25ba Follow\u2026", "title": "What Will It Take to Win Worlds? | Let\u0027s Talk Lorcana #160", "url": "https://www.youtube.com/watch?v=icpKJ_T2pr8"}, {"kind": "Web", "meta": "inkdecks.com", "n": 5, "preview": "InkDecks\u0027 Core Constructed meta report, updated around November 30, puts Emerald/Steel Evasive at the top with about 18% of the field, with Amber/Emerald Circle and Amber/Sapphire Detectives close behind.", "title": "Lorcana Meta Report: Core Constructed November 2026", "url": "https://inkdecks.com/lorcana-metagame"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Nov 28 \u00b7 inkdecks.com", "n": 6, "preview": "Event on November 28, 2026 in US, 121 players. Winner: Level9001\ud83e\udd88 with a deck titled \u201cEmber Songs\u201d.", "title": "CCQ at Tri County Collectibles- Fenton, MI @ Tri County Collectibles", "url": "https://inkdecks.com/lorcana-tournaments/ccq-at-tri-county-collectibles-fenton-mi-tournament-decks-364472"}, {"kind": "Web", "meta": "vice.com", "n": 7, "preview": "On November 24, VICE covered Ravensburger\u0027s first developer blog for the Lorcana digital game, which shared several updates but gave no title, release window or public test date.", "title": "Disney Lorcana Offers Update on Digital Version of the TCG", "url": "https://www.vice.com/en/article/disney-lorcana-offers-update-on-digital-version-of-the-tcg/"}, {"kind": "YouTube", "meta": "Rules of Villainy Podcast \u00b7 Nov 28 \u00b7 youtube.com", "n": 8, "preview": "This week we breakdown the existing meta, talk about upcoming changes we\u2019d like to see at DLCs, and Andy tries to scheme his way into the Youth Division? Enjoy \ud83d\udccc Show Links Deck Test Tuesday Submissions: https://dtt.villainy.ink ROV 1K\u2026", "title": "124th Rule of Villainy - Painting The Meta With Aggro", "url": "https://www.youtube.com/watch?v=A9W_ero0fJ4"}, {"kind": "YouTube", "meta": "JBaum \u00b7 Nov 24 \u00b7 youtube.com", "n": 9, "preview": "Welcome to Alter Academy, where we bring in a Special Guest each week to go over how to properly Alter vs the most popular decks! This weeks Special Guest is JDRR showcasing his famous Blurple (Amethyst/Sapphire) color paring that was used\u2026", "title": "Alter Academy 75 (Featuring JDRR on Blurple!!)", "url": "https://www.youtube.com/watch?v=2UXlOfsPqBs"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Nov 28 \u00b7 inkdecks.com", "n": 10, "preview": "Event on November 28, 2026 in IT, 79 players. Winner: IHT_Pivox with a deck titled \u201cAmethyst Emerald\u201d.", "title": "INK HEARTS - CONSTRUCTED SAGA V.2 @ Wildfire Store", "url": "https://inkdecks.com/lorcana-tournaments/ink-hearts-constructed-saga-v-2-tournament-decks-364466"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Nov 28 \u00b7 inkdecks.com", "n": 11, "preview": "Event on November 28, 2026 in NL, 39 players. Winner: TCB | CrashTheWolf with a deck titled \u201cPower(Line) Overhelming\u201d.", "title": "Trading Card Genie\u2019s Lorcana Tournament @ Trading Card Genie", "url": "https://inkdecks.com/lorcana-tournaments/trading-card-genie-s-lorcana-tournament-tournament-decks-364467"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Nov 28 \u00b7 inkdecks.com", "n": 12, "preview": "Event on November 28, 2026 in US, 34 players. Winner: TGGR_Eckroth with a deck titled \u201cClue Guu\u201d.", "title": "1K (Attack of the Vine Prizing) @ Hearthside", "url": "https://inkdecks.com/lorcana-tournaments/1k-attack-of-the-vine-prizing-tournament-decks-364468"}, {"kind": "YouTube", "meta": "Lorcana Villain \u00b7 Nov 30 \u00b7 youtube.com", "n": 13, "preview": "Welcome to Lorcana Villain! A channel dedicated to the Disney Lorcana TCG! Today I am chatting with Jacob, who will be attending the world championship this december, an invite he earned by winning DLC Singapore He also recently made top\u2026", "title": "The Austrian All-Star! | Jacob Frank | Lorcana Player Interview", "url": "https://www.youtube.com/watch?v=xCledJy7AMc"}, {"kind": "YouTube", "meta": "The Lorcana Cookout \u00b7 Nov 26 \u00b7 youtube.com", "n": 14, "preview": "What\u0027s up, cookout fam!!!! happy Thanksgiving and boy does it feel great to be back!! Let\u0027s dive into the meta as we prepare not only for season 3 DLC Tampa but for worlds. leta welcome Eddie back from vacation and prepare for the next big\u2026", "title": "Hyperia City Meta Report! | Top Core Decks! | Top Infinity Decks! Preparing For DLC Tampa! #lorcana", "url": "https://www.youtube.com/watch?v=bcZdICxkqq8"}, {"kind": "YouTube", "meta": "Illumineer Champions League \u00b7 Nov 25 \u00b7 youtube.com", "n": 15, "preview": "LIVE Disney Lorcana! ICL Season 4 Round 7: Guardians of Light vs Lorcana Lazyboys ICL Decklists : https://inkdecks.com/organizations/organization-illumineer-champions-league-icl-584 Want to try and get your team in? or trying casting or\u2026", "title": "ICL Season 4 Round 7: Guardians of Light vs Lorcana Lazyboys", "url": "https://www.youtube.com/watch?v=nKh6ANuiMOA"}, {"kind": "YouTube", "meta": "Illumineer Champions League \u00b7 Nov 26 \u00b7 youtube.com", "n": 16, "preview": "LIVE Disney Lorcana! ICL Season 4 Round 7: Family Pro Gaming vs Friendly Neighbourhood ICL Decklists : https://inkdecks.com/organizations/organization-illumineer-champions-league-icl-584 Want to try and get your team in? or trying casting\u2026", "title": "ICL Season 4 Round 7: Family Pro Gaming vs Friendly Neighbourhood", "url": "https://www.youtube.com/watch?v=l5vIt7WttVw"}, {"kind": "YouTube", "meta": "Rules of Villainy Podcast \u00b7 Nov 25 \u00b7 youtube.com", "n": 17, "preview": "", "title": "25 Days of Villainy is back December 1st! #disneylorcana #packopening #adventcalendar", "url": "https://www.youtube.com/shorts/1DYUwHdEkhM"}]</script>
+<script>
+// Citation popovers: hover or focus a [n] to preview its source. The title opens
+// the source in a new tab; "Jump to source" scrolls to it in the Sources list,
+// which is highlighted with a link back to where you were reading.
+(function () {
+  var data = {};
+  JSON.parse(document.getElementById("cite-data").textContent).forEach(function (s) { data[s.n] = s; });
+  var pop = document.createElement("div");
+  pop.className = "cite-pop";
+  pop.id = "cite-pop";
+  pop.setAttribute("role", "dialog");
+  pop.hidden = true;
+  document.body.appendChild(pop);
+
+  var current = null, hideTimer = null, showTimer = null, lastCite = null;
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+
+  function show(cite) {
+    clearTimeout(hideTimer);
+    var s = data[cite.dataset.n];
+    if (!s) return;
+    current = cite;
+    pop.replaceChildren();
+    var head = el("div", "cite-pop-head");
+    head.append(el("span", "tag", s.kind));
+    if (s.meta) head.append(el("span", "muted", s.meta));
+    var title = el("a", "cite-pop-title", s.title);
+    title.href = s.url; title.target = "_blank"; title.rel = "noopener";
+    title.append(el("span", "cite-pop-ext", " ↗"));
+    pop.append(head, title);
+    if (s.preview) pop.append(el("p", "cite-pop-preview", s.preview));
+    var jump = el("a", "cite-pop-jump", "Jump to source [" + s.n + "] ↓");
+    jump.href = "#src-" + s.n;
+    jump.addEventListener("click", function () { lastCite = cite; hide(true); });
+    pop.append(jump);
+    // Sit right after the citation so Tab moves from [n] into the popover's links.
+    cite.parentNode.after(pop);
+    pop.hidden = false;
+    cite.setAttribute("aria-expanded", "true");
+    cite.setAttribute("aria-controls", "cite-pop");
+    place(cite);
+  }
+
+  function place(cite) {
+    var r = cite.getBoundingClientRect(), m = 8;
+    pop.style.left = "0px"; pop.style.top = "0px";
+    var w = pop.offsetWidth, h = pop.offsetHeight;
+    var left = Math.min(Math.max(m, r.left + r.width / 2 - w / 2), window.innerWidth - w - m);
+    var top = r.bottom + 6;
+    if (top + h > window.innerHeight - m && r.top - h - 6 > m) top = r.top - h - 6;
+    pop.style.left = left + window.scrollX + "px";
+    pop.style.top = top + window.scrollY + "px";
+  }
+
+  function hide(now) {
+    clearTimeout(showTimer);
+    clearTimeout(hideTimer);
+    var go = function () {
+      pop.hidden = true;
+      if (current) current.setAttribute("aria-expanded", "false");
+      current = null;
+    };
+    now ? go() : (hideTimer = setTimeout(go, 200));
+  }
+
+  var lastPointer = "mouse";
+  document.addEventListener("pointerdown", function (e) { lastPointer = e.pointerType; }, true);
+
+  document.querySelectorAll("a.cite").forEach(function (cite) {
+    cite.setAttribute("aria-expanded", "false");
+    cite.addEventListener("mouseenter", function () {
+      if (lastPointer !== "mouse") return;
+      clearTimeout(hideTimer);
+      showTimer = setTimeout(function () { show(cite); }, 120);
+    });
+    cite.addEventListener("mouseleave", function () { clearTimeout(showTimer); hide(); });
+    cite.addEventListener("focus", function () { if (lastPointer === "mouse" || !current) show(cite); });
+    cite.addEventListener("click", function (e) {
+      // On touch screens the first tap previews; tapping the same [n] again jumps.
+      if (lastPointer !== "mouse" && current !== cite) { e.preventDefault(); show(cite); return; }
+      lastCite = cite;
+      hide(true);
+    });
+  });
+
+  pop.addEventListener("mouseenter", function () { clearTimeout(hideTimer); });
+  pop.addEventListener("mouseleave", function () { if (lastPointer === "mouse") hide(); });
+  pop.addEventListener("focusout", function (e) {
+    if (!pop.contains(e.relatedTarget) && e.relatedTarget !== current) hide();
+  });
+  document.addEventListener("focusout", function (e) {
+    if (e.target === current && !pop.contains(e.relatedTarget)) hide();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && current) { var c = current; hide(true); c.focus(); }
+  });
+  document.addEventListener("click", function (e) {
+    if (current && !pop.contains(e.target) && e.target !== current) hide(true);
+  });
+  window.addEventListener("resize", function () { if (current) place(current); });
+
+  // After a jump, offer a way back to the citation that was clicked.
+  function markTarget() {
+    document.querySelectorAll("ol.sources a.back").forEach(function (b) { b.hidden = true; });
+    var li = location.hash.indexOf("#src-") === 0 && document.getElementById(location.hash.slice(1));
+    if (li && lastCite) li.querySelector("a.back").hidden = false;
+  }
+  window.addEventListener("hashchange", markTarget);
+  document.querySelectorAll("ol.sources a.back").forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (!lastCite) return;
+      b.hidden = true;
+      lastCite.scrollIntoView({ block: "center" });
+      lastCite.focus({ preventScroll: true });
+    });
+  });
+})();
+</script>
+</body>
+</html>
