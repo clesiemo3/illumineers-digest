@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Illumineers Digest · Dec 7, 2026</title>
+  <meta name="description" content="Worlds week: TT_Cav0 tops both Fanfinity Worlds decklist events, Eddie Lui wins 126-player Hong Kong CCQ">
+<style>
+  :root {
+    --bg: #faf8f4; --surface: #ffffff; --text: #1f1d1a; --muted: #6b665e;
+    --border: #e6e1d8; --accent: #6a3fa0; --accent-soft: #f1ebf8;
+    --amber: #f4b300; --amethyst: #80387b; --emerald: #298a34;
+    --ruby: #d3082f; --sapphire: #0189c4; --steel: #8e98a3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15131a; --surface: #1e1b24; --text: #ece8f1; --muted: #a29cab;
+      --border: #332e3b; --accent: #c3a3ec; --accent-soft: #2a2236;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15131a; --surface: #1e1b24; --text: #ece8f1; --muted: #a29cab;
+    --border: #332e3b; --accent: #c3a3ec; --accent-soft: #2a2236;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0.2em 0 0.3em; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 0.6em; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 1rem; margin: 0 0 4px; }
+  .kicker { color: var(--muted); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  ul.bullets { padding-left: 1.2em; }
+  ul.bullets li { margin: 0.45em 0; }
+  sup a { text-decoration: none; font-size: 0.75em; padding: 0 1px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin: 10px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: 0.85rem; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .inks { display: inline-flex; gap: 3px; vertical-align: middle; }
+  .ink { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+  .ink-Amber { background: var(--amber); } .ink-Amethyst { background: var(--amethyst); }
+  .ink-Emerald { background: var(--emerald); } .ink-Ruby { background: var(--ruby); }
+  .ink-Sapphire { background: var(--sapphire); } .ink-Steel { background: var(--steel); }
+  ol.podium { margin: 6px 0 0; padding-left: 1.4em; }
+  ol.sources { font-size: 0.9rem; padding-left: 1.8em; }
+  ol.sources li { margin: 3px 0; word-break: break-word; }
+  .tag { font-size: 0.75rem; background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 1px 6px; margin-right: 4px; }
+  .notice { background: var(--accent-soft); border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; }
+  .table-wrap { overflow-x: auto; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+
+  /* Citation popover and the source it jumps to */
+  a.cite[aria-expanded="true"] { background: var(--accent-soft); border-radius: 3px; }
+  .cite-pop {
+    position: absolute; z-index: 10; width: min(340px, calc(100vw - 16px));
+    background: var(--surface); color: var(--text); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 14px; font-size: 0.9rem; line-height: 1.45;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  }
+  .cite-pop[hidden] { display: none; }
+  .cite-pop-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; font-size: 0.8rem; }
+  .cite-pop-head .muted { font-size: 0.8rem; }
+  .cite-pop-title { display: block; font-weight: 600; text-decoration: none; }
+  .cite-pop-title:hover { text-decoration: underline; }
+  .cite-pop-ext { font-weight: 400; }
+  .cite-pop-preview { margin: 6px 0 0; color: var(--muted); }
+  .cite-pop-jump { display: inline-block; margin-top: 8px; font-size: 0.85rem; }
+  ol.sources li { scroll-margin-top: 30vh; border-radius: 6px; padding: 2px 6px; margin-left: -6px; }
+  ol.sources li:target { background: var(--accent-soft); outline: 2px solid var(--accent); animation: src-flash 1.6s ease-out; }
+  @keyframes src-flash { from { outline-offset: 6px; } to { outline-offset: 0; } }
+  @media (prefers-reduced-motion: reduce) { ol.sources li:target { animation: none; } }
+  ol.sources a.back { margin-left: 8px; font-size: 0.85rem; white-space: nowrap; }
+</style></head>
+<body>
+<main>
+  <div class="kicker">Illumineers Digest · Nov 30 – Dec 7, 2026</div>
+  <h1>Worlds week: TT_Cav0 tops both Fanfinity Worlds decklist events, Eddie Lui wins 126-player Hong Kong CCQ</h1>
+
+  <h2>The short version</h2>
+  <ul class="bullets">
+    <li>The second Disney Lorcana World Championship ran December 4–6. On inkdecks, TT_Cav0 is listed as the winner of both the Core and the Infinity decklist events at Fanfinity (38 players each), both times with a deck titled &#34;Ruby Emerald&#34;.<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Disney Lorcana World Championship Core Decklists @ Fanfinity">[1]</a></sup><sup><a class="cite" href="#src-2" data-n="2" aria-label="Source 2: Disney Lorcana World Championship Infinity Decklists @ Fanfinity">[2]</a></sup><sup><a class="cite" href="#src-3" data-n="3" aria-label="Source 3: A Collector&#39;s Guide to Disney Lorcana">[3]</a></sup></li>
+    <li>Alessandro C won the World Championship Super Sealed event at Fanfinity (38 players).<sup><a class="cite" href="#src-4" data-n="4" aria-label="Source 4: Disney Lorcana World Championship Super Sealed Decklists @ Fanfinity">[4]</a></sup></li>
+    <li>The biggest event of the week was CCQ Hong Kong at League Castle in Mong Kok on December 5, with 126 players. Eddie Lui won it with a deck titled &#34;Detective&#34;.<sup><a class="cite" href="#src-5" data-n="5" aria-label="Source 5: CCQ Hong Kong 2026 @ League Castle (Mong Kok Shop)">[5]</a></sup></li>
+    <li>[uP.TA] Testas won the final stage of the Lorcana Portugal Open (31 players) on December 5.<sup><a class="cite" href="#src-6" data-n="6" aria-label="Source 6: Lorcana Portugal Open - Final Stage @ Divercentro">[6]</a></sup></li>
+  </ul>
+  <h2>Meta snapshot</h2>
+  <ul class="bullets">
+    <li>We have no ink-pair podium data this week. TT_Cav0 titled their winning Worlds Core and Infinity list &#34;Ruby Emerald&#34;, but that&#39;s only the deck&#39;s name, not confirmed ink data. Check the published decklists before assuming the colors.<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Disney Lorcana World Championship Core Decklists @ Fanfinity">[1]</a></sup><sup><a class="cite" href="#src-2" data-n="2" aria-label="Source 2: Disney Lorcana World Championship Infinity Decklists @ Fanfinity">[2]</a></sup></li>
+    <li>Two winners at bigger events used titles that point to detective-themed lists: Eddie Lui&#39;s &#34;Detective&#34; at the 126-player Hong Kong CCQ and 24kHector&#39;s &#34;Detect.&#34; at the 38-player Collectors Lounge Dual Case Tournament. Neither listing gives the inks.<sup><a class="cite" href="#src-5" data-n="5" aria-label="Source 5: CCQ Hong Kong 2026 @ League Castle (Mong Kok Shop)">[5]</a></sup><sup><a class="cite" href="#src-7" data-n="7" aria-label="Source 7: Collectors Lounge Dual Case Tournament @ Lorcana.Duelist/Collectors Lounge">[7]</a></sup></li>
+  </ul>
+  <h2>Standout players</h2>
+  <ul class="bullets">
+    <li>TT_Cav0 is listed as the winner of both the Worlds Core and Infinity decklist events at Fanfinity (38 players each, December 4).<sup><a class="cite" href="#src-1" data-n="1" aria-label="Source 1: Disney Lorcana World Championship Core Decklists @ Fanfinity">[1]</a></sup><sup><a class="cite" href="#src-2" data-n="2" aria-label="Source 2: Disney Lorcana World Championship Infinity Decklists @ Fanfinity">[2]</a></sup></li>
+    <li>Alessandro C won the Worlds Super Sealed event (38 players).<sup><a class="cite" href="#src-4" data-n="4" aria-label="Source 4: Disney Lorcana World Championship Super Sealed Decklists @ Fanfinity">[4]</a></sup></li>
+    <li>Eddie Lui won the 126-player CCQ Hong Kong on December 5.<sup><a class="cite" href="#src-5" data-n="5" aria-label="Source 5: CCQ Hong Kong 2026 @ League Castle (Mong Kok Shop)">[5]</a></sup></li>
+    <li>24kHector won the 38-player Collectors Lounge Dual Case Tournament in the US on December 5.<sup><a class="cite" href="#src-7" data-n="7" aria-label="Source 7: Collectors Lounge Dual Case Tournament @ Lorcana.Duelist/Collectors Lounge">[7]</a></sup></li>
+    <li>[uP.TA] Testas won the 31-player Lorcana Portugal Open final stage on December 5.<sup><a class="cite" href="#src-6" data-n="6" aria-label="Source 6: Lorcana Portugal Open - Final Stage @ Divercentro">[6]</a></sup></li>
+    <li>Smaller weekend events: Kahila won OMG World Championship Celebration: Infinity in Finland (15 players). [LF] OMAJ won Road To Lorcana 7 in France (12 players). Jred013 won the Hyperia City $1k at Mox Seattle (8 players). Nick Delliskave won a Win-a-Box at The Card Coop (8 players).<sup><a class="cite" href="#src-8" data-n="8" aria-label="Source 8: OMG World Championship Celebration: Infinity @ Oh My Game">[8]</a></sup><sup><a class="cite" href="#src-9" data-n="9" aria-label="Source 9: Road To Lorcana 7 - Saison 14 @ Disney Lorcana TCG France">[9]</a></sup><sup><a class="cite" href="#src-10" data-n="10" aria-label="Source 10: Hyperia City $1k Tournament @ Mox Seattle">[10]</a></sup><sup><a class="cite" href="#src-11" data-n="11" aria-label="Source 11: Win-a-Box @ The Card Coop">[11]</a></sup></li>
+  </ul>
+  <h2>News</h2>
+  <ul class="bullets">
+    <li>New promo cards of Minnie Mouse, Alice and Belle went on sale at Disney&#39;s Aulani Resort &amp; Spa for the second World Championship (December 4–6), according to a December 1 report on a collector site. The three cards&#39; art forms one picture when placed side by side.<sup><a class="cite" href="#src-3" data-n="3" aria-label="Source 3: A Collector&#39;s Guide to Disney Lorcana">[3]</a></sup></li>
+    <li>A foil Figment playmat will be sold only at the 2027 EPCOT International Festival of the Arts. The price hasn&#39;t been announced.<sup><a class="cite" href="#src-12" data-n="12" aria-label="Source 12: Disney Lorcana Figment Foil Playmat Coming to 2027 EPCOT International Festival of the Arts - WDW News Today">[12]</a></sup></li>
+  </ul>
+
+  <h2>Events this week</h2>
+  <p class="muted">10 events from the <a href="https://inkdecks.com/lorcana-tournaments">inkdecks</a> tournament feed. Follow a link for standings and decklists.</p>
+  <ul class="bullets">
+    <li><a href="https://inkdecks.com/lorcana-tournaments/win-a-box-tournament-decks-364498">Win-a-Box @ The Card Coop</a> <span class="muted">· Event on December 6, 2026 in US, 8 players. Winner: Nick Delliskave with a deck titled “GY Songs”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/ccq-hong-kong-2026-tournament-decks-364493">CCQ Hong Kong 2026 @ League Castle (Mong Kok Shop)</a> <span class="muted">· Event on December 5, 2026 in HK, 126 players. Winner: Eddie Lui with a deck titled “Detective”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/omg-world-championship-celebration-infinity-tournament-decks-364496">OMG World Championship Celebration: Infinity @ Oh My Game</a> <span class="muted">· Event on December 5, 2026 in FI, 15 players. Winner: Kahila with a deck titled “Soitellen Sotaan”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/collectors-lounge-dual-case-tournament-tournament-decks-364495">Collectors Lounge Dual Case Tournament @ Lorcana.Duelist/Collectors Lounge</a> <span class="muted">· Event on December 5, 2026 in US, 38 players. Winner: 24kHector with a deck titled “Detect.”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/road-to-lorcana-7-saison-14-tournament-decks-364490">Road To Lorcana 7 - Saison 14 @ Disney Lorcana TCG France</a> <span class="muted">· Event on December 5, 2026 in FR, 12 players. Winner: [LF] OMAJ with a deck titled “Wasabiiii”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/hyperia-city-1k-tournament-tournament-decks-364489">Hyperia City $1k Tournament @ Mox Seattle</a> <span class="muted">· Event on December 5, 2026 in US, 8 players. Winner: Jred013 with a deck titled “Business Cat”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/lorcana-portugal-open-final-stage-tournament-decks-364487">Lorcana Portugal Open - Final Stage @ Divercentro</a> <span class="muted">· Event on December 5, 2026 in PT, 31 players. Winner: [uP.TA] Testas with a deck titled “YG T”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-super-sealed-decklists-tournament-decks-364484">Disney Lorcana World Championship Super Sealed Decklists @ Fanfinity</a> <span class="muted">· Event on December 4, 2026 in US, 38 players. Winner: Alessandro C with a deck titled “Alessandro C&#39;s Deck”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-core-decklists-tournament-decks-364486">Disney Lorcana World Championship Core Decklists @ Fanfinity</a> <span class="muted">· Event on December 4, 2026 in US, 38 players. Winner: TT_Cav0 with a deck titled “Ruby Emerald”.</span></li>
+    <li><a href="https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-infinity-decklists-tournament-decks-364485">Disney Lorcana World Championship Infinity Decklists @ Fanfinity</a> <span class="muted">· Event on December 4, 2026 in US, 38 players. Winner: TT_Cav0 with a deck titled “Ruby Emerald”.</span></li>
+  </ul>
+
+
+
+  <h2>Sources</h2>
+  <ol class="sources">
+    <li id="src-1"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-core-decklists-tournament-decks-364486" target="_blank" rel="noopener">Disney Lorcana World Championship Core Decklists @ Fanfinity</a> <span class="muted">· inkdecks · Dec 4 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-2"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-infinity-decklists-tournament-decks-364485" target="_blank" rel="noopener">Disney Lorcana World Championship Infinity Decklists @ Fanfinity</a> <span class="muted">· inkdecks · Dec 4 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-3"><span class="tag">Web</span><a href="https://collectacana.com/" target="_blank" rel="noopener">A Collector&#39;s Guide to Disney Lorcana</a> <span class="muted">· collectacana.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-4"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-super-sealed-decklists-tournament-decks-364484" target="_blank" rel="noopener">Disney Lorcana World Championship Super Sealed Decklists @ Fanfinity</a> <span class="muted">· inkdecks · Dec 4 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-5"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/ccq-hong-kong-2026-tournament-decks-364493" target="_blank" rel="noopener">CCQ Hong Kong 2026 @ League Castle (Mong Kok Shop)</a> <span class="muted">· inkdecks · Dec 5 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-6"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/lorcana-portugal-open-final-stage-tournament-decks-364487" target="_blank" rel="noopener">Lorcana Portugal Open - Final Stage @ Divercentro</a> <span class="muted">· inkdecks · Dec 5 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-7"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/collectors-lounge-dual-case-tournament-tournament-decks-364495" target="_blank" rel="noopener">Collectors Lounge Dual Case Tournament @ Lorcana.Duelist/Collectors Lounge</a> <span class="muted">· inkdecks · Dec 5 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-8"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/omg-world-championship-celebration-infinity-tournament-decks-364496" target="_blank" rel="noopener">OMG World Championship Celebration: Infinity @ Oh My Game</a> <span class="muted">· inkdecks · Dec 5 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-9"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/road-to-lorcana-7-saison-14-tournament-decks-364490" target="_blank" rel="noopener">Road To Lorcana 7 - Saison 14 @ Disney Lorcana TCG France</a> <span class="muted">· inkdecks · Dec 5 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-10"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/hyperia-city-1k-tournament-tournament-decks-364489" target="_blank" rel="noopener">Hyperia City $1k Tournament @ Mox Seattle</a> <span class="muted">· inkdecks · Dec 5 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-11"><span class="tag">inkdecks</span><a href="https://inkdecks.com/lorcana-tournaments/win-a-box-tournament-decks-364498" target="_blank" rel="noopener">Win-a-Box @ The Card Coop</a> <span class="muted">· inkdecks · Dec 6 · inkdecks.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+    <li id="src-12"><span class="tag">Web</span><a href="https://wdwnt.com/2026/12/disney-lorcana-figment-foil-playmat-coming-to-2027-epcot-international-festival-of-the-arts/" target="_blank" rel="noopener">Disney Lorcana Figment Foil Playmat Coming to 2027 EPCOT International Festival of the Arts - WDW News Today</a> <span class="muted">· wdwnt.com</span><a class="back" href="#" hidden>↩ Back to text</a></li>
+  </ol>
+
+  <footer>
+    Summaries written by Claude from the linked sources. Follow the links before relying on a detail.
+    Generated 2026-12-07 15:25 UTC. <a href="../index.html">All digests</a>
+    <p>Linked titles and excerpts belong to their authors.
+    Not affiliated with or endorsed by Disney or Ravensburger. Disney Lorcana is a trademark of Disney.
+    <a href="https://github.com/clesiemo3/illumineers-digest">Source code</a> (Apache 2.0).</p>
+    <details><summary>1 source(s) failed this run</summary>
+      <ul><li>youtube: ReadError: [Errno 54] Connection reset by peer</li></ul>
+    </details>
+  </footer>
+</main>
+<script type="application/json" id="cite-data">[{"kind": "inkdecks", "meta": "inkdecks \u00b7 Dec 4 \u00b7 inkdecks.com", "n": 1, "preview": "Event on December 4, 2026 in US, 38 players. Winner: TT_Cav0 with a deck titled \u201cRuby Emerald\u201d.", "title": "Disney Lorcana World Championship Core Decklists @ Fanfinity", "url": "https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-core-decklists-tournament-decks-364486"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Dec 4 \u00b7 inkdecks.com", "n": 2, "preview": "Event on December 4, 2026 in US, 38 players. Winner: TT_Cav0 with a deck titled \u201cRuby Emerald\u201d.", "title": "Disney Lorcana World Championship Infinity Decklists @ Fanfinity", "url": "https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-infinity-decklists-tournament-decks-364485"}, {"kind": "Web", "meta": "collectacana.com", "n": 3, "preview": "A December 1 report on this collector site says new promo cards will be sold at Disney\u0027s Aulani Resort \u0026 Spa for the second World Championship (Dec 4\u20136), including Minnie Mouse, Alice and Belle cards whose art forms one picture when placed\u2026", "title": "A Collector\u0027s Guide to Disney Lorcana", "url": "https://collectacana.com/"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Dec 4 \u00b7 inkdecks.com", "n": 4, "preview": "Event on December 4, 2026 in US, 38 players. Winner: Alessandro C with a deck titled \u201cAlessandro C\u0027s Deck\u201d.", "title": "Disney Lorcana World Championship Super Sealed Decklists @ Fanfinity", "url": "https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-super-sealed-decklists-tournament-decks-364484"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Dec 5 \u00b7 inkdecks.com", "n": 5, "preview": "Event on December 5, 2026 in HK, 126 players. Winner: Eddie Lui with a deck titled \u201cDetective\u201d.", "title": "CCQ Hong Kong 2026 @ League Castle (Mong Kok Shop)", "url": "https://inkdecks.com/lorcana-tournaments/ccq-hong-kong-2026-tournament-decks-364493"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Dec 5 \u00b7 inkdecks.com", "n": 6, "preview": "Event on December 5, 2026 in PT, 31 players. Winner: [uP.TA] Testas with a deck titled \u201cYG T\u201d.", "title": "Lorcana Portugal Open - Final Stage @ Divercentro", "url": "https://inkdecks.com/lorcana-tournaments/lorcana-portugal-open-final-stage-tournament-decks-364487"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Dec 5 \u00b7 inkdecks.com", "n": 7, "preview": "Event on December 5, 2026 in US, 38 players. Winner: 24kHector with a deck titled \u201cDetect.\u201d.", "title": "Collectors Lounge Dual Case Tournament @ Lorcana.Duelist/Collectors Lounge", "url": "https://inkdecks.com/lorcana-tournaments/collectors-lounge-dual-case-tournament-tournament-decks-364495"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Dec 5 \u00b7 inkdecks.com", "n": 8, "preview": "Event on December 5, 2026 in FI, 15 players. Winner: Kahila with a deck titled \u201cSoitellen Sotaan\u201d.", "title": "OMG World Championship Celebration: Infinity @ Oh My Game", "url": "https://inkdecks.com/lorcana-tournaments/omg-world-championship-celebration-infinity-tournament-decks-364496"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Dec 5 \u00b7 inkdecks.com", "n": 9, "preview": "Event on December 5, 2026 in FR, 12 players. Winner: [LF] OMAJ with a deck titled \u201cWasabiiii\u201d.", "title": "Road To Lorcana 7 - Saison 14 @ Disney Lorcana TCG France", "url": "https://inkdecks.com/lorcana-tournaments/road-to-lorcana-7-saison-14-tournament-decks-364490"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Dec 5 \u00b7 inkdecks.com", "n": 10, "preview": "Event on December 5, 2026 in US, 8 players. Winner: Jred013 with a deck titled \u201cBusiness Cat\u201d.", "title": "Hyperia City $1k Tournament @ Mox Seattle", "url": "https://inkdecks.com/lorcana-tournaments/hyperia-city-1k-tournament-tournament-decks-364489"}, {"kind": "inkdecks", "meta": "inkdecks \u00b7 Dec 6 \u00b7 inkdecks.com", "n": 11, "preview": "Event on December 6, 2026 in US, 8 players. Winner: Nick Delliskave with a deck titled \u201cGY Songs\u201d.", "title": "Win-a-Box @ The Card Coop", "url": "https://inkdecks.com/lorcana-tournaments/win-a-box-tournament-decks-364498"}, {"kind": "Web", "meta": "wdwnt.com", "n": 12, "preview": "A foil Disney Lorcana playmat with Figment on it will be sold only during the 2027 EPCOT International Festival of the Arts, and the price hasn\u0027t been announced yet.", "title": "Disney Lorcana Figment Foil Playmat Coming to 2027 EPCOT International Festival of the Arts - WDW News Today", "url": "https://wdwnt.com/2026/12/disney-lorcana-figment-foil-playmat-coming-to-2027-epcot-international-festival-of-the-arts/"}]</script>
+<script>
+// Citation popovers: hover or focus a [n] to preview its source. The title opens
+// the source in a new tab; "Jump to source" scrolls to it in the Sources list,
+// which is highlighted with a link back to where you were reading.
+(function () {
+  var data = {};
+  JSON.parse(document.getElementById("cite-data").textContent).forEach(function (s) { data[s.n] = s; });
+  var pop = document.createElement("div");
+  pop.className = "cite-pop";
+  pop.id = "cite-pop";
+  pop.setAttribute("role", "dialog");
+  pop.hidden = true;
+  document.body.appendChild(pop);
+
+  var current = null, hideTimer = null, showTimer = null, lastCite = null;
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+
+  function show(cite) {
+    clearTimeout(hideTimer);
+    var s = data[cite.dataset.n];
+    if (!s) return;
+    current = cite;
+    pop.replaceChildren();
+    var head = el("div", "cite-pop-head");
+    head.append(el("span", "tag", s.kind));
+    if (s.meta) head.append(el("span", "muted", s.meta));
+    var title = el("a", "cite-pop-title", s.title);
+    title.href = s.url; title.target = "_blank"; title.rel = "noopener";
+    title.append(el("span", "cite-pop-ext", " ↗"));
+    pop.append(head, title);
+    if (s.preview) pop.append(el("p", "cite-pop-preview", s.preview));
+    var jump = el("a", "cite-pop-jump", "Jump to source [" + s.n + "] ↓");
+    jump.href = "#src-" + s.n;
+    jump.addEventListener("click", function () { lastCite = cite; hide(true); });
+    pop.append(jump);
+    // Sit right after the citation so Tab moves from [n] into the popover's links.
+    cite.parentNode.after(pop);
+    pop.hidden = false;
+    cite.setAttribute("aria-expanded", "true");
+    cite.setAttribute("aria-controls", "cite-pop");
+    place(cite);
+  }
+
+  function place(cite) {
+    var r = cite.getBoundingClientRect(), m = 8;
+    pop.style.left = "0px"; pop.style.top = "0px";
+    var w = pop.offsetWidth, h = pop.offsetHeight;
+    var left = Math.min(Math.max(m, r.left + r.width / 2 - w / 2), window.innerWidth - w - m);
+    var top = r.bottom + 6;
+    if (top + h > window.innerHeight - m && r.top - h - 6 > m) top = r.top - h - 6;
+    pop.style.left = left + window.scrollX + "px";
+    pop.style.top = top + window.scrollY + "px";
+  }
+
+  function hide(now) {
+    clearTimeout(showTimer);
+    clearTimeout(hideTimer);
+    var go = function () {
+      pop.hidden = true;
+      if (current) current.setAttribute("aria-expanded", "false");
+      current = null;
+    };
+    now ? go() : (hideTimer = setTimeout(go, 200));
+  }
+
+  var lastPointer = "mouse";
+  document.addEventListener("pointerdown", function (e) { lastPointer = e.pointerType; }, true);
+
+  document.querySelectorAll("a.cite").forEach(function (cite) {
+    cite.setAttribute("aria-expanded", "false");
+    cite.addEventListener("mouseenter", function () {
+      if (lastPointer !== "mouse") return;
+      clearTimeout(hideTimer);
+      showTimer = setTimeout(function () { show(cite); }, 120);
+    });
+    cite.addEventListener("mouseleave", function () { clearTimeout(showTimer); hide(); });
+    cite.addEventListener("focus", function () { if (lastPointer === "mouse" || !current) show(cite); });
+    cite.addEventListener("click", function (e) {
+      // On touch screens the first tap previews; tapping the same [n] again jumps.
+      if (lastPointer !== "mouse" && current !== cite) { e.preventDefault(); show(cite); return; }
+      lastCite = cite;
+      hide(true);
+    });
+  });
+
+  pop.addEventListener("mouseenter", function () { clearTimeout(hideTimer); });
+  pop.addEventListener("mouseleave", function () { if (lastPointer === "mouse") hide(); });
+  pop.addEventListener("focusout", function (e) {
+    if (!pop.contains(e.relatedTarget) && e.relatedTarget !== current) hide();
+  });
+  document.addEventListener("focusout", function (e) {
+    if (e.target === current && !pop.contains(e.relatedTarget)) hide();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && current) { var c = current; hide(true); c.focus(); }
+  });
+  document.addEventListener("click", function (e) {
+    if (current && !pop.contains(e.target) && e.target !== current) hide(true);
+  });
+  window.addEventListener("resize", function () { if (current) place(current); });
+
+  // After a jump, offer a way back to the citation that was clicked.
+  function markTarget() {
+    document.querySelectorAll("ol.sources a.back").forEach(function (b) { b.hidden = true; });
+    var li = location.hash.indexOf("#src-") === 0 && document.getElementById(location.hash.slice(1));
+    if (li && lastCite) li.querySelector("a.back").hidden = false;
+  }
+  window.addEventListener("hashchange", markTarget);
+  document.querySelectorAll("ol.sources a.back").forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (!lastCite) return;
+      b.hidden = true;
+      lastCite.scrollIntoView({ block: "center" });
+      lastCite.focus({ preventScroll: true });
+    });
+  });
+})();
+</script>
+</body>
+</html>
