@@ -6,6 +6,36 @@
   {
    "id": "inkdecks-1",
    "source": "inkdecks",
+   "title": "CCQ Barcelona 2026 @ Victory Road",
+   "url": "https://inkdecks.com/lorcana-tournaments/ccq-barcelona-2026-tournament-decks-364492",
+   "author": "inkdecks",
+   "published": "2026-12-05T00:00:00Z",
+   "text": "Event on December 5, 2026 in ES, 170 players. Winner: Jan S with a deck titled “Everyone has a plan until they get leviathaned in the face”.",
+   "priority": false
+  },
+  {
+   "id": "inkdecks-2",
+   "source": "inkdecks",
+   "title": "Enchanted Jessie Tournament @CCS @ The Gathering Place",
+   "url": "https://inkdecks.com/lorcana-tournaments/enchanted-jessie-tournament-ccs-tournament-decks-364499",
+   "author": "inkdecks",
+   "published": "2026-12-05T00:00:00Z",
+   "text": "Event on December 5, 2026 in US, 25 players. Winner: Treadeasy with a deck titled “Amber Sapphire”.",
+   "priority": false
+  },
+  {
+   "id": "inkdecks-3",
+   "source": "inkdecks",
+   "title": "CCQ Shanghai 2026 - China Championship Qualifier @ M3卡牌俱乐部",
+   "url": "https://inkdecks.com/lorcana-tournaments/ccq-shanghai-2026-china-championship-qualifier-tournament-decks-364556",
+   "author": "inkdecks",
+   "published": "2026-12-06T00:00:00Z",
+   "text": "Event on December 6, 2026 in CN, 78 players. Winner: Quest.E12rØR with a deck titled “The promised land”.",
+   "priority": false
+  },
+  {
+   "id": "inkdecks-4",
+   "source": "inkdecks",
    "title": "CCQ Hong Kong 2026 @ League Castle (Mong Kok Shop)",
    "url": "https://inkdecks.com/lorcana-tournaments/ccq-hong-kong-2026-tournament-decks-364493",
    "author": "inkdecks",
@@ -14,7 +44,7 @@
    "priority": false
   },
   {
-   "id": "inkdecks-2",
+   "id": "inkdecks-5",
    "source": "inkdecks",
    "title": "Win-a-Box @ The Card Coop",
    "url": "https://inkdecks.com/lorcana-tournaments/win-a-box-tournament-decks-364498",
@@ -24,7 +54,7 @@
    "priority": false
   },
   {
-   "id": "inkdecks-3",
+   "id": "inkdecks-6",
    "source": "inkdecks",
    "title": "OMG World Championship Celebration: Infinity @ Oh My Game",
    "url": "https://inkdecks.com/lorcana-tournaments/omg-world-championship-celebration-infinity-tournament-decks-364496",
@@ -34,7 +64,7 @@
    "priority": false
   },
   {
-   "id": "inkdecks-4",
+   "id": "inkdecks-7",
    "source": "inkdecks",
    "title": "Collectors Lounge Dual Case Tournament @ Lorcana.Duelist/Collectors Lounge",
    "url": "https://inkdecks.com/lorcana-tournaments/collectors-lounge-dual-case-tournament-tournament-decks-364495",
@@ -44,7 +74,7 @@
    "priority": false
   },
   {
-   "id": "inkdecks-5",
+   "id": "inkdecks-8",
    "source": "inkdecks",
    "title": "Road To Lorcana 7 - Saison 14 @ Disney Lorcana TCG France",
    "url": "https://inkdecks.com/lorcana-tournaments/road-to-lorcana-7-saison-14-tournament-decks-364490",
@@ -54,7 +84,7 @@
    "priority": false
   },
   {
-   "id": "inkdecks-6",
+   "id": "inkdecks-9",
    "source": "inkdecks",
    "title": "Hyperia City $1k Tournament @ Mox Seattle",
    "url": "https://inkdecks.com/lorcana-tournaments/hyperia-city-1k-tournament-tournament-decks-364489",
@@ -64,7 +94,7 @@
    "priority": false
   },
   {
-   "id": "inkdecks-7",
+   "id": "inkdecks-10",
    "source": "inkdecks",
    "title": "Lorcana Portugal Open - Final Stage @ Divercentro",
    "url": "https://inkdecks.com/lorcana-tournaments/lorcana-portugal-open-final-stage-tournament-decks-364487",
@@ -74,57 +104,465 @@
    "priority": false
   },
   {
-   "id": "inkdecks-8",
+   "id": "inkdecks-11",
    "source": "inkdecks",
    "title": "Disney Lorcana World Championship Super Sealed Decklists @ Fanfinity",
    "url": "https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-super-sealed-decklists-tournament-decks-364484",
    "author": "inkdecks",
    "published": "2026-12-04T00:00:00Z",
-   "text": "Event on December 4, 2026 in US, 38 players. Winner: Alessandro C with a deck titled “Alessandro C's Deck”.",
+   "text": "Event on December 4, 2026 in US, 38 players. Winner: RHS_Jacob Frank with a deck titled “Jacob F's Deck”.",
    "priority": false
   },
   {
-   "id": "inkdecks-9",
+   "id": "inkdecks-12",
    "source": "inkdecks",
    "title": "Disney Lorcana World Championship Core Decklists @ Fanfinity",
    "url": "https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-core-decklists-tournament-decks-364486",
    "author": "inkdecks",
    "published": "2026-12-04T00:00:00Z",
-   "text": "Event on December 4, 2026 in US, 38 players. Winner: TT_Cav0 with a deck titled “Ruby Emerald”.",
+   "text": "Event on December 4, 2026 in US, 38 players. Winner: RHS_Jacob Frank with a deck titled “Send me”.",
    "priority": false
   },
   {
-   "id": "inkdecks-10",
+   "id": "inkdecks-13",
    "source": "inkdecks",
    "title": "Disney Lorcana World Championship Infinity Decklists @ Fanfinity",
    "url": "https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-infinity-decklists-tournament-decks-364485",
    "author": "inkdecks",
    "published": "2026-12-04T00:00:00Z",
-   "text": "Event on December 4, 2026 in US, 38 players. Winner: TT_Cav0 with a deck titled “Ruby Emerald”.",
+   "text": "Event on December 4, 2026 in US, 38 players. Winner: RHS_Jacob Frank with a deck titled “Raven’s crime”.",
+   "priority": false
+  },
+  {
+   "id": "youtube-1",
+   "source": "youtube",
+   "title": "25 Days of Villainy - Day 7! #disneylorcana #adventcalendar #packopening",
+   "url": "https://www.youtube.com/shorts/u3wscGcqqrI",
+   "author": "Rules of Villainy Podcast",
+   "published": "2026-12-07T22:53:46Z",
+   "text": "",
+   "priority": true
+  },
+  {
+   "id": "youtube-2",
+   "source": "youtube",
+   "title": "Deck Test Tuesday - Hyperia City [Week 8] - THE POST-WORLDS META BEGINS!",
+   "url": "https://www.youtube.com/watch?v=2r24miOwUtg",
+   "author": "Rules of Villainy Podcast",
+   "published": "2026-12-07T16:43:13Z",
+   "text": "NEW DECK TEST TUESDAY INTERACTIVE WEBSITE LIVE NOW! \nddt.villainy.ink \n\n🤝 Support Us!\nROV TCGPlayer Affiliate Link: https://partner.tcgplayer.com/rov\nRavensburger Affiliate Link: https://ravensburger.pxf.io/rov\nSave 10% on DinoSkin Sleeves with code ROV: https://dinoskin.games/\n\n🔥 Follow Us!\nhttps://discord.gg/8J62vFcNH9\nhttps://www.facebook.com/rulesofvillainy/\nhttp://twitter.com/rulesofvillainy\nhttps://www.instagram.com/rulesofvillainy/\nhttps://bsky.app/profile/rulesofvillainy.bsky.social\nhttps://www.tiktok.com/@rulesofvillainy\n\nFollow Kirsten!\nhttps://twitter.com/rovkirsten\nhttps://www.instagram.com/rov_kirsten/\n🦋 https://bsky.app/profile/rovkirsten.bsky.social\nhttps://www.tiktok.com/@rovkirsten\n\nMusic:\nBehind Closed Doors by Otis McDonald\nBirdBrainz by Otis McDonald\nJetsons by Cxdy\nCrimson Fly by Huma-Huma \nParasail by Silent Partner  \n\n#lorcana #disneylorcana #disney #tcg #hyperiacity  #lorcanatcg \n\nThe Rules of Villainy Podcast uses trademarks and/or copyrights associated with Di",
+   "priority": true
+  },
+  {
+   "id": "youtube-3",
+   "source": "youtube",
+   "title": "25 Days of Villainy - Day 6 with The Mayor himself! #disneylorcana #adventcalendar #packopening",
+   "url": "https://www.youtube.com/shorts/T1gHjI2lo6I",
+   "author": "Rules of Villainy Podcast",
+   "published": "2026-12-07T00:40:31Z",
+   "text": "",
+   "priority": true
+  },
+  {
+   "id": "youtube-4",
+   "source": "youtube",
+   "title": "25 Days of Villainy - Day 5!#disneylorcana #adventcalendar #packopening",
+   "url": "https://www.youtube.com/shorts/wqZBSRiEc8k",
+   "author": "Rules of Villainy Podcast",
+   "published": "2026-12-05T22:14:09Z",
+   "text": "",
+   "priority": true
+  },
+  {
+   "id": "youtube-5",
+   "source": "youtube",
+   "title": "125th Rule of Villainy - Amber Ruby is the Color of Our Energy",
+   "url": "https://www.youtube.com/watch?v=QoFrKnMEcjk",
+   "author": "Rules of Villainy Podcast",
+   "published": "2026-12-04T23:19:14Z",
+   "text": "While Vince is out living his best life on a Disney Cruise (and we’re not at all jealous of), Andy and The Mayor bring on Cap’n Jimmy to give our predictions for Worlds. We also discuss the current top performing decks this week, including a fascinating Amber Ruby deck from long-time listener CrashTheWolf!\n\nEnjoy\n\n📌 Show Links \nWatch Worlds: https://www.twitch.tv/disneylorcana\nFollow Worlds: https://clesiemo3.com/static-lorcana//tools/worlds-hub.html\nArt by Clio Schaffner: https://www.instagram.com/cliodraws/ | https://www.cliodraws.ch/\nArt by Aristeidis Zentelis: https://www.instagram.com/arismakesart/ | https://www.artstation.com/ariszentelis\nICL: https://www.youtube.com/@IllumineerChampionsLeague | https://www.twitch.tv/vvonderland\nDisney Lorcana Official: https://www.disneylorcana.com/en-US/\n\n🤝 Support Us!\nTCGPlayer Affiliate Link: https://partner.tcgplayer.com/rov\nRavensburger Affiliate Link: https://ravensburger.pxf.io/rov\nSave 10% on DinoSkin Sleeves w/ Code ROV: https://dinoski",
+   "priority": true
+  },
+  {
+   "id": "youtube-6",
+   "source": "youtube",
+   "title": "25 Days of Villainy - Day 4!#disneylorcana #adventcalendar #packopening",
+   "url": "https://www.youtube.com/shorts/s3YpdgQGClA",
+   "author": "Rules of Villainy Podcast",
+   "published": "2026-12-04T21:14:21Z",
+   "text": "",
+   "priority": true
+  },
+  {
+   "id": "youtube-7",
+   "source": "youtube",
+   "title": "25 Days of Villainy - Day 3! #disneylorcana #adventcalendar #packopening",
+   "url": "https://www.youtube.com/shorts/JP4A0YuuE8Q",
+   "author": "Rules of Villainy Podcast",
+   "published": "2026-12-03T20:11:47Z",
+   "text": "",
+   "priority": true
+  },
+  {
+   "id": "youtube-8",
+   "source": "youtube",
+   "title": "25 Days of Villainy - Day 2! #disneylorcana #packopening #adventcalendar",
+   "url": "https://www.youtube.com/shorts/TW1JN8_T3mc",
+   "author": "Rules of Villainy Podcast",
+   "published": "2026-12-02T19:56:51Z",
+   "text": "",
+   "priority": true
+  },
+  {
+   "id": "youtube-9",
+   "source": "youtube",
+   "title": "Deck Test Tuesday - Hyperia City [Week 7] - DLC Tampa only TWO WEEKS AWAY?!",
+   "url": "https://www.youtube.com/watch?v=n2fSyuXIERQ",
+   "author": "Rules of Villainy Podcast",
+   "published": "2026-12-02T16:17:11Z",
+   "text": "NEW DECK TEST TUESDAY INTERACTIVE WEBSITE LIVE NOW! \nddt.villainy.ink \n\n🤝 Support Us!\nROV TCGPlayer Affiliate Link: https://partner.tcgplayer.com/rov\nRavensburger Affiliate Link: https://ravensburger.pxf.io/rov\nSave 10% on DinoSkin Sleeves with code ROV: https://dinoskin.games/\n\n🔥 Follow Us!\nhttps://discord.gg/8J62vFcNH9\nhttps://www.facebook.com/rulesofvillainy/\nhttp://twitter.com/rulesofvillainy\nhttps://www.instagram.com/rulesofvillainy/\nhttps://bsky.app/profile/rulesofvillainy.bsky.social\nhttps://www.tiktok.com/@rulesofvillainy\n\nFollow Kirsten!\nhttps://twitter.com/rovkirsten\nhttps://www.instagram.com/rov_kirsten/\n🦋 https://bsky.app/profile/rovkirsten.bsky.social\nhttps://www.tiktok.com/@rovkirsten\n\nMusic:\nBehind Closed Doors by Otis McDonald\nBirdBrainz by Otis McDonald\nJetsons by Cxdy\nCrimson Fly by Huma-Huma \nParasail by Silent Partner  \n\n#lorcana #disneylorcana #disney #tcg #hyperiacity  #lorcanatcg \n\nThe Rules of Villainy Podcast uses trademarks and/or copyrights associated with Di",
+   "priority": true
+  },
+  {
+   "id": "youtube-10",
+   "source": "youtube",
+   "title": "25 Days of Villainy has begun! DAY 1! #disneylorcana #packopening #adventcalendar",
+   "url": "https://www.youtube.com/shorts/1hMDm1k2nDM",
+   "author": "Rules of Villainy Podcast",
+   "published": "2026-12-01T16:51:26Z",
+   "text": "",
+   "priority": true
+  },
+  {
+   "id": "youtube-11",
+   "source": "youtube",
+   "title": "When do you play Retro in Green Purple?",
+   "url": "https://www.youtube.com/shorts/1zcmjgMXXLQ",
+   "author": "Manifest TCG",
+   "published": "2026-12-05T19:16:53Z",
+   "text": "On this episode of Magical Maneuvers were joined by Morgan Mo Shamblin! Mo breaks down Emerald Amethyst Retro Device and how it was able to help three players secure a Golden Hades at DLC London! Join us as we discuss how to pilot one of the most fun decks in the Hyperia City Metagame!\n\nDecklist :\nhttps://dreamborn.ink/decks/uhcNZXYoXhVyOQmdHV9T\n\nFollow Mo!\nX : @ThatMoKid\nYoutube : https://www.youtube.com/@UCsCMNbY5siSz3DvehVXud6Q \nMetafy : https://metafy.gg/@thatmokid\n\nPurple Steel Gargoyles Metafy Guide\nhttps://metafy.gg/guides/view/set-14-amethyst-steel-gargoyles-guide-6oQfCzc81u1\n\nSocial Links:\nhttps://x.com/tcgmanifest\n\n#disneylorcana #lorcana #set14 #HyperiaCity #lorcanatcg",
+   "priority": true
+  },
+  {
+   "id": "youtube-12",
+   "source": "youtube",
+   "title": "Buzz Light Year is a High Impact card for Green Purple Retro in Disney Lorcana!",
+   "url": "https://www.youtube.com/shorts/2tWa4tg5Z6g",
+   "author": "Manifest TCG",
+   "published": "2026-12-02T20:03:56Z",
+   "text": "On this episode of Magical Maneuvers were joined by Morgan Mo Shamblin! Mo breaks down Emerald Amethyst Retro Device and how it was able to help three players secure a Golden Hades at DLC London! Join us as we discuss how to pilot one of the most fun decks in the Hyperia City Metagame!\n\nDecklist :\nhttps://dreamborn.ink/decks/uhcNZXYoXhVyOQmdHV9T\n\nFollow Mo!\nX : @ThatMoKid\nYoutube : https://www.youtube.com/@UCsCMNbY5siSz3DvehVXud6Q \nMetafy : https://metafy.gg/@thatmokid\n\nPurple Steel Gargoyles Metafy Guide\nhttps://metafy.gg/guides/view/set-14-amethyst-steel-gargoyles-guide-6oQfCzc81u1\n\nSocial Links:\nhttps://x.com/tcgmanifest\n\n#disneylorcana #lorcana #set14 #HyperiaCity #lorcanatcg",
+   "priority": true
+  },
+  {
+   "id": "youtube-13",
+   "source": "youtube",
+   "title": "Magical Maneuvers | Set 14 Green Purple Retro Device Deck Tech | Morgan Mo Shamblin | Disney Lorcana",
+   "url": "https://www.youtube.com/watch?v=IzrlrUSawwY",
+   "author": "Manifest TCG",
+   "published": "2026-12-02T20:00:36Z",
+   "text": "On this episode of Magical Maneuvers were joined by Morgan Mo Shamblin! Mo breaks down Emerald Amethyst Retro Device and how it was able to help three players secure a Golden Hades at DLC London! Join us as we discuss how to pilot one of the most fun decks in the Hyperia City Metagame!\n\nDecklist :\nhttps://dreamborn.ink/decks/uhcNZXYoXhVyOQmdHV9T\n\nFollow Mo!\nX : @ThatMoKid\nYoutube : https://www.youtube.com/@UCsCMNbY5siSz3DvehVXud6Q \nMetafy : https://metafy.gg/@thatmokid\n\nPurple Steel Gargoyles Metafy Guide\nhttps://metafy.gg/guides/view/set-14-amethyst-steel-gargoyles-guide-6oQfCzc81u1\n\nSocial Links:\nhttps://x.com/tcgmanifest\n\n#disneylorcana #lorcana #set14 #HyperiaCity #lorcanatcg",
+   "priority": true
+  },
+  {
+   "id": "youtube-14",
+   "source": "youtube",
+   "title": "🔴 LIVE | Disney Lorcana Hyperia City | Double Case Tournament @ Collectors Lounge x Lorcana Duelist",
+   "url": "https://www.youtube.com/watch?v=4sC_oD2XJyU",
+   "author": "The Lorcana Cookout",
+   "published": "2026-12-06T04:21:41Z",
+   "text": "Made with Restream. Livestream on 30+ platforms at once via https://restream.io\n\n🔥 Disney Lorcana Double Case Tournament | Collectors Lounge\n\nWelcome back, Illumineers! The Lorcana Cookout is live from Collectors Lounge in Cypress, California, bringing you another exciting Double Case Tournament presented by @lorcana.duelist!\n\nJoin us as some of SoCal's best Illumineers quest it out for two cases of Disney Lorcana. Tune in for some amazing gameplay, live commentary, and see who will come out on top!\n\nBig shoutout to Collectors Lounge and Lorcana Duelist for bringing the community together and giving us the opportunity to showcase these amazing players.\n\n📍 Event Host\nCollectors Lounge\nhttps://www.instagram.com/collectors.lounge/\n\n🏆 Presented By\nLorcana Duelist\nhttps://www.instagram.com/lorcana.duelist/\n\n🔥 Support The Lorcana Cookout\n\nIf you're enjoying the stream, make sure to like, subscribe, and share the stream with your fellow Illumineers!\n\n🎧 Music During Intermissions\n\nDJ set by Th",
+   "priority": true
+  },
+  {
+   "id": "youtube-15",
+   "source": "youtube",
+   "title": "Lorcana World Championship FINALS! World's Quarterfinalist Costream",
+   "url": "https://www.youtube.com/watch?v=loFAEJ9816k",
+   "author": "ThatMoKid",
+   "published": "2026-12-07T02:10:57Z",
+   "text": "It's the World Finals!!!! Let's break it down together. For everyone who joined us on this journey, thank you guys so much. I hope you enjoyed.\n\nJoin us tomorrow! Watch live at https://www.twitch.tv/thatmokidplays\n\nCheck out me talking about GP Retro:\nhttps://www.youtube.com/watch?v=IzrlrUSawwY\n\nMy Twitch channel:\nhttps://www.twitch.tv/thatmokidplays\n\nCome check out my Metafy!\nhttps://metafy.gg/@thatmokid\n\nMy Discord Community!!!\nhttps://discord.gg/dUaKUtecd\n\nI announce things on Twitter!\nhttps://x.com/ThatMoKid\n\n\nThis video uses trademarks and/or copyrights associated with Disney Lorcana TCG, used under Ravensburger’s Community Code Policy (https://cdn.ravensburger.com/lorcana/community-code-en). We are expressly prohibited from charging you to use or access this content. [This website, artwork, etc.] is not published, endorsed, or specifically approved by Disney or Ravensburger. For more information about Disney Lorcana TCG, visit https://www.disneylorcana.com/en-US/.”",
+   "priority": true
+  },
+  {
+   "id": "youtube-16",
+   "source": "youtube",
+   "title": "Lorcana World Championship! Day Two Co-stream with World's Quarterfinalist.",
+   "url": "https://www.youtube.com/watch?v=ur8NCUYauzU",
+   "author": "ThatMoKid",
+   "published": "2026-12-06T11:37:08Z",
+   "text": "Join Cody and myself on a journey through 11 hours of the best Lorcana you can watch. Day two is Infinity and top 8 and top 4! Finals tomorrow!\n\nJoin us tomorrow! Watch live at https://www.twitch.tv/thatmokidplays\n\nCheck out me talking about GP Retro:\nhttps://www.youtube.com/watch?v=IzrlrUSawwY\n\nMy Twitch channel:\nhttps://www.twitch.tv/thatmokidplays\n\nCome check out my Metafy!\nhttps://metafy.gg/@thatmokid\n\nMy Discord Community!!!\nhttps://discord.gg/dUaKUtecd\n\nI announce things on Twitter!\nhttps://x.com/ThatMoKid\n\n\nThis video uses trademarks and/or copyrights associated with Disney Lorcana TCG, used under Ravensburger’s Community Code Policy (https://cdn.ravensburger.com/lorcana/community-code-en). We are expressly prohibited from charging you to use or access this content. [This website, artwork, etc.] is not published, endorsed, or specifically approved by Disney or Ravensburger. For more information about Disney Lorcana TCG, visit https://www.disneylorcana.com/en-US/.”",
+   "priority": true
+  },
+  {
+   "id": "youtube-17",
+   "source": "youtube",
+   "title": "Lorcana World Championship! Day One Co-stream with World's Quarterfinalist.",
+   "url": "https://www.youtube.com/watch?v=gmLRGuSf-d8",
+   "author": "ThatMoKid",
+   "published": "2026-12-05T11:41:42Z",
+   "text": "Join Cody and myself on a journey through 10 hours of the best Lorcana you can watch. Day one is 3 matches of sealed and 4 matches of core constructed. \n\nJoin us tomorrow! Watch live at https://www.twitch.tv/thatmokidplays\n\nCheck out me talking about GP Retro:\nhttps://www.youtube.com/watch?v=IzrlrUSawwY\n\nMy Twitch channel:\nhttps://www.twitch.tv/thatmokidplays\n\nCome check out my Metafy!\nhttps://metafy.gg/@thatmokid\n\nMy Discord Community!!!\nhttps://discord.gg/dUaKUtecd\n\nI announce things on Twitter!\nhttps://x.com/ThatMoKid\n\n00:00 Start \n2:50 Round One Sealed: S4iler vs Alphos\n1:24:21 Round Two Sealed: Ed vs Moluk\n2:46:20 Round Three Sealed: Frank vs PandemoniumHearts\n4:55:00 Round Four Core: Hao vs Michele\n6:10:00 Round Five Core: Sky vs Vvonderland\n7:23:40 Round Six Core: Zan vs Frank \n8:33:40 Round Seven Core: Cavo vs Molestar\n\n\n\nThis video uses trademarks and/or copyrights associated with Disney Lorcana TCG, used under Ravensburger’s Community Code Policy (https://cdn.ravensburger.com",
+   "priority": true
+  },
+  {
+   "id": "youtube-18",
+   "source": "youtube",
+   "title": "What Will Win Worlds? World's Quarterfinalist Breaks It Down.",
+   "url": "https://www.youtube.com/watch?v=MoL07DV6T4A",
+   "author": "ThatMoKid",
+   "published": "2026-12-03T14:03:57Z",
+   "text": "Let's Talk About Worlds! Talking about the format, expected decks and strategies. Really excited to break this down for y'all as I think my insight from playing last year gives me a great outlook on the event.\n\nCheck out me talking about GP Retro:\nhttps://www.youtube.com/watch?v=IzrlrUSawwY\n\nMy Twitch channel:\nhttps://www.twitch.tv/thatmokidplays\n\nCome check out my Metafy!\nhttps://metafy.gg/@thatmokid\n\nMy Discord Community!!!\nhttps://discord.gg/dUaKUtecd\n\nI announce things on Twitter!\nhttps://x.com/ThatMoKid\n\nThis video uses trademarks and/or copyrights associated with Disney Lorcana TCG, used under Ravensburger’s Community Code Policy (https://cdn.ravensburger.com/lorcana/community-code-en). We are expressly prohibited from charging you to use or access this content. [This website, artwork, etc.] is not published, endorsed, or specifically approved by Disney or Ravensburger. For more information about Disney Lorcana TCG, visit https://www.disneylorcana.com/en-US/.”",
+   "priority": true
+  },
+  {
+   "id": "youtube-19",
+   "source": "youtube",
+   "title": "The Austrian All-Star! | Jacob Frank | Lorcana Player Interview",
+   "url": "https://www.youtube.com/watch?v=xCledJy7AMc",
+   "author": "Lorcana Villain",
+   "published": "2026-11-30T01:00:06Z",
+   "text": "Welcome to Lorcana Villain! A channel dedicated to the Disney Lorcana TCG!\n\nToday I am chatting with Jacob, who will be attending the world championship this december, an invite he earned by winning DLC Singapore He also recently made top 32 at DLC Bangkok and London!\n\nJacob:\nhttps://x.com/RHS_JacobFrank\n\n-----------------------------------\nFollow me on X!\nhttps://twitter.com/LorcanaVillain\n\nPick up a Villain Club Playmat on Matified!\nhttps://matified.com/product/villain-club-playmat/\n\nDragon Shield Affiliate:\nhttps://dragonshield.com/?ref=lorcanavillain\nCode - \"villain5\" for 5% off!\n---------------------------------\n\n00:00 - Intro\n01:08 - Meet Jacob\n16:28 - Amber Emerald Songs\n26:00 - Lorcana Opinions\n40:14 - Glimmer Island\n43:13 - Outro\n\n-----------------------\n\nIntro:\nMusic:   Lavender Tower Remix - Glitch City\nMusic Link:   https://www.youtube.com/watch?v=exwguP4LdB0\n\n-------------------------\n\nCheck out my other Lorcana content!\n\n- Life & Lorcana With Jeremy Bertarioni\nhttps://you",
+   "priority": true
+  },
+  {
+   "id": "youtube-20",
+   "source": "youtube",
+   "title": "Super Sealed Deep Dive Disney Lorcana TCG Worlds Be Prepared",
+   "url": "https://www.youtube.com/watch?v=CdgTZFLYiPk",
+   "author": "The Lore College",
+   "published": "2026-12-01T16:00:11Z",
+   "text": "Use Promo Code MRBURNS at Checkout on Dinoskin.games to Save 10% off.\n\nContact Rubin for your post production needs on Instagram @THG_Reckless_Ruby\n\nThe Lore College uses trademarks and/or copyrights associated with Disney Lorcana TCG, used under Ravensburger’s Community Code Policy (https://cdn.ravensburger.com/lorcana/community-code-en). We are expressly prohibited from charging you to use or access this content. [This website, artwork, etc.] is not published, endorsed, or specifically approved by Disney or Ravensburger. For more information about Disney Lorcana TCG, visit https://www.disneylorcana.com/en-US/.",
+   "priority": false
+  },
+  {
+   "id": "youtube-21",
+   "source": "youtube",
+   "title": "I CANNOT get over this dress 😍🩷💙💜 This is my final look for the Grand Finals at the Disney",
+   "url": "https://www.youtube.com/shorts/8fpRzwvDieQ",
+   "author": "Rebekah Quests",
+   "published": "2026-12-06T20:59:55Z",
+   "text": "I CANNOT get over this dress 😍🩷💙💜\n\nThis is my final look for the Grand Finals at the Disney Lorcana World Championship and I feel like a literal Disney Princess 👸\n\nTune in to watch the Final showdown today at twitch.tv/disneylorcana",
+   "priority": false
+  },
+  {
+   "id": "youtube-22",
+   "source": "youtube",
+   "title": "shout out to Team maelstrom.lorcana for immediately saying yes without knowing what they were",
+   "url": "https://www.youtube.com/shorts/rOaV3zmv2gk",
+   "author": "Rebekah Quests",
+   "published": "2026-12-06T03:57:05Z",
+   "text": "shout out to Team maelstrom.lorcana for immediately saying yes without knowing what they were getting into 😂😂\n\nI’m glad kurt_spice doesn’t need crutches again 😅😅",
+   "priority": false
+  },
+  {
+   "id": "youtube-23",
+   "source": "youtube",
+   "title": "I’m in love with this dress 💖 ready for Day 2 of the Disney Lorcana World Championship!",
+   "url": "https://www.youtube.com/shorts/6l5BZukuH2M",
+   "author": "Rebekah Quests",
+   "published": "2026-12-05T18:57:37Z",
+   "text": "I’m in love with this dress 💖 ready for Day 2 of the Disney Lorcana World Championship!",
+   "priority": false
+  },
+  {
+   "id": "youtube-24",
+   "source": "youtube",
+   "title": "that island sun is HOT but worth it for this fabulous video in this fabulous location for a fabulous",
+   "url": "https://www.youtube.com/shorts/ytp2atJ-2Q0",
+   "author": "Rebekah Quests",
+   "published": "2026-12-03T23:54:09Z",
+   "text": "that island sun is HOT but worth it for this fabulous video in this fabulous location for a fabulous event!",
+   "priority": false
+  },
+  {
+   "id": "youtube-25",
+   "source": "youtube",
+   "title": "coulda sworn that thing was HUGE 🐟",
+   "url": "https://www.youtube.com/shorts/I5eIUYelqOw",
+   "author": "Rebekah Quests",
+   "published": "2026-12-03T18:54:49Z",
+   "text": "coulda sworn that thing was HUGE 🐟",
+   "priority": false
+  },
+  {
+   "id": "youtube-26",
+   "source": "youtube",
+   "title": "ATTENTION ILLUMINEERS! IT’S HAPPENING!!!! Disney Lorcana merch is available l for guests staying",
+   "url": "https://www.youtube.com/shorts/_Af2CBQ1XuE",
+   "author": "Rebekah Quests",
+   "published": "2026-12-02T08:51:14Z",
+   "text": "ATTENTION ILLUMINEERS! \n\nIT’S HAPPENING!!!! Disney Lorcana merch is available l for guests staying at Aulani now during the Collection Quest event!\n\nyes it’s exclusive to resort guests, but this is amazing and surely a sign of things to come???\n\n(I wish I knew more but I don’t and I’m hoping like you all that we get more things like this in the future!!) \n\nTamatoa - So Shiny promo card is beautiful 💙 and the shirt and hat are amazing of course.\n\nif you are headed to Aulani soon, be sure to pick yours up!!",
+   "priority": false
+  },
+  {
+   "id": "youtube-27",
+   "source": "youtube",
+   "title": "this is so interesting to see the changes over time 👀👀 the Disney Lorcana meta changes as fast as",
+   "url": "https://www.youtube.com/shorts/D9MPiFg9uEw",
+   "author": "Rebekah Quests",
+   "published": "2026-12-01T20:56:04Z",
+   "text": "this is so interesting to see the changes over time 👀👀\n\nthe Disney Lorcana meta changes as fast as the turns on the Matterhorn *whiplash!*",
+   "priority": false
+  },
+  {
+   "id": "youtube-28",
+   "source": "youtube",
+   "title": "more artist signed cards for my Disney Lorcana collection! I got to seee javisalas777 memydraws and",
+   "url": "https://www.youtube.com/shorts/9Fohfi0sOfw",
+   "author": "Rebekah Quests",
+   "published": "2026-11-30T23:57:21Z",
+   "text": "more artist signed cards for my Disney Lorcana collection!\n\nI got to seee javisalas777 memydraws and spookydraws_art at Disney Lorcana Challenge London and I’m so happy I got a few cards signed by each of them 😍",
+   "priority": false
+  },
+  {
+   "id": "youtube-29",
+   "source": "youtube",
+   "title": "I’ll be there opening weekend! Who will I see at the EPCOT International Festival of the Arts for",
+   "url": "https://www.youtube.com/shorts/5g-w2PzFukI",
+   "author": "Rebekah Quests",
+   "published": "2026-11-30T23:56:54Z",
+   "text": "I’ll be there opening weekend! Who will I see at the EPCOT International Festival of the Arts for all the amazing Disney Lorcana activities???? I’m SO excited!!",
+   "priority": false
+  },
+  {
+   "id": "youtube-30",
+   "source": "youtube",
+   "title": "Best Lorcana Decks From WORLD CHAMPS!!  - Meta Watch Monday / Disney Lorcana",
+   "url": "https://www.youtube.com/watch?v=ugxbfYzt8tQ",
+   "author": "Lorcana Goons",
+   "published": "2026-12-07T22:23:41Z",
+   "text": "GOONScord: https://discord.gg/Y6ye3JcJtV\nPatreon: https://www.patreon.com/LorcanaGoons902\nMerch: https://lorcana-goons-shop.fourthwall.com/\nTwitter: https://twitter.com/LorcanaGoons\nFacebook: https://www.facebook.com/profile.php?...\nInstagram: https://www.instagram.com/lorcanagoons/\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCqVv7rq9PGTJC5GbEbtgodA/join\n\nBuy Sleeves Here and use Code Goons10 to save Money:\npristineprotectiontcg.com/\n \nDecks: \nhttps://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-core-decklists-tournament-decks-364486\nhttps://inkdecks.com/lorcana-tournaments\nhttps://inkdecks.com/lorcana-tournaments/ccq-shanghai-2026-china-championship-qualifier-tournament-decks-364556\n\n\n00:00 Intro\n\n\nFollow Lorcana goons on all platforms\n@LorcanaGoons #lorcana #lorcanatcg #disney #disneylorcana #lorcanacards\n\n\nPer Ravensburger request: \n\n\n[This video] uses trademarks and/or copyrights associated with Disney Lorcana TCG, used under Rav",
+   "priority": false
+  },
+  {
+   "id": "youtube-31",
+   "source": "youtube",
+   "title": "World Championship Weekend!  (Lorcana MARKET WATCH & NEWS) - Ep. 259 12/4",
+   "url": "https://www.youtube.com/watch?v=MuilLxaYNj0",
+   "author": "Lorcana Goons",
+   "published": "2026-12-04T19:42:09Z",
+   "text": "GOONScord: https://discord.gg/Y6ye3JcJtV\nPatreon: https://www.patreon.com/LorcanaGoons902\nMerch: https://lorcana-goons-shop.fourthwall.com/\nTwitter: https://twitter.com/LorcanaGoons\nFacebook: https://www.facebook.com/profile.php?...\nInstagram: https://www.instagram.com/lorcanagoons/\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCqVv7rq9PGTJC5GbEbtgodA/join\n\n\n\nhttps://www.frankandsonshow.net/\nhttps://www.ninjaxchange.net/\n\n\n00:00 Intro Market watch\n\n\nBuy Sleeves Here and use Code Goons10 to save Money\nhttps://pristineprotectiontcg.com/\n\nBuy Merch: https://lorcana-goons-shop.fourthwall.com/\nhttps://goons-store.myspreadshop.com/\n\nzachs IG: @stonebrandcards \nNOT financial advice, I just love card games \nDo Your Own Research\n\nThanks for watching Lorcana Goons, we hope this Market Watch video gives you some needed information about the current prices of Lorcana products and singles!\n\nFollow Lorcana goons on all platforms\n@LorcanaGoons #lorcana #lorcanatcg #disney",
+   "priority": false
+  },
+  {
+   "id": "youtube-32",
+   "source": "youtube",
+   "title": "Is Emerald Amber The Best Color Combo? - Meta Watch Monday / Disney Lorcana",
+   "url": "https://www.youtube.com/watch?v=tEOhW_pBiAw",
+   "author": "Lorcana Goons",
+   "published": "2026-11-30T23:00:20Z",
+   "text": "GOONScord: https://discord.gg/Y6ye3JcJtV\nPatreon: https://www.patreon.com/LorcanaGoons902\nMerch: https://lorcana-goons-shop.fourthwall.com/\nTwitter: https://twitter.com/LorcanaGoons\nFacebook: https://www.facebook.com/profile.php?...\nInstagram: https://www.instagram.com/lorcanagoons/\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCqVv7rq9PGTJC5GbEbtgodA/join\n\nBuy Sleeves Here and use Code Goons10 to save Money:\npristineprotectiontcg.com/\n \nDecks: \n\nhttps://inkdecks.com/lorcana-tournaments\nhttps://inkdecks.com/lorcana-tournaments/dlc-london-main-event-1-final-standings-tournament-decks-364419\n\n\n00:00 Intro\n\n\nFollow Lorcana goons on all platforms\n@LorcanaGoons #lorcana #lorcanatcg #disney #disneylorcana #lorcanacards\n\n\nPer Ravensburger request: \n\n\n[This video] uses trademarks and/or copyrights associated with Disney Lorcana TCG, used under Ravensburger’s Community Code Policy (https://cdn.ravensburger.com/lorcana/.... We are expressly prohibited from charging y",
+   "priority": false
+  },
+  {
+   "id": "youtube-33",
+   "source": "youtube",
+   "title": "Breaking Barriers! And Worlds Player Profiles! | Let's Talk Lorcana #161",
+   "url": "https://www.youtube.com/watch?v=n8G3U4xyilA",
+   "author": "The Illumiteers",
+   "published": "2026-12-01T16:20:52Z",
+   "text": "Subscribe for more videos about the Disney Lorcana community, gameplay, and news! \n\nHit that 🔴 SUBSCRIBE button! www.youtube.com/@Illumiteers?sub_confirmation=1\n\nLinks: \n\nJoin our Discord! https://discord.gg/uXmmPBapK5\n\nFollow us here:\n► Follow Logan Here: https://www.instagram.com/xenulous/\n► Follow us on Twitter: https://twitter.com/illumiteers\n► Follow us on Instagram: https://www.instagram.com/theillumiteers\n\nEnd credits “Typewriter Song” used with permission of the creator: https://www.youtube.com/@UC03XyQmWmOLYmRZzxqOGdCw \n\nNote: This video uses trademarks and/or copyrights associated with Disney Lorcana TCG, used under Ravensburger’s Community Code Policy (https://cdn.ravensburger.com/lorcana/community-code-en). We are expressly prohibited from charging you to use or access this content. This video is not published, endorsed, or specifically approved by Disney or Ravensburger. For more information about Disney Lorcana TCG, visit https://www.disneylorcana.com/en-US/.",
+   "priority": false
+  },
+  {
+   "id": "inbox-1",
+   "source": "inbox",
+   "title": "Official Disney Lorcana post: Jacob Frank is the 2026 Disney Lorcana TCG World Champion (Aulani, Dec 4–6)",
+   "url": "https://www.instagram.com/p/Dgn7wPzmHl2/",
+   "author": "",
+   "published": "2026-12-06T00:00:00Z",
+   "text": "Official Disney Lorcana post: Jacob Frank is the 2026 Disney Lorcana TCG World Champion (Aulani, Dec 4–6)",
    "priority": false
   },
   {
    "id": "web-1",
    "source": "web",
-   "title": "Disney Lorcana Figment Foil Playmat Coming to 2027 EPCOT International Festival of the Arts - WDW News Today",
-   "url": "https://wdwnt.com/2026/12/disney-lorcana-figment-foil-playmat-coming-to-2027-epcot-international-festival-of-the-arts/",
+   "title": "Disney Lorcana World Championship 2026 — players & decklists",
+   "url": "https://lorcanahunter.com/en/worlds/2026",
    "author": "",
    "published": null,
-   "text": "A foil Disney Lorcana playmat with Figment on it will be sold only during the 2027 EPCOT International Festival of the Arts, and the price hasn't been announced yet.",
+   "text": "The second Worlds ran December 4–6 at Aulani in Hawaii with 38 invited players and 114 decklists across Super Sealed, Core Constructed and Infinity Constructed, though this page shows no champion or placings.",
    "priority": false
   },
   {
    "id": "web-2",
    "source": "web",
-   "title": "A Collector's Guide to Disney Lorcana",
-   "url": "https://collectacana.com/",
+   "title": "Disney Lorcana 2025-2026 Competitive Season",
+   "url": "https://lorcana.fandom.com/wiki/Disney_Lorcana_2025-2026_Competitive_Season",
    "author": "",
    "published": null,
-   "text": "A December 1 report on this collector site says new promo cards will be sold at Disney's Aulani Resort & Spa for the second World Championship (Dec 4–6), including Minnie Mouse, Alice and Belle cards whose art forms one picture when placed side by side.",
+   "text": "This fan wiki names Jacob Frank as the Worlds 2026 champion with a deck labeled Fabled-Hyperia City, but no official source confirms it yet, so treat the result as unverified.",
+   "priority": false
+  },
+  {
+   "id": "web-3",
+   "source": "web",
+   "title": "Disney Lorcana World Championship",
+   "url": "https://lorcana.gg/tournaments/disney-lorcana-world-championship",
+   "author": "",
+   "published": null,
+   "text": "A standings page dated December 4, 2026 puts Jacob Frank's Amber/Emerald deck in first, but the page's own metadata suggests it may be older data, so this doesn't confirm the result.",
+   "priority": false
+  },
+  {
+   "id": "web-4",
+   "source": "web",
+   "title": "Disney Lorcana World Championship Core Decklists @ Fanfinity Lorcana Top Decks",
+   "url": "https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-core-decklists-tournament-decks-364486",
+   "author": "",
+   "published": null,
+   "text": "Inkdecks has posted Core Constructed decklists for a World Championship, including a Ruby/Emerald list labeled \"World Champion deck\" by Clement Fusade, though it's unclear whether this is the 2026 event.",
+   "priority": false
+  },
+  {
+   "id": "web-5",
+   "source": "web",
+   "title": "Disney Lorcana World Championship Infinity Decklists @ Fanfinity Lorcana Top Decks",
+   "url": "https://inkdecks.com/lorcana-tournaments/disney-lorcana-world-championship-infinity-decklists-tournament-decks-364485",
+   "author": "",
+   "published": null,
+   "text": "The matching Infinity Constructed decklists are posted for anyone checking the eternal-format meta.",
+   "priority": false
+  },
+  {
+   "id": "web-6",
+   "source": "web",
+   "title": "Disney Lorcana Release & Event Calendar » Lorcana Player",
+   "url": "https://lorcanaplayer.com/lorcana-release-event-calendar/",
+   "author": "",
+   "published": null,
+   "text": "Stores can run Worlds celebration Infinity Constructed events from December 4–20, with a Minnie Mouse – Amethyst Champion promo for each player while supplies last, and The Great Hunny Rescue playmat and pins came out December 3.",
+   "priority": false
+  },
+  {
+   "id": "web-7",
+   "source": "web",
+   "title": "Disney Lorcana World Championships Coming To Aulani",
+   "url": "https://www.laughingplace.com/disney-entertainment/disney-lorcana-world-championships-aulani-2027/",
+   "author": "",
+   "published": null,
+   "text": "Aulani is running a Lorcana Collection Quest for resort guests from December 2026 through February 2027, with Worlds-linked promo cards available (I couldn't confirm when this article was published).",
+   "priority": false
+  },
+  {
+   "id": "web-8",
+   "source": "web",
+   "title": "Disney Lorcana Challenge 26/27 Season Tracker » Lorcana Player",
+   "url": "https://lorcanaplayer.com/disney-lorcana-challenge-26-27-tracker/",
+   "author": "",
+   "published": null,
+   "text": "With Worlds over, the 2026–27 season starts at DLC Tampa on December 18–20.",
+   "priority": false
+  },
+  {
+   "id": "web-9",
+   "source": "web",
+   "title": "Lorcana Meta Report: Core Constructed December 2026",
+   "url": "https://inkdecks.com/lorcana-metagame",
+   "author": "",
+   "published": null,
+   "text": "Inkdecks' December 2026 Core Constructed meta report gives a post-Worlds snapshot of the format.",
    "priority": false
   }
  ],
- "errors": [
-  "youtube: ReadError: [Errno 54] Connection reset by peer"
- ]
+ "errors": []
 }

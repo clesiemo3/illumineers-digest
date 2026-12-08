@@ -11,3 +11,6 @@ than the digest window are ignored, so there's no need to clear this file.
 ```
 
 <!-- Add entries below this line, newest at the bottom. -->
+
+## 2026-12-06
+- https://www.instagram.com/p/Dgn7wPzmHl2/ — Official Disney Lorcana post: Jacob Frank is the 2026 Disney Lorcana TCG World Champion (Aulani, Dec 4–6)

@@ -1,104 +1,146 @@
 {
- "headline": "Worlds week: TT_Cav0 tops both Fanfinity Worlds decklist events, Eddie Lui wins 126-player Hong Kong CCQ",
+ "headline": "Jacob Frank wins the 2026 World Championship at Aulani, and DLC Tampa opens the new season in two weeks",
  "tldr": [
   {
-   "text": "The second Disney Lorcana World Championship ran December 4–6. On inkdecks, TT_Cav0 is listed as the winner of both the Core and the Infinity decklist events at Fanfinity (38 players each), both times with a deck titled \"Ruby Emerald\".",
+   "text": "Jacob Frank is the 2026 Disney Lorcana TCG World Champion, according to an official Disney Lorcana post. The event ran December 4–6 at Aulani in Hawaii with 38 invited players.",
    "sources": [
-    "inkdecks-9",
-    "inkdecks-10",
-    "web-2"
+    "inbox-1",
+    "web-1"
    ]
   },
   {
-   "text": "Alessandro C won the World Championship Super Sealed event at Fanfinity (38 players).",
+   "text": "Worlds had three formats: Super Sealed, Core Constructed and Infinity Constructed. All 114 decklists are now on inkdecks, so we have a first post-Worlds look at the meta.",
    "sources": [
-    "inkdecks-8"
+    "web-1",
+    "inkdecks-11",
+    "inkdecks-12",
+    "inkdecks-13"
    ]
   },
   {
-   "text": "The biggest event of the week was CCQ Hong Kong at League Castle in Mong Kok on December 5, with 126 players. Eddie Lui won it with a deck titled \"Detective\".",
+   "text": "Three CCQs ran the same weekend. Jan S won Barcelona (170 players), Eddie Lui won Hong Kong (126) and Quest.E12rØR won Shanghai (78).",
    "sources": [
-    "inkdecks-1"
+    "inkdecks-1",
+    "inkdecks-4",
+    "inkdecks-3"
    ]
   },
   {
-   "text": "[uP.TA] Testas won the final stage of the Lorcana Portugal Open (31 players) on December 5.",
+   "text": "The 2026–27 season starts at DLC Tampa on December 18–20.",
    "sources": [
-    "inkdecks-7"
+    "web-8",
+    "youtube-9"
    ]
   }
  ],
  "meta": [
   {
-   "text": "We have no ink-pair podium data this week. TT_Cav0 titled their winning Worlds Core and Infinity list \"Ruby Emerald\", but that's only the deck's name, not confirmed ink data. Check the published decklists before assuming the colors.",
+   "text": "Our data doesn't confirm the inks of Frank's winning decks. One standings page lists his deck as Amber/Emerald, but its metadata suggests the data may be old. A fan wiki calls his deck Fabled-Hyperia City. Check the inkdecks Worlds lists before you copy anything.",
    "sources": [
-    "inkdecks-9",
-    "inkdecks-10"
+    "web-3",
+    "web-2",
+    "inkdecks-12"
    ]
   },
   {
-   "text": "Two winners at bigger events used titles that point to detective-themed lists: Eddie Lui's \"Detective\" at the 126-player Hong Kong CCQ and 24kHector's \"Detect.\" at the 38-player Collectors Lounge Dual Case Tournament. Neither listing gives the inks.",
+   "text": "Emerald/Amethyst Retro Device is still getting attention after three players took Golden Hades with it at DLC London. Morgan 'Mo' Shamblin explains how to pilot it, including why Buzz Lightyear is a high-impact card in the list and when to play Retro.",
    "sources": [
-    "inkdecks-1",
-    "inkdecks-4"
+    "youtube-13",
+    "youtube-12",
+    "youtube-11"
+   ]
+  },
+  {
+   "text": "Before Worlds, Emerald/Amber was the combo people were talking about. Lorcana Goons asked whether it's the best pair after DLC London, and Rules of Villainy looked at an unusual Amber/Ruby build from listener CrashTheWolf.",
+   "sources": [
+    "youtube-32",
+    "youtube-5"
+   ]
+  },
+  {
+   "text": "Inkdecks has published its December 2026 Core Constructed meta report as a post-Worlds snapshot. The Worlds Infinity lists are also up if you're getting ready for the store-level Infinity celebration events.",
+   "sources": [
+    "web-9",
+    "web-5"
    ]
   }
  ],
  "players": [
   {
-   "text": "TT_Cav0 is listed as the winner of both the Worlds Core and Infinity decklist events at Fanfinity (38 players each, December 4).",
+   "text": "Jacob Frank (RHS_JacobFrank) from Austria is World Champion. He earned his invite by winning DLC Singapore and had already made top 32 at DLC Bangkok and London. Lorcana Villain interviewed him the week before Worlds, including a segment on Amber/Emerald Songs.",
    "sources": [
-    "inkdecks-9",
-    "inkdecks-10"
+    "inbox-1",
+    "youtube-19"
    ]
   },
   {
-   "text": "Alessandro C won the Worlds Super Sealed event (38 players).",
-   "sources": [
-    "inkdecks-8"
-   ]
-  },
-  {
-   "text": "Eddie Lui won the 126-player CCQ Hong Kong on December 5.",
+   "text": "Jan S won CCQ Barcelona at Victory Road (170 players, Dec 5), the biggest event of the week, with a list titled 'Everyone has a plan until they get leviathaned in the face'.",
    "sources": [
     "inkdecks-1"
    ]
   },
   {
-   "text": "24kHector won the 38-player Collectors Lounge Dual Case Tournament in the US on December 5.",
+   "text": "Eddie Lui won CCQ Hong Kong (126 players, Dec 5), and Quest.E12rØR won CCQ Shanghai (78 players, Dec 6).",
    "sources": [
-    "inkdecks-4"
+    "inkdecks-4",
+    "inkdecks-3"
    ]
   },
   {
-   "text": "[uP.TA] Testas won the 31-player Lorcana Portugal Open final stage on December 5.",
+   "text": "24kHector won the Collectors Lounge Dual Case tournament in Cypress, California (38 players, Dec 5), which The Lorcana Cookout streamed. [uP.TA] Testas won the Lorcana Portugal Open Final Stage (31 players).",
    "sources": [
-    "inkdecks-7"
-   ]
-  },
-  {
-   "text": "Smaller weekend events: Kahila won OMG World Championship Celebration: Infinity in Finland (15 players). [LF] OMAJ won Road To Lorcana 7 in France (12 players). Jred013 won the Hyperia City $1k at Mox Seattle (8 players). Nick Delliskave won a Win-a-Box at The Card Coop (8 players).",
-   "sources": [
-    "inkdecks-3",
-    "inkdecks-5",
-    "inkdecks-6",
-    "inkdecks-2"
+    "inkdecks-7",
+    "youtube-14",
+    "inkdecks-10"
    ]
   }
  ],
  "news": [
   {
-   "text": "New promo cards of Minnie Mouse, Alice and Belle went on sale at Disney's Aulani Resort & Spa for the second World Championship (December 4–6), according to a December 1 report on a collector site. The three cards' art forms one picture when placed side by side.",
+   "text": "DLC Tampa on December 18–20 is the first event of the 2026–27 Disney Lorcana Challenge season.",
    "sources": [
-    "web-2"
+    "web-8",
+    "youtube-9"
    ]
   },
   {
-   "text": "A foil Figment playmat will be sold only at the 2027 EPCOT International Festival of the Arts. The price hasn't been announced.",
+   "text": "Stores can run Worlds celebration Infinity Constructed events from December 4 to 20. Every player gets a Minnie Mouse – Amethyst Champion promo while supplies last. The Great Hunny Rescue playmat and pins came out December 3.",
    "sources": [
-    "web-1"
+    "web-6"
+   ]
+  },
+  {
+   "text": "Aulani is running a Lorcana Collection Quest for resort guests from December 2026 to February 2027. It includes exclusive merch and a Tamatoa – So Shiny promo, but only resort guests can get them.",
+   "sources": [
+    "web-7",
+    "youtube-26"
    ]
   }
  ],
- "community": []
+ "community": [
+  {
+   "text": "Mo Shamblin (ThatMoKid), a past Worlds quarterfinalist, co-streamed all three days of Worlds with Cody and posted a preview of what he expected to win.",
+   "sources": [
+    "youtube-17",
+    "youtube-16",
+    "youtube-15",
+    "youtube-18"
+   ]
+  },
+  {
+   "text": "Rules of Villainy shared Worlds predictions and linked the clesiemo3.com Worlds hub for following the event. Their Deck Test Tuesday Week 8 starts testing the post-Worlds meta.",
+   "sources": [
+    "youtube-5",
+    "youtube-2"
+   ]
+  },
+  {
+   "text": "There's prep and review content for every Worlds format. The Lore College did a Super Sealed deep dive, The Illumiteers posted Worlds player profiles, and Lorcana Goons' Meta Watch Monday covers the best Worlds and CCQ Shanghai decks.",
+   "sources": [
+    "youtube-20",
+    "youtube-33",
+    "youtube-30"
+   ]
+  }
+ ]
 }
