@@ -90,7 +90,13 @@ a home connection.
 
 - `scripts/publish.sh` pulls, builds a digest, then commits and pushes `data/`
   and `site/`. Arguments go to `digest build`, so an on-demand run is
-  `scripts/publish.sh --days 3`. Set `NO_PUSH=1` to commit without pushing.
+  `scripts/publish.sh --days 3`. Set `NO_PUSH=1` to commit without pushing,
+  `STOP_AFTER=feed` to only refresh and check the inkdecks feed, or
+  `STOP_AFTER=build` to build without committing (to review a rebuild first).
+- `scripts/review_digest.py [YYYY-MM-DD]` flags claims its sources don't back,
+  card names missing from LorcanaJSON, conflicting winners, and the diff against
+  the published version. The `/rebuild-digest` Claude Code skill runs the whole
+  rebuild-review-preview-push loop.
 - `scripts/install-schedule.sh` installs a launchd job that runs `publish.sh`
   every Monday at 9:00 local time, through `scripts/run-job.sh`. If the Mac is
   asleep then, the job runs when it wakes; if it's shut down, that week is

@@ -1,6 +1,14 @@
 #!/bin/bash
 # Build a digest on this machine, then commit and push it so GitHub Pages deploys it.
 # Any arguments are passed to `digest build`, e.g. scripts/publish.sh --days 3
+#
+# Environment:
+#   NO_PUSH=1          commit, but don't push.
+#   STOP_AFTER=feed    only refresh the inkdecks feed and run check_feed.py.
+#   STOP_AFTER=build   refresh, check and build into data/ and site/, then stop:
+#                      no commit, no push (for reviewing a rebuild first).
+#   SKIP_FEED_CHECK=1  build even if check_feed.py objects.
+#   NO_NOTIFY=1        no macOS notifications.
 set -euo pipefail
 
 # launchd starts jobs with a bare PATH; add where uv and claude usually live.
@@ -50,8 +58,11 @@ fi
 # Don't publish from a stale feed or one with placeholder winners. Exit 75 means
 # "try again later": the launchd job has later start times that retry.
 # SKIP_FEED_CHECK=1 publishes anyway (e.g. a rebuild you've checked by hand).
-if [ "${SKIP_FEED_CHECK:-}" != "1" ]; then
+if [ "${SKIP_FEED_CHECK:-}" != "1" ] || [ "${STOP_AFTER:-}" = "feed" ]; then
   python3 scripts/check_feed.py inkdecks.rss || exit $?
+fi
+if [ "${STOP_AFTER:-}" = "feed" ]; then
+  exit 0
 fi
 
 uv run digest build "$@" 2>&1 | tee "$build_log"
@@ -59,6 +70,12 @@ uv run digest build "$@" 2>&1 | tee "$build_log"
 # Sources that failed but didn't stop the build ("  ! reddit: ...", "web search failed").
 problems=$(grep -cE '^  ! |web search failed' "$build_log" || true)
 [ "$feed_ok" = 1 ] || problems=$((problems + 1))
+
+if [ "${STOP_AFTER:-}" = "build" ]; then
+  echo "Built locally; STOP_AFTER=build so nothing was committed or pushed."
+  git status --short data site
+  exit 0
+fi
 
 git add data site
 if git diff --cached --quiet; then

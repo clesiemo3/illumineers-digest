@@ -30,7 +30,7 @@ run's search, so links can't be invented. Tournament stats are computed in Pytho
 ## Schedule and publish
 - Built on the Mac, not in Actions (sources block cloud IPs).
 - `scripts/publish.sh [build args]`: pull, build, commit and push `data/` + `site/`.
-  `NO_PUSH=1` commits only. `.github/workflows/digest.yml` deploys `site/` to Pages on push.
+  `NO_PUSH=1` commits only; `STOP_AFTER=feed` (refresh + check) or `STOP_AFTER=build` (no commit). `.github/workflows/digest.yml` deploys `site/` to Pages on push.
 - `scripts/install-schedule.sh` (launchd, Mondays 9:00); log
   `~/Library/Logs/illumineers-digest.log`. Needs Claude Code logged in and non-interactive `git push`.
 - Use `/deploy` for ad-hoc publishes; verify the Pages run and the live page.
@@ -39,6 +39,7 @@ run's search, so links can't be invented. Tournament stats are computed in Pytho
 - Failures have been silent before (OAuth login expired, stale inkdecks feed, a bad Pages
   artifact). After a scheduled run, check the log and the live page, not just the exit code.
 - If a published digest is wrong (e.g. a placeholder winner), rebuild that date and push,
-  but confirm with the user before pushing a rebuilt digest.
+  but confirm with the user before pushing a rebuilt digest. Use `/rebuild-digest [YYYY-MM-DD]`
+  (review with `scripts/review_digest.py`, preview, then push only on the user's yes).
 - Podcast show notes live in `../rov-podcast`, not here; this repo only supplies the digest.
 - Subscription backend is for this personal digest only; don't use it to serve others.
