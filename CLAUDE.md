@@ -3,7 +3,7 @@
 Weekly (Monday) and on-demand public Lorcana news digest: tournaments, news, community,
 summarized by Claude with a citation on every bullet. Public:
 `https://clesiemo3.com/illumineers-digest/` (GitHub Pages). GitHub repo is
-`illumineers-digest` (two l's); this folder name is misspelled. Python, Jinja templates.
+`illumineers-digest`, same as this folder. Python, Jinja templates.
 
 ## Commands
 - `uv sync`
