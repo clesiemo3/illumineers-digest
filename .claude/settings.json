@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(gh run list *)",
+      "Bash(gh run view *)",
+      "Bash(gh run watch *)",
+      "Bash(uv sync)",
+      "Bash(uv sync -q)",
+      "Bash(uv run digest build *)",
+      "Bash(uv run digest render *)",
+      "Bash(scripts/publish.sh)",
+      "Bash(scripts/publish.sh *)",
+      "Bash(bash scripts/publish.sh)",
+      "Bash(bash scripts/publish.sh *)"
+    ],
+    "deny": [
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(rm -rf *)",
+      "Bash(gcloud secrets *)"
+    ]
+  }
+}
