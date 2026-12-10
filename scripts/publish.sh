@@ -19,7 +19,8 @@ build_log="$(mktemp)"
 on_exit() {
   local status=$?
   rm -f "$build_log" inkdecks.rss.new
-  if [ "$status" -ne 0 ]; then
+  # Under scripts/run-job.sh (RUN_JOB set), the wrapper sends the failure alert.
+  if [ "$status" -ne 0 ] && [ -z "${RUN_JOB:-}" ]; then
     notify "Digest run failed" "Nothing was published. See ~/Library/Logs/illumineers-digest.log"
   fi
 }
@@ -44,6 +45,13 @@ if curl -fsS -o inkdecks.rss.new https://inkdecks.com/lorcana-tournaments/feed.r
 else
   feed_ok=0
   echo "inkdecks feed download failed; using the saved copy." >&2
+fi
+
+# Don't publish from a stale feed or one with placeholder winners. Exit 75 means
+# "try again later": the launchd job has later start times that retry.
+# SKIP_FEED_CHECK=1 publishes anyway (e.g. a rebuild you've checked by hand).
+if [ "${SKIP_FEED_CHECK:-}" != "1" ]; then
+  python3 scripts/check_feed.py inkdecks.rss || exit $?
 fi
 
 uv run digest build "$@" 2>&1 | tee "$build_log"

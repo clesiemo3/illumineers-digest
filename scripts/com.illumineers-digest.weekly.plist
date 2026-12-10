@@ -8,18 +8,37 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
+    <string>__REPO__/scripts/run-job.sh</string>
+    <string>illumineers-digest</string>
+    <string>--check</string><string>claude</string>
+    <string>--check</string><string>net:https://github.com</string>
+    <string>--once-per</string><string>week</string>
+    <string>--</string>
+    <string>/bin/bash</string>
     <string>__REPO__/scripts/publish.sh</string>
   </array>
-  <!-- Mondays at 9:00 local time. If the Mac is asleep then, it runs on wake. -->
+  <!-- Mondays at 9:00 local time, retried at 13:00 and Tuesday 9:00 if the run
+       failed or was deferred (stale inkdecks feed). Once a run succeeds, the
+       later times skip (run-job.sh - -once-per week). If the Mac is asleep at a
+       start time, it runs on wake. -->
   <key>StartCalendarInterval</key>
-  <dict>
-    <key>Weekday</key>
-    <integer>1</integer>
-    <key>Hour</key>
-    <integer>9</integer>
-    <key>Minute</key>
-    <integer>0</integer>
-  </dict>
+  <array>
+    <dict>
+      <key>Weekday</key><integer>1</integer>
+      <key>Hour</key><integer>9</integer>
+      <key>Minute</key><integer>0</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>1</integer>
+      <key>Hour</key><integer>13</integer>
+      <key>Minute</key><integer>0</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>2</integer>
+      <key>Hour</key><integer>9</integer>
+      <key>Minute</key><integer>0</integer>
+    </dict>
+  </array>
   <key>StandardOutPath</key>
   <string>__HOME__/Library/Logs/illumineers-digest.log</string>
   <key>StandardErrorPath</key>

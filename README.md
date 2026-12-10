@@ -92,10 +92,18 @@ a home connection.
   and `site/`. Arguments go to `digest build`, so an on-demand run is
   `scripts/publish.sh --days 3`. Set `NO_PUSH=1` to commit without pushing.
 - `scripts/install-schedule.sh` installs a launchd job that runs `publish.sh`
-  every Monday at 9:00 local time. If the Mac is asleep then, the job runs when
-  it wakes; if it's shut down, that week is skipped. The log is at
-  `~/Library/Logs/illumineers-digest.log`. Remove it with
+  every Monday at 9:00 local time, through `scripts/run-job.sh`. If the Mac is
+  asleep then, the job runs when it wakes; if it's shut down, that week is
+  skipped. The log is at `~/Library/Logs/illumineers-digest.log`. Remove it with
   `scripts/install-schedule.sh --uninstall`.
+- `scripts/run-job.sh` first checks that the Claude token works and GitHub is
+  reachable. If anything fails it sends a macOS notification and saves the log
+  tail to `~/Library/Logs/lorcana-jobs/`; `status.log` there has one line per run.
+- `publish.sh` runs `scripts/check_feed.py` before building. If the saved
+  inkdecks feed is more than 3 days old, or shows placeholder winners (one
+  player winning several events with the same deck title, or a 64+ player event
+  with no winner yet), it stops with exit 75 ("try later"). The job then
+  retries Monday 13:00 and Tuesday 9:00. `SKIP_FEED_CHECK=1` overrides this.
 - `.github/workflows/digest.yml` only deploys `site/` to GitHub Pages when a
   push changes it. It needs no secrets.
 
