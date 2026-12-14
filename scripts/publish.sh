@@ -19,8 +19,11 @@ echo "=== $(date '+%Y-%m-%d %H:%M:%S') digest run ==="
 
 # macOS notification, so a failed Monday run doesn't go unnoticed.
 # Set NO_NOTIFY=1 to turn them off.
-notify() {
+notify() { # subtitle message [url to open on click]
   [ "${NO_NOTIFY:-}" = "1" ] && return 0
+  # terminal-notifier: a click opens the URL, or does nothing. osascript notes open Script Editor.
+  command -v terminal-notifier >/dev/null &&
+    terminal-notifier -title "Illumineers Digest" -subtitle "$1" -message "$2" ${3:+-open "$3"} >/dev/null 2>&1 && return 0
   osascript -e "display notification \"$2\" with title \"Illumineers Digest\" subtitle \"$1\"" >/dev/null 2>&1 || true
 }
 build_log="$(mktemp)"
@@ -91,7 +94,7 @@ git push --quiet
 echo "Pushed. GitHub Pages will deploy the new digest."
 
 if [ "$problems" -gt 0 ]; then
-  notify "Published with $problems source problem(s)" "Some sources failed. See ~/Library/Logs/illumineers-digest.log"
+  notify "Published with $problems source problem(s)" "Some sources failed. See ~/Library/Logs/illumineers-digest.log" "https://clesiemo3.com/illumineers-digest/"
 else
-  notify "Digest published" "This week's digest is on its way to the site."
+  notify "Digest published" "This week's digest is on its way to the site." "https://clesiemo3.com/illumineers-digest/"
 fi
