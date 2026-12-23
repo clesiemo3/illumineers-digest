@@ -44,7 +44,23 @@ if token="$(security find-generic-password -s illumineers-digest-claude-token -w
   echo "Using the Claude token from the keychain."
 fi
 
-git pull --rebase --autostash --quiet
+# Without keepalives, ssh waits for hours on a connection that died while the Mac
+# slept. These give up about a minute after it stops answering.
+export GIT_SSH_COMMAND="ssh -o BatchMode=yes -o ConnectTimeout=20 -o ServerAliveInterval=15 -o ServerAliveCountMax=3"
+
+retry() { # command... : up to 3 tries, for network steps that are safe to repeat
+  local try
+  for try in 1 2 3; do
+    "$@" && return 0
+    echo "Try $try of 3 failed: $*"
+    [ "$try" = 3 ] || sleep "${RETRY_WAIT:-20}"
+  done
+  return 1
+}
+
+# Only the fetch is retried: a rebase conflict needs a person.
+retry git fetch --quiet origin
+git rebase --autostash --quiet '@{upstream}'
 
 # Refresh the saved inkdecks feed. Only replace the old copy when the download
 # succeeds and is actually RSS, so a Cloudflare block page never overwrites it.
@@ -90,7 +106,7 @@ if [ "${NO_PUSH:-}" = "1" ]; then
   echo "Committed locally; NO_PUSH=1 so not pushing."
   exit 0
 fi
-git push --quiet
+retry git push --quiet
 echo "Pushed. GitHub Pages will deploy the new digest."
 
 if [ "$problems" -gt 0 ]; then
