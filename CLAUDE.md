@@ -28,11 +28,11 @@ run's search, so links can't be invented. Tournament stats are computed in Pytho
 - Config: `config/sources.yaml`, `config/accounts.yaml` (both git-ignored locally).
 
 ## Schedule and publish
-- Built on the Mac, not in Actions (sources block cloud IPs).
+- Built at home on the Pi, not in Actions (sources block cloud IPs).
 - `scripts/publish.sh [build args]`: pull, build, commit and push `data/` + `site/`.
   `NO_PUSH=1` commits only; `STOP_AFTER=feed` (refresh + check) or `STOP_AFTER=build` (no commit). `.github/workflows/digest.yml` deploys `site/` to Pages on push.
-- `scripts/install-schedule.sh` (launchd, Mondays 9:00); log
-  `~/Library/Logs/illumineers-digest.log`. Needs Claude Code logged in and non-interactive `git push`.
+- Runs on the Pi: `lorcana-job@illumineers-digest.timer`, log `~/logs/lorcana-jobs/illumineers-digest.log` there (`/pi`).
+  Mondays 9:00. `scripts/install-schedule.sh` is the old Mac schedule; don't install it alongside.
 - Use `/deploy` for ad-hoc publishes; verify the Pages run and the live page.
 
 ## Gotchas

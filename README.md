@@ -97,6 +97,8 @@ a home connection.
   card names missing from LorcanaJSON, conflicting winners, and the diff against
   the published version. The `/rebuild-digest` Claude Code skill runs the whole
   rebuild-review-preview-push loop.
+- Since December 2026 the weekly run is a systemd timer on a Raspberry Pi. The macOS
+  schedule below still works, but use it on one machine only.
 - `scripts/install-schedule.sh` installs a launchd job that runs `publish.sh`
   every Monday at 9:00 local time, through `scripts/run-job.sh`. If the Mac is
   asleep then, the job runs when it wakes; if it's shut down, that week is
