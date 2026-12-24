@@ -30,7 +30,7 @@ build_log="$(mktemp)"
 on_exit() {
   local status=$?
   rm -f "$build_log" inkdecks.rss.new
-  # Under scripts/run-job.sh (RUN_JOB set), the wrapper sends the failure alert.
+  # Under run-job.sh (RUN_JOB set), the wrapper sends the failure alert.
   if [ "$status" -ne 0 ] && [ -z "${RUN_JOB:-}" ]; then
     notify "Digest run failed" "Nothing was published. See ~/Library/Logs/illumineers-digest.log"
   fi

@@ -100,11 +100,12 @@ a home connection.
 - Since December 2026 the weekly run is a systemd timer on a Raspberry Pi. The macOS
   schedule below still works, but use it on one machine only.
 - `scripts/install-schedule.sh` installs a launchd job that runs `publish.sh`
-  every Monday at 9:00 local time, through `scripts/run-job.sh`. If the Mac is
+  every Monday at 9:00 local time, through
+  `../skills/pi/scripts/run-job.sh` (shared by all the Lorcana jobs, in the private workspace repo). If the Mac is
   asleep then, the job runs when it wakes; if it's shut down, that week is
   skipped. The log is at `~/Library/Logs/illumineers-digest.log`. Remove it with
   `scripts/install-schedule.sh --uninstall`.
-- `scripts/run-job.sh` first checks that the Claude token works and GitHub is
+- `run-job.sh` first checks that the Claude token works and GitHub is
   reachable. If anything fails it sends a macOS notification and saves the log
   tail to `~/Library/Logs/lorcana-jobs/`; `status.log` there has one line per run.
 - `publish.sh` runs `scripts/check_feed.py` before building. If the saved
