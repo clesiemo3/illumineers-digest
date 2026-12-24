@@ -29,7 +29,7 @@ run's search, so links can't be invented. Tournament stats are computed in Pytho
 
 ## Fan content credit
 - `templates/_credit.html.j2` is Ravensburger's required credit, word for word ("Fan content" in `../CLAUDE.md`). The index
-  and every digest include it; issues published before 2026-12-23 don't have it unless they're re-rendered.
+  and every digest include it (added to the 10 issues published before 2026-12-23 by editing only their footers).
 
 ## Schedule and publish
 - Built at home on the Pi, not in Actions (sources block cloud IPs).
