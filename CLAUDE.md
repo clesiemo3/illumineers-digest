@@ -27,6 +27,10 @@ run's search, so links can't be invented. Tournament stats are computed in Pytho
 - `inbox.md` format: `- URL — note` under a `## YYYY-MM-DD` heading, then rebuild.
 - Config: `config/sources.yaml`, `config/accounts.yaml` (both git-ignored locally).
 
+## Fan content credit
+- `templates/_credit.html.j2` is Ravensburger's required credit, word for word ("Fan content" in `../CLAUDE.md`). The index
+  and every digest include it; issues published before 2026-12-23 don't have it unless they're re-rendered.
+
 ## Schedule and publish
 - Built at home on the Pi, not in Actions (sources block cloud IPs).
 - `scripts/publish.sh [build args]`: pull, build, commit and push `data/` + `site/`.
